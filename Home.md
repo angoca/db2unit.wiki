@@ -135,3 +135,10 @@ Each time a Testing procedure is called, it performs the check and writes the re
 
 * Compare the result set of two given query statements.
 * Compare two row types.
+
+## Similar projects
+
+* http://code.google.com/p/pluto-test-framework/
+* http://utplsql.sourceforge.net/
+* http://www.quest.com/toad-development-suite-for-oracle/code-tester-for-oracle.aspx
+* https://github.com/rsim/ruby-plsql-spec
