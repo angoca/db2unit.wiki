@@ -32,6 +32,10 @@ Name | Description
 `ASSERT_NOT_NULL(MESSAGE VARCHAR(64), OBJECT DOUBLE)` | Checks if the given decimal is not null, providing a message of the test.
 `ASSERT_NOT_NULL(OBJECT VARCHAR(32672))` | Checks if the given string is not null.
 `ASSERT_NOT_NULL(MESSAGE VARCHAR(64), OBJECT VARCHAR(32672))` | Checks if the given string is not null, providing a message of the test.
+`ASSERT_EMPTY (TABLE VARCHAR(257))` | Checks if the given table is empty.
+`ASSERT_EMPTY (MESSAGE VARCHAR(64), TABLE VARCHAR(257))` | Checks if the given table is empty, providing a message of the test.
+`ASSERT_NOT_EMPTY (TABLE VARCHAR(257))` | Checks if the given table is not empty.
+`ASSERT_NOT_EMPTY (MESSAGE VARCHAR(64), TABLE VARCHAR(257))` | Checks if the given table is not empty, providing a message of the test.
 `FAIL()` | Fail the test.
 `FAIL (MESSAGE VARCHAR(64))` | Fail the test, providing a message.
 `EXPECTED (SQLSTATE CHAR(5), PROCEDURE VARCHAR(257))` | Execute the given stored procedure (with a schema), and expect the given SQL state.
@@ -46,4 +50,21 @@ Name | Description
 `BEFORE_SUITE()` | Executed at the very beginning of the tests suite.
 `AFTER_SUITE()` | Executed at the end after all tests.
 
-For the moment, it does not have relation with http://db2unit.sourceforge.net/
+## Suite definition
+
+Each test is a stored procedure without parameters and the name starts with TEST_. For example:
+
+    TEST_CHECK_RATE()
+
+Once you have created your tests suite in a schema, you run the test by calling the procedure: `RUN_SUITE(SCHEMA VARCHAR(128))`
+
+   RUN_SUITE('DB2INST1')
+
+This will run all tests defined in the `db2inst1`schema.
+
+
+
+
+## Other possible features
+
+* Compare the result set of two given query statements.
