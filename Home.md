@@ -99,7 +99,6 @@ Once it has the list, before the test execution, it calls the procedure `BEFORE(
     DECLARE SQLCODE INTEGER DEFAULT 0;
     DECLARE SQLSTATE CHAR(5) DEFAULT '00000';
     DECLARE TEST_PROC_STMT VARCHAR(1024);
-    DECLARE CUR_SCHEMA VARCHAR(128);
     DECLARE PROC_NAME(128);
     DECLARE AT_END BOOLEAN;
     DECLARE ALL_PROCS CURSOR WITH HOLD FOR
@@ -110,7 +109,7 @@ Once it has the list, before the test execution, it calls the procedure `BEFORE(
       SET AT_END = TRUE;
     DECLARE ALL CONDITION;
 
-    SET CUR_SCHEMA = TRIM(VALUES CURRENT SCHEMA);
+    SET SCHEMA = TRIM(SCHEMA);
     OPEN ALL_PROCS;
     FETCH ALL_PROCS INTO PROC_NAME;
     WHILE (AT_END = FALSE) DO
@@ -119,7 +118,7 @@ Once it has the list, before the test execution, it calls the procedure `BEFORE(
         INSERT INTO TEST_RESULTS
         VALUES ('Generated: SQLCode '|| SQLSTATE || ' SQLState ' || SQLSTATE)
       CALL BEFORE();
-      SET TEST_PROC_STMT = 'CALL ' || CUR_SCHEMA || '.' || TRIM(TEST_PROC_STMT) || '()';
+      SET TEST_PROC_STMT = 'CALL ' || SCHEMA || '.' || TRIM(TEST_PROC_STMT) || '()';
       EXECUTE IMMEDIATE TEST_PROC_STMT;
       CALL AFTER();
      END;
