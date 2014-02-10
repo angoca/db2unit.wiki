@@ -66,11 +66,38 @@ The results will be generated in a table called TESTS_RESULTS in the given schem
 
 ## Internal behavior
 
-First of all, `RUN_SUITE` will execute the `BEFORE_SUITE()` procedure.
+First, a table called `TEST_RESULTS` in the given schema will be created. If the table exist, then it will be emptied.
 
-Then, the `RUN_SUITE` procedure will query the DB2 catalog to search for procedures that start with `TEST_` and without parameters. 
+Then, `RUN_SUITE` will execute the `BEFORE_SUITE()` procedure.
 
-Once it has the list, before the test execution, it calls the procedure `BEFORE()`, then it call dynamically (`CALL TEST_TRANSFER()`), and finally the `AFTER()` procedure followed by a `COMMIT`.
+After that, the `RUN_SUITE` procedure will query the DB2 catalog to search for procedures that start with `TEST_` and without parameters. 
+
+Once it has the list, before the test execution, it calls the procedure `BEFORE()`, then it call them dynamically (i.e. `CALL TEST_TRANSFER()`), and finally the `AFTER()` procedure followed by a `COMMIT`.
+
+    DECLARE TEST_PROC_STMT VARCHAR(1024);
+    DECLARE CUR_SCHEMA VARCHAR(128);
+    DECLARE PROC_NAME(128);
+    DECLARE AT_END BOOLEAN;
+    DECLARE ALL_PROCS CURSOR WITH HOLD FOR
+      SELECT PROC_NAME
+      FROM SYSCAT.PROCEDURES
+      WHERE PROC_NAME LIKE 'TEST_%';
+    DECLARE CONTINUE HANDLER FOR NOT FOUND
+      SET AT_END = TRUE;
+
+    SET CUR_SCHEMA = TRIM(VALUES CURRENT SCHEMA);
+    OPEN ALL_PROCS;
+    FETCH ALL_PROCS INTO PROC_NAME;
+    WHILE (AT_END = FALSE) DO
+     BEGIN
+      -- TODO: CATCH SIGNALS AND CONTINUE
+      CALL BEFORE();
+      SET TEST_PROC_STMT = 'CALL ' || CUR_SCHEMA || '.' || TRIM(TEST_PROC_STMT) || '()';
+      EXECUTE IMMEDIATE TEST_PROC_STMT;
+      CALL AFTER();
+     END;
+     FETCH ALL_PROCS INTO PROC_NAME;
+    END WHILE;
 
 If any exception is raised when executing the test, a message will be written in the `TESTS_RESULTS` table.
 
@@ -81,3 +108,4 @@ Each time a Testing procedure is called, it performs the check and writes the re
 ## Other possible features
 
 * Compare the result set of two given query statements.
+* Compare two row types.
