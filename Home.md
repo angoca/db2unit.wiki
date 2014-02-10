@@ -64,6 +64,28 @@ This will run all tests defined in the `db2inst1`schema.
 
 The results will be generated in a table called TESTS_RESULTS in the given schema. It means you should have the privilege CREATE_IN on the given schema.
 
+    CREATE OR REPLACE PROCEDURE BEFORE_SUITE()
+     P_BEFORE_SUITE: BEGIN
+      -- Your code
+     END P_BEFORE_SUITE @
+    CREATE OR REPLACE PROCEDURE BEFORE()
+     P_BEFORE: BEGIN
+      -- Your code
+     END P_BEFORE @
+    CREATE OR REPLACE PROCEDURE AFTER()
+     P_AFTER: BEGIN
+      -- Your code
+     END P_AFTER @
+    CREATE OR REPLACE PROCEDURE AFTER_SUITE()
+     P_AFTER_SUITE: BEGIN
+      -- Your code
+     END P_AFTER_SUITE @
+    CREATE OR REPLACE PROCEDURE TEST_my_first_test()
+     BEGIN
+      -- Your code using the test functions.
+      ASSERT_EQUALS(EXPECTED,ACTUALS);
+     END@
+
 ## Internal behavior
 
 First, a table called `TEST_RESULTS` in the given schema will be created. If the table exist, then it will be emptied.
