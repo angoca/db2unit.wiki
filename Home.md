@@ -41,7 +41,7 @@ Name | Description
 `EXPECTED (SQLSTATE CHAR(5), PROCEDURE VARCHAR(257))` | Execute the given stored procedure (with a schema), and expect the given SQL state.
 `EXPECTED (MESSAGE VARCHAR(64), SQLSTATE CHAR(5), PROCEDURE VARCHAR(257))` | Execute the given stored procedure (with a schema), and expect the given SQL state, providing a message of the test.
 
-There will be other methods to set the environment
+These four methods should be defined to run a suite of tests:
 
 Name | Description
 -----|------------
@@ -58,12 +58,25 @@ Each test is a stored procedure without parameters and the name starts with TEST
 
 Once you have created your tests suite in a schema, you run the test by calling the procedure: `RUN_SUITE(SCHEMA VARCHAR(128))`
 
-   RUN_SUITE('DB2INST1')
+    RUN_SUITE('DB2INST1')
 
 This will run all tests defined in the `db2inst1`schema.
 
+The results will be generated in a table called TESTS_RESULTS in the given schema. It means you should have the privilege CREATE_IN on the given schema.
 
+## Internal behavior
 
+First of all, `RUN_SUITE` will execute the `BEFORE_SUITE()` procedure.
+
+Then, the `RUN_SUITE` procedure will query the DB2 catalog to search for procedures that start with `TEST_` and without parameters. 
+
+Once it has the list, before the test execution, it calls the procedure `BEFORE()`, then it call dynamically (`CALL TEST_TRANSFER()`), and finally the `AFTER()` procedure followed by a `COMMIT`.
+
+If any exception is raised when executing the test, a message will be written in the `TESTS_RESULTS` table.
+
+At the end of the suite, it executes the `AFTER_SUITE()` with a commit.
+
+Each time a Testing procedure is called, it performs the check and writes the results in the `TESTS_RESULTS` table.
 
 ## Other possible features
 
