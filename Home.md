@@ -74,6 +74,8 @@ After that, the `RUN_SUITE` procedure will query the DB2 catalog to search for p
 
 Once it has the list, before the test execution, it calls the procedure `BEFORE()`, then it call them dynamically (i.e. `CALL TEST_TRANSFER()`), and finally the `AFTER()` procedure followed by a `COMMIT`.
 
+    DECLARE SQLCODE INTEGER DEFAULT 0;
+    DECLARE SQLSTATE CHAR(5) DEFAULT '00000';
     DECLARE TEST_PROC_STMT VARCHAR(1024);
     DECLARE CUR_SCHEMA VARCHAR(128);
     DECLARE PROC_NAME(128);
@@ -84,13 +86,16 @@ Once it has the list, before the test execution, it calls the procedure `BEFORE(
       WHERE PROC_NAME LIKE 'TEST_%';
     DECLARE CONTINUE HANDLER FOR NOT FOUND
       SET AT_END = TRUE;
+    DECLARE ALL CONDITION;
 
     SET CUR_SCHEMA = TRIM(VALUES CURRENT SCHEMA);
     OPEN ALL_PROCS;
     FETCH ALL_PROCS INTO PROC_NAME;
     WHILE (AT_END = FALSE) DO
      BEGIN
-      -- TODO: CATCH SIGNALS AND CONTINUE
+      DECLARE CONTINUE HANDLER FOR ALL
+        INSERT INTO TEST_RESULTS
+        VALUES ('Generated: SQLCode '|| SQLSTATE || ' SQLState ' || SQLSTATE)
       CALL BEFORE();
       SET TEST_PROC_STMT = 'CALL ' || CUR_SCHEMA || '.' || TRIM(TEST_PROC_STMT) || '()';
       EXECUTE IMMEDIATE TEST_PROC_STMT;
