@@ -145,3 +145,6 @@ Each time a Testing procedure is called, it performs the check and writes the re
 * https://github.com/rsim/ruby-plsql-spec
 * http://plunit.com/
 * http://www.dbunit.org/ - http://dbunit.sourceforge.net/
+
+* https://code.google.com/p/maven-utplsql-plugin/
+* http://code.google.com/p/plsqlmaven/
