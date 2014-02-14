@@ -140,6 +140,8 @@ Each time a Testing procedure is called, it performs the check and writes the re
 
 * http://code.google.com/p/pluto-test-framework/
 * http://utplsql.sourceforge.net/
+* https://github.com/sodonnel/plsql-unit-test
 * http://www.quest.com/toad-development-suite-for-oracle/code-tester-for-oracle.aspx
 * https://github.com/rsim/ruby-plsql-spec
-* http://www.dbunit.org/
+* http://plunit.com/
+* http://www.dbunit.org/ - http://dbunit.sourceforge.net/
