@@ -151,3 +151,4 @@ Each time a Testing procedure is called, it performs the check and writes the re
 * http://www.dbunit.org/ - http://dbunit.sourceforge.net/ - Database generic tests
 * http://pgtap.org/ - Postgres
 * http://tsqlt.org/ - SQL Server
+* http://en.wikipedia.org/wiki/Test_Anything_Protocol
