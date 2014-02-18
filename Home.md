@@ -144,7 +144,10 @@ Each time a Testing procedure is called, it performs the check and writes the re
 * http://www.quest.com/toad-development-suite-for-oracle/code-tester-for-oracle.aspx
 * https://github.com/rsim/ruby-plsql-spec
 * http://plunit.com/
-* http://www.dbunit.org/ - http://dbunit.sourceforge.net/
 
-* https://code.google.com/p/maven-utplsql-plugin/
-* http://code.google.com/p/plsqlmaven/
+* https://code.google.com/p/maven-utplsql-plugin/ - Maven plugin for PL/SQL
+* http://code.google.com/p/plsqlmaven/ - Maven plugin for PL/SQL
+
+* http://www.dbunit.org/ - http://dbunit.sourceforge.net/ - Database generic tests
+* http://pgtap.org/ - Postgres
+* http://tsqlt.org/ - SQL Server
