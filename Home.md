@@ -135,6 +135,7 @@ Each time a Testing procedure is called, it performs the check and writes the re
 
 * Compare the result set of two given query statements.
 * Compare two row types.
+* Integrate the results into Maven
 
 ## Similar projects
 
@@ -152,3 +153,4 @@ Each time a Testing procedure is called, it performs the check and writes the re
 * http://pgtap.org/ - Postgres
 * http://tsqlt.org/ - SQL Server
 * http://en.wikipedia.org/wiki/Test_Anything_Protocol
+* https://maven.apache.org/surefire/maven-surefire-report-plugin/ - Maven tests report
