@@ -136,6 +136,7 @@ Each time a Testing procedure is called, it performs the check and writes the re
 * Compare the result set of two given query statements.
 * Compare two row types.
 * Integrate the results into Maven
+* Randomize tests. Normally tests are executed sequentially, but if they are executed randomly it will ensure that they work in more cases. http://randomjunit.sourceforge.net/
 
 ## Similar projects
 
