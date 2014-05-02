@@ -88,13 +88,11 @@ The results will be generated in a table called REPORT_TESTS in the given schema
 
 ## Internal behavior
 
-First, a table called `REPORT_TESTS` in the given schema will be created. If the table exist, then it will be emptied.
+First, a table called `REPORT_TESTS` in the given schema will be created.
 
-Then, `RUN_SUITE` will execute the `BEFORE_SUITE()` procedure.
+After that, the `RUN_SUITE` procedure will query the DB2 catalog to search for procedures that start with `TEST_`, without parameters and written in SQL-PL. 
 
-After that, the `RUN_SUITE` procedure will query the DB2 catalog to search for procedures that start with `TEST_` and without parameters. 
-
-Once it has the list, before the test execution, it calls the procedure `BEFORE()`, then it call them dynamically (i.e. `CALL TEST_TRANSFER()`), and finally the `AFTER()` procedure followed by a `COMMIT`.
+Once it has the list, `RUN_SUITE` will execute the `BEFORE_SUITE()` procedure. Then, it calls the procedure `BEFORE()`, following by a dynamic call of each test (i.e. `CALL TEST_TRANSFER()`), and finally the `AFTER()`. At the end, AFTER_SUITE() procedure. In each step, a `COMMIT` is issued.
 
     DECLARE SQLCODE INTEGER DEFAULT 0;
     DECLARE SQLSTATE CHAR(5) DEFAULT '00000';
@@ -125,9 +123,7 @@ Once it has the list, before the test execution, it calls the procedure `BEFORE(
      FETCH ALL_PROCS INTO PROC_NAME;
     END WHILE;
 
-If any exception is raised when executing the test, a message will be written in the `REPORT_TESTS` table.
-
-At the end of the suite, it executes the `AFTER_SUITE()` with a commit.
+If any exception is raised when executing the test or the other stored procedures, a message will be written in the `REPORT_TESTS` table.
 
 Each time a Testing procedure is called, it performs the check and writes the results in the `REPORT_TESTS` table.
 
