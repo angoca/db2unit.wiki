@@ -62,7 +62,7 @@ Once you have created your tests suite in a schema, you run the test by calling 
 
 This will run all tests defined in the `db2inst1`schema.
 
-The results will be generated in a table called TESTS_RESULTS in the given schema. It means you should have the privilege CREATE_IN on the given schema.
+The results will be generated in a table called REPORT_TESTS in the given schema. It means you should have the privilege CREATE_IN on the given schema.
 
     CREATE OR REPLACE PROCEDURE BEFORE_SUITE()
      P_BEFORE_SUITE: BEGIN
