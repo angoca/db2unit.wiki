@@ -88,7 +88,7 @@ The results will be generated in a table called REPORT_TESTS in the given schema
 
 ## Internal behavior
 
-First, a table called `TEST_RESULTS` in the given schema will be created. If the table exist, then it will be emptied.
+First, a table called `REPORT_TESTS` in the given schema will be created. If the table exist, then it will be emptied.
 
 Then, `RUN_SUITE` will execute the `BEFORE_SUITE()` procedure.
 
@@ -115,7 +115,7 @@ Once it has the list, before the test execution, it calls the procedure `BEFORE(
     WHILE (AT_END = FALSE) DO
      BEGIN
       DECLARE CONTINUE HANDLER FOR ALL
-        INSERT INTO TEST_RESULTS
+        INSERT INTO REPORT_TESTS
         VALUES ('Generated: SQLCode '|| SQLSTATE || ' SQLState ' || SQLSTATE)
       CALL BEFORE();
       SET TEST_PROC_STMT = 'CALL ' || SCHEMA || '.' || TRIM(TEST_PROC_STMT) || '()';
@@ -125,11 +125,11 @@ Once it has the list, before the test execution, it calls the procedure `BEFORE(
      FETCH ALL_PROCS INTO PROC_NAME;
     END WHILE;
 
-If any exception is raised when executing the test, a message will be written in the `TESTS_RESULTS` table.
+If any exception is raised when executing the test, a message will be written in the `REPORT_TESTS` table.
 
 At the end of the suite, it executes the `AFTER_SUITE()` with a commit.
 
-Each time a Testing procedure is called, it performs the check and writes the results in the `TESTS_RESULTS` table.
+Each time a Testing procedure is called, it performs the check and writes the results in the `REPORT_TESTS` table.
 
 ## Other possible features
 
