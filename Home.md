@@ -114,3 +114,8 @@ Each time a Testing procedure is called, it performs the check and writes the re
 * http://sqlmag.com/t-sql/unit-test-your-stored-procedures
 * http://blogs.msdn.com/b/ssdt/archive/2012/12/07/getting-started-with-sql-server-database-unit-testing-in-ssdt.aspx
 * https://maven.apache.org/surefire/maven-surefire-report-plugin/ - Maven tests report
+
+
+##RESTRICTION
+
+* The schema name could have maximum 102 characters.
