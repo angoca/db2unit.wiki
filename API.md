@@ -1,13 +1,22 @@
 These are the procedures in the API that allows to check your values.
 
+## Strings
+
 Name | Description
 -----|------------
 `ASSERT_EQUALS(EXPECTED VARCHAR(32672), ACTUAL VARCHAR(32672))` | Compares two strings.
 `ASSERT_EQUALS(MESSAGE VARCHAR(64), EXPECTED VARCHAR(32672), ACTUAL VARCHAR(32672))` | Compares two strings, providing a message for the test.
+
+## Booleans
+
+Name | Description
+-----|------------
 `ASSERT_TRUE(CONDITION BOOLEAN)` | Checks if the given BOOLEAN has a value of TRUE.
 `ASSERT_TRUE(MESSAGE VARCHAR(64), CONDITION BOOLEAN)` | Checks if the given BOOLEAN has a value of TRUE, providing a message for the test.
 `ASSERT_FALSE(CONDITION BOOLEAN)` | Checks if the given BOOLEAN has a values of FALSE.
 `ASSERT_FALSE(MESSAGE VARCHAR(64), CONDITION BOOLEAN)` | Checks if the given BOOLEAN has a values of FALSE, providing a message of the test.
+`ASSERT_NULL(CONDITION BOOLEAN)` | Checks if the given boolean is null.
+`ASSERT_NULL(MESSAGE VARCHAR(64), CONDITION BOOLEAN)` | Checks if the given boolean is null, providing a message of the test.
 
 This list of procedures represents the routines that will be developed in the future.
 
@@ -19,8 +28,6 @@ Name | Description
 `ASSERT_EQUALS(MESSAGE VARCHAR(64), EXPECTED DOUBLE, ACTUAL DOUBLE)` | Compares two decimals, providing a message of the test.
 `ASSERT_EQUALS(EXPECTED VARCHAR(257), ACTUAL VARCHAR(257))` | Compares two tables (with schema.)
 `ASSERT_EQUALS(MESSAGE VARCHAR(64), EXPECTED VARCHAR(257), ACTUAL VARCHAR(257))` | Compares two tables (with schema), providing a message of the test.
-`ASSERT_NULL(CONDITION BOOLEAN)` | Checks if the given boolean is null.
-`ASSERT_NULL(MESSAGE VARCHAR(64), CONDITION BOOLEAN)` | Checks if the given boolean is null, providing a message of the test.
 `ASSERT_NULL(OBJECT BIGINT)` | Checks if the given integer is null.
 `ASSERT_NULL(MESSAGE VARCHAR(64), OBJECT BIGINT)` | Checks if the given integer is null, providing a message of the test.
 `ASSERT_NULL(OBJECT DOUBLE)` | Checks if the given decimal is null.
