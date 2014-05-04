@@ -6,13 +6,13 @@ Name | Description
 `ASSERT_EQUALS(MESSAGE VARCHAR(64), EXPECTED VARCHAR(32672), ACTUAL VARCHAR(32672))` | Compares two strings, providing a message for the test.
 `ASSERT_TRUE(CONDITION BOOLEAN)` | Checks if the given BOOLEAN has a value of TRUE.
 `ASSERT_TRUE(MESSAGE VARCHAR(64), CONDITION BOOLEAN)` | Checks if the given BOOLEAN has a value of TRUE, providing a message for the test.
+`ASSERT_FALSE(CONDITION BOOLEAN)` | Checks if the given BOOLEAN has a values of FALSE.
+`ASSERT_FALSE(MESSAGE VARCHAR(64), CONDITION BOOLEAN)` | Checks if the given BOOLEAN has a values of FALSE, providing a message of the test.
 
 This list of procedures represents the routines that will be developed in the future.
 
 Name | Description
 -----|------------
-`ASSERT_FALSE(CONDITION BOOLEAN)` | Checks if the given BOOLEAN has a values of TRUE.
-`ASSERT_FALSE(MESSAGE VARCHAR(64), CONDITION BOOLEAN)` | Checks if the given BOOLEAN has a values of TRUE, providing a message of the test.
 `ASSERT_EQUALS(EXPECTED BIGINT, ACTUAL BIGINT)` | Compares two integers.
 `ASSERT_EQUALS(MESSAGE VARCHAR(64), EXPECTED BIGINT, ACTUAL BIGINT)` | Compares two integers, providing a message of the test.
 `ASSERT_EQUALS(EXPECTED DOUBLE, DOUBLE)` | Compares two decimals.
