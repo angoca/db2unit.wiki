@@ -17,6 +17,8 @@ Name | Description
 `ASSERT_FALSE(MESSAGE VARCHAR(64), CONDITION BOOLEAN)` | Checks if the given BOOLEAN has a values of FALSE, providing a message to the test.
 `ASSERT_NULL(CONDITION BOOLEAN)` | Checks if the given boolean is null.
 `ASSERT_NULL(MESSAGE VARCHAR(64), CONDITION BOOLEAN)` | Checks if the given boolean is null, providing a message to the test.
+`ASSERT_NOT_NULL(CONDITION BOOLEAN)` | Checks if the given boolean is not null.
+`ASSERT_NOT_NULL(MESSAGE VARCHAR(64), CONDITION BOOLEAN)` | Checks if the given boolean is not null, providing a message to the test.
 
 This list of procedures represents the routines that will be developed in the future.
 
@@ -34,8 +36,6 @@ Name | Description
 `ASSERT_NULL(MESSAGE VARCHAR(64), OBJECT DOUBLE)` | Checks if the given decimal is null, providing a message of the test.
 `ASSERT_NULL(OBJECT VARCHAR(32672))` | Checks if the given string is null.
 `ASSERT_NULL(MESSAGE VARCHAR(64), OBJECT VARCHAR(32672))` | Checks if the given string is null, providing a message of the test.
-`ASSERT_NOT_NULL(OBJECT BOOLEAN)` | Checks if the given boolean is not null.
-`ASSERT_NOT_NULL(MESSAGE VARCHAR(64), OBJECT BOOLEAN)` | Checks if the given boolean is not null, providing a message of the test.
 `ASSERT_NOT_NULL(OBJECT BIGINT)` | Checks if the given integer is not null.
 `ASSERT_NOT_NULL(MESSAGE VARCHAR(64), OBJECT BIGINT)` | Checks if the given integer is not null, providing a message of the test.
 `ASSERT_NOT_NULL(OBJECT DOUBLE)` | Checks if the given decimal is not null.
