@@ -20,12 +20,19 @@ Name | Description
 `ASSERT_NOT_NULL(CONDITION BOOLEAN)` | Checks if the given boolean is not null.
 `ASSERT_NOT_NULL(MESSAGE VARCHAR(64), CONDITION BOOLEAN)` | Checks if the given boolean is not null, providing a message to the test.
 
-This list of procedures represents the routines that will be developed in the future.
+## Int
 
 Name | Description
 -----|------------
 `ASSERT_EQUALS(EXPECTED BIGINT, ACTUAL BIGINT)` | Compares two integers.
-`ASSERT_EQUALS(MESSAGE VARCHAR(64), EXPECTED BIGINT, ACTUAL BIGINT)` | Compares two integers, providing a message of the test.
+`ASSERT_EQUALS(MESSAGE VARCHAR(64), EXPECTED BIGINT, ACTUAL BIGINT)` | Compares two integers, providing a message to the test.
+
+----
+
+This list of procedures represents the routines that will be developed in the future.
+
+Name | Description
+-----|------------
 `ASSERT_EQUALS(EXPECTED DOUBLE, DOUBLE)` | Compares two decimals.
 `ASSERT_EQUALS(MESSAGE VARCHAR(64), EXPECTED DOUBLE, ACTUAL DOUBLE)` | Compares two decimals, providing a message of the test.
 `ASSERT_EQUALS(EXPECTED VARCHAR(257), ACTUAL VARCHAR(257))` | Compares two tables (with schema.)
