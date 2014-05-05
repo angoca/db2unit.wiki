@@ -26,6 +26,8 @@ Name | Description
 -----|------------
 `ASSERT_EQUALS(EXPECTED BIGINT, ACTUAL BIGINT)` | Compares two integers.
 `ASSERT_EQUALS(MESSAGE VARCHAR(64), EXPECTED BIGINT, ACTUAL BIGINT)` | Compares two integers, providing a message to the test.
+`ASSERT_NULL(VALUE BIGINT)` | Checks if the given integer is null.
+`ASSERT_NULL(MESSAGE VARCHAR(64), VALUE BIGINT)` | Checks if the given integer is null, providing a message to the test.
 
 ----
 
@@ -37,8 +39,6 @@ Name | Description
 `ASSERT_EQUALS(MESSAGE VARCHAR(64), EXPECTED DOUBLE, ACTUAL DOUBLE)` | Compares two decimals, providing a message of the test.
 `ASSERT_EQUALS(EXPECTED VARCHAR(257), ACTUAL VARCHAR(257))` | Compares two tables (with schema.)
 `ASSERT_EQUALS(MESSAGE VARCHAR(64), EXPECTED VARCHAR(257), ACTUAL VARCHAR(257))` | Compares two tables (with schema), providing a message of the test.
-`ASSERT_NULL(OBJECT BIGINT)` | Checks if the given integer is null.
-`ASSERT_NULL(MESSAGE VARCHAR(64), OBJECT BIGINT)` | Checks if the given integer is null, providing a message of the test.
 `ASSERT_NULL(OBJECT DOUBLE)` | Checks if the given decimal is null.
 `ASSERT_NULL(MESSAGE VARCHAR(64), OBJECT DOUBLE)` | Checks if the given decimal is null, providing a message of the test.
 `ASSERT_NULL(OBJECT VARCHAR(32672))` | Checks if the given string is null.
