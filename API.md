@@ -28,7 +28,8 @@ Name | Description
 `ASSERT_EQUALS(MESSAGE VARCHAR(64), EXPECTED BIGINT, ACTUAL BIGINT)` | Compares two integers, providing a message to the test.
 `ASSERT_NULL(VALUE BIGINT)` | Checks if the given integer is null.
 `ASSERT_NULL(MESSAGE VARCHAR(64), VALUE BIGINT)` | Checks if the given integer is null, providing a message to the test.
-
+`ASSERT_NOT_NULL(VALUE BIGINT)` | Checks if the given integer is not null.
+`ASSERT_NOT_NULL(MESSAGE VARCHAR(64), VALUE BIGINT)` | Checks if the given integer is not null, providing a message to the test.
 ----
 
 This list of procedures represents the routines that will be developed in the future.
@@ -43,8 +44,6 @@ Name | Description
 `ASSERT_NULL(MESSAGE VARCHAR(64), OBJECT DOUBLE)` | Checks if the given decimal is null, providing a message of the test.
 `ASSERT_NULL(OBJECT VARCHAR(32672))` | Checks if the given string is null.
 `ASSERT_NULL(MESSAGE VARCHAR(64), OBJECT VARCHAR(32672))` | Checks if the given string is null, providing a message of the test.
-`ASSERT_NOT_NULL(OBJECT BIGINT)` | Checks if the given integer is not null.
-`ASSERT_NOT_NULL(MESSAGE VARCHAR(64), OBJECT BIGINT)` | Checks if the given integer is not null, providing a message of the test.
 `ASSERT_NOT_NULL(OBJECT DOUBLE)` | Checks if the given decimal is not null.
 `ASSERT_NOT_NULL(MESSAGE VARCHAR(64), OBJECT DOUBLE)` | Checks if the given decimal is not null, providing a message of the test.
 `ASSERT_NOT_NULL(OBJECT VARCHAR(32672))` | Checks if the given string is not null.
