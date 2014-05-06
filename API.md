@@ -67,15 +67,15 @@ Name | Description
 
 Name | Description
 -----|------------
-`ASSERT_TABLE_EMPTY (TABLE VARCHAR(128))` | Checks if the given table is empty.
-`ASSERT_TABLE_EMPTY (MESSAGE VARCHAR(64), TABLE VARCHAR(128))` | Checks if the given table is empty, providing a message to the test.
-`ASSERT_TABLE_NON_EMPTY (TABLE VARCHAR(128))` | Checks if the given table is not empty.
-`ASSERT_TABLE_NON_EMPTY (MESSAGE VARCHAR(64), TABLE VARCHAR(128))` | Checks if the given table is not empty, providing a message to the test.
+`ASSERT_TABLE_EMPTY (SCHEMA VARCHAR(128), TABLE_NAME VARCHAR(128))` | Checks if the given table is empty.
+`ASSERT_TABLE_EMPTY (MESSAGE VARCHAR(64), SCHEMA VARCHAR(128), TABLE_NAME VARCHAR(128))` | Checks if the given table is empty, providing a message to the test.
+`ASSERT_TABLE_NON_EMPTY (SCHEMA VARCHAR(128), TABLE_NAME VARCHAR(128))` | Checks if the given table is not empty.
+`ASSERT_TABLE_NON_EMPTY (MESSAGE VARCHAR(64), SCHEMA VARCHAR(128), TABLE_NAME VARCHAR(128))` | Checks if the given table is not empty, providing a message to the test.
 ----
 
 This list of procedures represents the routines that will be developed in the future.
 
 Name | Description
 -----|------------
-`ASSERT_TABLE_EQUALS(EXPECTED VARCHAR(257), ACTUAL VARCHAR(257))` | Compares two tables (with schema.)
-`ASSERT_TABLE_EQUALS(MESSAGE VARCHAR(64), EXPECTED VARCHAR(257), ACTUAL VARCHAR(257))` | Compares two tables (with schema), providing a message of the test.
+`ASSERT_TABLE_EQUALS(EXPECTED_SCHEMA VARCHAR(128), EXPECTED_TABLE_NAME VARCHAR(257), ACTUAL_SCHEMA VARCHAR(128), ACTUAL_TABLE_NAME VARCHAR(257))` | Compares two tables in structure and content.
+`ASSERT_TABLE_EQUALS(MESSAGE VARCHAR(64), EXPECTED_SCHEMA VARCHAR(128), EXPECTED_TABLE_NAME VARCHAR(257), ACTUAL_SCHEMA VARCHAR(128), ACTUAL_TABLE_NAME VARCHAR(257))` | Compares two tables in structure and content, providing a message to the test.
