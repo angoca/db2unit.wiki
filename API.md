@@ -2,12 +2,16 @@ These are the procedures in the API that allows to check your values.
 
 ## Strings
 
+These assertions are for char and varchar data type.
+
 Name | Description
 -----|------------
 `ASSERT_EQUALS(EXPECTED VARCHAR(32672), ACTUAL VARCHAR(32672))` | Compares two strings.
 `ASSERT_EQUALS(MESSAGE VARCHAR(64), EXPECTED VARCHAR(32672), ACTUAL VARCHAR(32672))` | Compares two strings, providing a message to the test.
 
 ## Booleans
+
+These tests are for boolean data type.
 
 Name | Description
 -----|------------
@@ -22,6 +26,8 @@ Name | Description
 
 ## Int
 
+These tests are for smallint, int, and bigint data types.
+
 Name | Description
 -----|------------
 `ASSERT_EQUALS(EXPECTED BIGINT, ACTUAL BIGINT)` | Compares two integers.
@@ -30,22 +36,30 @@ Name | Description
 `ASSERT_NULL(MESSAGE VARCHAR(64), VALUE BIGINT)` | Checks if the given integer is null, providing a message to the test.
 `ASSERT_NOT_NULL(VALUE BIGINT)` | Checks if the given integer is not null.
 `ASSERT_NOT_NULL(MESSAGE VARCHAR(64), VALUE BIGINT)` | Checks if the given integer is not null, providing a message to the test.
+
+## Decimal
+
+These tests are for real, double, float and decfloat data types.
+
+Name | Description
+-----|------------
+`ASSERT_EQUALS(EXPECTED DOUBLE, ACTUAL DOUBLE)` | Compares two decimals.
+`ASSERT_EQUALS(MESSAGE VARCHAR(64), EXPECTED DOUBLE, ACTUAL DOUBLE)` | Compares two decimals, providing a message to the test.
+`ASSERT_NULL(VALUE DOUBLE)` | Checks if the given decimal is null.
+`ASSERT_NULL(MESSAGE VARCHAR(64), VALUE DOUBLE)` | Checks if the given decimal is null, providing a message of the test.
+`ASSERT_NOT_NULL(VALUE DOUBLE)` | Checks if the given decimal is not null.
+`ASSERT_NOT_NULL(MESSAGE VARCHAR(64), OBJECT DOUBLE)` | Checks if the given decimal is not null, providing a message to the test.
+
 ----
 
 This list of procedures represents the routines that will be developed in the future.
 
 Name | Description
 -----|------------
-`ASSERT_EQUALS(EXPECTED DOUBLE, DOUBLE)` | Compares two decimals.
-`ASSERT_EQUALS(MESSAGE VARCHAR(64), EXPECTED DOUBLE, ACTUAL DOUBLE)` | Compares two decimals, providing a message of the test.
 `ASSERT_EQUALS(EXPECTED VARCHAR(257), ACTUAL VARCHAR(257))` | Compares two tables (with schema.)
 `ASSERT_EQUALS(MESSAGE VARCHAR(64), EXPECTED VARCHAR(257), ACTUAL VARCHAR(257))` | Compares two tables (with schema), providing a message of the test.
-`ASSERT_NULL(OBJECT DOUBLE)` | Checks if the given decimal is null.
-`ASSERT_NULL(MESSAGE VARCHAR(64), OBJECT DOUBLE)` | Checks if the given decimal is null, providing a message of the test.
 `ASSERT_NULL(OBJECT VARCHAR(32672))` | Checks if the given string is null.
 `ASSERT_NULL(MESSAGE VARCHAR(64), OBJECT VARCHAR(32672))` | Checks if the given string is null, providing a message of the test.
-`ASSERT_NOT_NULL(OBJECT DOUBLE)` | Checks if the given decimal is not null.
-`ASSERT_NOT_NULL(MESSAGE VARCHAR(64), OBJECT DOUBLE)` | Checks if the given decimal is not null, providing a message of the test.
 `ASSERT_NOT_NULL(OBJECT VARCHAR(32672))` | Checks if the given string is not null.
 `ASSERT_NOT_NULL(MESSAGE VARCHAR(64), OBJECT VARCHAR(32672))` | Checks if the given string is not null, providing a message of the test.
 `ASSERT_EMPTY (TABLE VARCHAR(257))` | Checks if the given table is empty.
