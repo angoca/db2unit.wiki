@@ -1,5 +1,12 @@
 These are the procedures in the API that allows to check your values.
 
+## General
+
+Name | Description
+-----|------------
+`FAIL()` | Fail the test.
+`FAIL (MESSAGE VARCHAR(64))` | Fail the test, providing a message.
+
 ## Strings
 
 These assertions are for char and varchar data type.
@@ -66,7 +73,5 @@ Name | Description
 `ASSERT_EMPTY (MESSAGE VARCHAR(64), TABLE VARCHAR(257))` | Checks if the given table is empty, providing a message of the test.
 `ASSERT_NOT_EMPTY (TABLE VARCHAR(257))` | Checks if the given table is not empty.
 `ASSERT_NOT_EMPTY (MESSAGE VARCHAR(64), TABLE VARCHAR(257))` | Checks if the given table is not empty, providing a message of the test.
-`FAIL()` | Fail the test.
-`FAIL (MESSAGE VARCHAR(64))` | Fail the test, providing a message.
 `EXPECTED (SQLSTATE CHAR(5), PROCEDURE VARCHAR(257))` | Execute the given stored procedure (with a schema), and expect the given SQL state.
 `EXPECTED (MESSAGE VARCHAR(64), SQLSTATE CHAR(5), PROCEDURE VARCHAR(257))` | Execute the given stored procedure (with a schema), and expect the given SQL state, providing a message of the test.
