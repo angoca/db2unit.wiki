@@ -61,6 +61,14 @@ Name | Description
 `ASSERT_NOT_NULL(VALUE DOUBLE)` | Checks if the given decimal is not null.
 `ASSERT_NOT_NULL(MESSAGE VARCHAR(64), OBJECT DOUBLE)` | Checks if the given decimal is not null, providing a message to the test.
 
+## Tables
+
+Name | Description
+-----|------------
+`ASSERT_TABLE_EMPTY (TABLE VARCHAR(128))` | Checks if the given table is empty.
+`ASSERT_TABLE_EMPTY (MESSAGE VARCHAR(64), TABLE VARCHAR(128))` | Checks if the given table is empty, providing a message to the test.
+`ASSERT_TABLE_NON_EMPTY (TABLE VARCHAR(128))` | Checks if the given table is not empty.
+`ASSERT_TABLE_NON_EMPTY (MESSAGE VARCHAR(64), TABLE VARCHAR(128))` | Checks if the given table is not empty, providing a message to the test.
 ----
 
 This list of procedures represents the routines that will be developed in the future.
@@ -69,7 +77,3 @@ Name | Description
 -----|------------
 `ASSERT_EQUALS(EXPECTED VARCHAR(257), ACTUAL VARCHAR(257))` | Compares two tables (with schema.)
 `ASSERT_EQUALS(MESSAGE VARCHAR(64), EXPECTED VARCHAR(257), ACTUAL VARCHAR(257))` | Compares two tables (with schema), providing a message of the test.
-`ASSERT_EMPTY (TABLE VARCHAR(257))` | Checks if the given table is empty.
-`ASSERT_EMPTY (MESSAGE VARCHAR(64), TABLE VARCHAR(257))` | Checks if the given table is empty, providing a message of the test.
-`ASSERT_NOT_EMPTY (TABLE VARCHAR(257))` | Checks if the given table is not empty.
-`ASSERT_NOT_EMPTY (MESSAGE VARCHAR(64), TABLE VARCHAR(257))` | Checks if the given table is not empty, providing a message of the test.
