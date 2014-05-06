@@ -28,7 +28,7 @@ Name | Description
 `ASSERT_NOT_NULL(CONDITION BOOLEAN)` | Checks if the given boolean is not null.
 `ASSERT_NOT_NULL(MESSAGE VARCHAR(64), CONDITION BOOLEAN)` | Checks if the given boolean is not null, providing a message to the test.
 
-## Int
+## Integers
 
 These tests are for smallint, int, and bigint data types.
 
@@ -41,7 +41,7 @@ Name | Description
 `ASSERT_NOT_NULL(VALUE BIGINT)` | Checks if the given integer is not null.
 `ASSERT_NOT_NULL(MESSAGE VARCHAR(64), VALUE BIGINT)` | Checks if the given integer is not null, providing a message to the test.
 
-## Decimal
+## Decimals
 
 These tests are for real, double, float and decfloat data types.
 
