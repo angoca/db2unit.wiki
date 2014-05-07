@@ -1,50 +1,5 @@
 This is the intention of this project. This is the initial planing:
 
-These four methods should be defined to run a suite of tests:
-
-Name | Description
------|------------
-`BEFORE()` | Executed before each test.
-`AFTER()` | Executed after each test.
-`BEFORE_SUITE()` | Executed at the very beginning of the tests suite.
-`AFTER_SUITE()` | Executed at the end after all tests.
-
-## Suite definition
-
-Each test is a stored procedure without parameters and the name starts with TEST_. For example:
-
-    TEST_CHECK_RATE()
-
-Once you have created your tests suite in a schema, you run the test by calling the procedure: `RUN_SUITE(SCHEMA VARCHAR(128))`
-
-    RUN_SUITE('DB2INST1')
-
-This will run all tests defined in the `db2inst1`schema.
-
-The results will be generated in a table called REPORT_TESTS in the given schema. It means you should have the privilege CREATE_IN on the given schema.
-
-    CREATE OR REPLACE PROCEDURE BEFORE_SUITE()
-     P_BEFORE_SUITE: BEGIN
-      -- Your code
-     END P_BEFORE_SUITE @
-    CREATE OR REPLACE PROCEDURE BEFORE()
-     P_BEFORE: BEGIN
-      -- Your code
-     END P_BEFORE @
-    CREATE OR REPLACE PROCEDURE AFTER()
-     P_AFTER: BEGIN
-      -- Your code
-     END P_AFTER @
-    CREATE OR REPLACE PROCEDURE AFTER_SUITE()
-     P_AFTER_SUITE: BEGIN
-      -- Your code
-     END P_AFTER_SUITE @
-    CREATE OR REPLACE PROCEDURE TEST_my_first_test()
-     BEGIN
-      -- Your code using the test functions.
-      ASSERT_EQUALS(EXPECTED,ACTUALS);
-     END@
-
 ## Internal behavior
 
 First, a table called `REPORT_TESTS` in the given schema will be created.
