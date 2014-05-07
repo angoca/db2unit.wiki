@@ -2,8 +2,9 @@ This architecture is based on the Wikipedia article about [xUnit](https://en.wik
 
 ## Test runner
 
-TODO
-A test runner is an executable program that runs tests implemented using an xUnit framework and reports the test results.[1]
+In order to run the tests, it is necessary to call the `RUN_SUITE` procedure with the name of the test suite.
+
+    call db2unit.run_suite('MY_SUITE')
 
 ## Test case
 
