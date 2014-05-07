@@ -74,7 +74,7 @@ After the execution of the install scripts, all statements should have been succ
 
 ---
 
-You can also [install the framework from the sources](Install_from_sources), not from a release. This will allow to execute the tests, the example, or use an older or newer version.
+You can also [install the framework from the sources](Install from sources), not from a release. This will allow to execute the tests, the example, or use an older or newer version.
 
 ## Reinstalling
 
