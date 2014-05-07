@@ -1,1 +1,1 @@
-**This documentation is licensed under the terms of the GNU Free Documentation License.**
+**This documentation is licensed under the terms of the GNU Free Documentation License v1.3.**
