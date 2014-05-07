@@ -50,3 +50,13 @@ Then, you will have the following output:
     1 record(s) selected.
 
     Return Status = 0
+
+The upper part shows a report about the current test suite execution. The downer part is a general information (common for all suites executions.)
+
+Each time a suite is executed, it will have an execution ID. This allows to see the results of a specific execution. The execution ID is stored in the EXECUTION_REPORTS table and in the REPORT_TESTS table for the current suite.
+
+The suite report has the name of the test, the status, the elapsed time, and messages about the execution.
+
+The status means how the test was finished. The possible values are Passed, Failed (the assertion execution failed), Error (before the assertion, the test failed.)
+
+The messages always include the name of the test, but in the case of an error or a failure, it will include relative messages. In the case of a failed assertion, it will show the expected valued and the actual value.
