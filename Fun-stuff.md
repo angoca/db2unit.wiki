@@ -1,3 +1,8 @@
+db2unit is a testing framework, and the framework itself is tested with this tool. If you want to run the test, install the framework from the sources, execute the files: Tests_TEST_DB2UNIT_ASSERTIONS.sql and Tests_TEST_DB2UNIT_EXECUTION.sql against the database, and then just run the test suites:
+
+    CALL DB2UNIT.RUN_SUITE('TEST_DB2UNIT_EXECUTION')
+    CALL DB2UNIT.RUN_SUITE('TEST_DB2UNIT_ASSERTIONS')
+
 ## Similar projects
 
 PL/SQL frameworks:
