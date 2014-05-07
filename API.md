@@ -1,4 +1,4 @@
-These are the procedures in the API that allows to check your values.
+These are the API procedures that allows to run test and check your values or tables.
 
 ## General
 
