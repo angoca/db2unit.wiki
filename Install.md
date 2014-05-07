@@ -1,1 +1,89 @@
-This will be the install
+This page explains how to retrieve the necessary files to install the framework in a database.
+
+## Prerequisites
+
+_log4db2_ should be installed in your database before installing this framework.
+
+## Retrieve installation files (release)
+
+First, you need to retrieve a release that contains the files for the installation. These files are part of the sources, but they do not contain the tests, nor the examples.
+
+The releases are published at: https://github.com/angoca/db2unit/releases
+
+You should choose a release to download, the best is to get the most recent version. Once it is on your computer, remember where it was stored in order to extract it.
+
+The package contains the following files and directories:
+
+* README.txt - Description of this framework.
+* LICENSE.txt - Licenses.
+* _files_.bat - Set of files for the Windows OS family terminal (CMD.exe).
+* _files_.ps1 - Set of files for the PowerShell in Windows OS.
+* _files_ - Set of files for the UNIX-like OS family (AIX, HP-UX, Solaris, MAC OSX).
+* doc - A directory with documentation about the framework.
+* sql-pl - A directory with the DDL / DML to create the framework in the database (source code).
+
+The Windows files have the same names of the UNIX files; the only difference is that Windows files have extensions (.bat or .ps1).
+
+## Installing from release
+
+Before beginning with the installation, you need to establish a connection to the database where the framework is going to be installed. If you do not do that, an error will be raised indicating that there is not an established connection.
+
+In order to run the installation, it is necessary to indicate where the installation code is (sources.) For this, there is a variable that is necessary to set:
+
+ * `DB2UNIT_SRC_MAIN_CODE_PATH`
+
+To ease this part, the _init_ script will set the value of this variable, and it will be set based on the `DB2UNIT_PATH` variable.
+
+### UNIX like
+
+    tar -zxf db2unit.tar.gz
+    cd db2unit
+    . ./install
+
+Make sure to put the **dot** before the command. This will 'source' the values and use the current connection.
+
+### Windows terminal (CMD.exe - db2clp)
+
+_Unzip the file db2unit.zip_
+
+    cd db2unit
+    install.bat
+
+### Windows PowerShell
+
+_Unzip the file db2unit.zip_
+
+    cd db2unit
+    .\install.ps1
+
+### CLPPlus
+
+You do not need to use scripts, you just need to execute the SQL files directly.
+
+    cd db2unit
+    cd sql-pl
+    clpplus -nw username@localhost/db2unit
+    @ObjectsAdmin.sql
+    @Objects.sql
+    @Headers.sql
+    @Body.sql
+    @Asserts.sql
+    @AssertNoMessage.sql
+
+After the execution of the install scripts, all statements should have been successful.
+
+---
+
+You can also [install the framework from the sources](Install_from_sources), not from a release. This will allow to execute the tests, the example, or use an older or newer version.
+
+## Reinstalling
+
+If you want to reinstall the framework, you use the `reinstall` command (`reinstall.bat`, `reinstall.ps1` or `reinstall`).
+
+Each release of this framework will have its own schema, this allows to have multiple version of this framework in a single database. This will ease the migration process of the other stored procedures or functions, because they do not have to be modified in order to be adapted to the new version.
+
+Once you are sure a given version of this framework is not longer used in your database, you could uninstall it.
+
+## Uninstalling
+
+If you want to uninstall the framework you just call the 'uninstall'.
