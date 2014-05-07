@@ -10,6 +10,8 @@ All procedures in a same schema belongs to the same test suite. A schema defines
 
 This will run all tests defined in the `DB2INST1` schema.
 
+**NOTE**: It is very important to indicate the name of the suite in capitals. Otherwise, the framework will search for a schema in no-capitals, which is not common.
+
 The results will be generated in a table called REPORT_TESTS in the given schema. It means you should have the privilege CREATE_IN on the given schema.
 
 ## Test fixtures
