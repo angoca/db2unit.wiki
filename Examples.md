@@ -1,0 +1,52 @@
+You can run the included example that has different types of tests that generated different messages.
+
+First, you need to install the example in the database
+
+    cd examples
+    db2 -tf Tests_TEST_DB2UNIT_EXAMPLE.sql
+
+All sentences should have been run successfully.
+
+And then, just call the suite:
+
+    db2 CALL DB2UNIT.RUN_SUITE('TEST_DB2UNIT_EXAMPLE')
+
+Then, you will have the following output:
+
+    Result set 1
+    --------------
+
+    TEST             FINAL_STATE MICROSECONDS MESSAGE                                                         
+    ---------------- ----------- ------------ ----------------------------------------------------------------
+    Before Suite     -                      - Starting execution                                              
+    TEST_1           Passed             61845 Executing TEST_1                                                
+    TEST_2           Error             122541 Executing TEST_2                                                
+    TEST_2           -                      - Exception: SQLCode0-SQLState12345-SQL0438N  Application raised e
+    TEST_3           Error             102843 Executing TEST_3                                                
+    TEST_3           -                      - Exception: SQLCode0-SQLState12345-SQL0438N  Application raised e
+    TEST_4           Passed            127028 Executing TEST_4                                                
+    TEST_5           Failed            301666 Executing TEST_5                                                
+    TEST_5           -                      - Strings have different lengths                                  
+    TEST_5           -                      - Expected      : "A"                                             
+    TEST_5           -                      - Actual        : "AB"                                            
+    TEST_6           Passed             39569 Executing TEST_6                                                
+    TEST_7           Passed             32031 Executing TEST_7                                                
+    TEST_8           Failed            233767 Executing TEST_8                                                
+    TEST_8           -                      - Different strings. The content of both strings is different     
+    TEST_8           -                      - Expected      : "A"                                             
+    TEST_8           -                      - Actual        : "B"                                             
+    After Suite      -                      - Finishing execution                                             
+
+    18 record(s) selected.
+
+
+    Result set 2
+    --------------
+
+    TIME     EXECUTION_ID STATUS                           MESSAGE                                                         
+    -------- ------------ -------------------------------- ----------------------------------------------------------------
+    20:18:14        38902 Initialization                   Execution of TEST_DB2UNIT_EXAMPLE with ID 38902                 
+
+    1 record(s) selected.
+
+    Return Status = 0
