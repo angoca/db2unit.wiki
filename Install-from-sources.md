@@ -1,1 +1,78 @@
-This will be the install
+The code is distributed according to the Maven's Standard Directory Layout. This allows to developers (Specifically Java developers) to identify where each component is stored following the 'Convention over Configuration' pattern.
+
+These instructions describe how to install the application from the source code.
+
+First you have to retrieve the code from [GitHub](https://github.com/angoca/db2unit):  https://github.com/angoca/db2unit/archive/master.zip
+
+* Via a Clone in Desktop (zip file download)
+* Via a `git clone https://github.com/angoca/db2unit`
+* If you are using an IDE like Eclipse, you can use the Git plugin (egit) and put the previous URL.
+
+Once the sources in the computer, there are many different ways to work with and to build a release.
+
+If you have **Maven**, you can build the project and execute the scripts from there:
+
+    cd db2unit
+    mvn
+    cd target/db2unit/db2unit
+
+If you use **Eclipse** or **DataStudio** you can import the sources in an Eclipse project (Java perspective). You have to include the source directory as build path (`src/main/sql-pl`, `src/main/scripts`, `src/test/sql-pl`, `src/test/scripts`) and then go to the `bin` directory in the shell to execute them.
+
+If you have **M2 (Maven plugin) in Eclipse**, then configure the project by importing a Maven project. Finally, you only need to go to your bin directory to use the scripts.
+
+If you do not have any of those tools, you have to change to the `src/test/scripts` directory.
+
+Once you have decided a way to use the sources, 3 variables need to be defined in order to run the install, example and test scripts.
+
+* `DB2UNIT_SRC_MAIN_CODE_PATH`
+* `DB2UNIT_SRC_MAIN_SCRIPT_PATH`
+* `DB2UNIT_SRC_TEST_CODE_PATH`
+* `DB2UNIT_SRC_TEST_SCRIPT_PATH`
+
+These variables are initialized via the `init-dev` script. However, they are always set based on the `DB2UNIT__PATH` variable according to the current position, thus you have to change the current directory where the tests scripts are located.
+
+Before installing the scripts in a database, a connection to it has to be established. If not, an error will be raised.
+
+### Linux/UNIX/Mac OS:
+
+    cd src/test/scripts
+    . ./init-dev
+    . ../../main/scripts/install
+
+Make sure to put the dot before the command. This will 'source' the values and use the current connection.
+
+### Windows (CMD.exe - db2clp):
+
+    cd src\test\scripts
+    init-dev.bat
+    ..\..\main\scripts\install.bat
+
+### Windows PowerShell
+
+    cd src\test\scripts
+    .\init-dev.ps1
+    ..\..\main\scripts\install.ps1
+
+After the install, all statements should have been successful.
+
+## Run test
+
+TODO FIXME
+
+Once you have installed the program, you can execute the test to verify the tool. You just need to call the `allTests` (with the corresponding extension for your environment.)
+
+    . ./allTest  -- Linux
+    allTest      -- Windows
+    .\allTest    -- Windows PowerShell
+
+Once execute, it will call every single test suite and you can see the output. You have to press enter between calls.
+
+If you want to run one specific test suite, you use the `test` script
+
+    . ./test ../sql-pl/TestLogs.sql  -- Linux
+    test ..\sql-pl\TestLogs.sql      -- Windows
+    .\test ..\sql-pl\TestLogs.sql    -- Windows PowerShell
+
+## Examples
+
+In a similar way to the tests, you can execute the examples. For more information, please visit the [Running examples](Examples) section.
