@@ -2,7 +2,13 @@ This page explains how to retrieve the necessary files to install the framework 
 
 ## Prerequisites
 
-_log4db2_ should be installed in your database before installing this framework.
+_log4db2_ should be installed in your database before installing this framework. For more information about this project, please visit https://github.com/angoca/log4db2
+
+This is the correspondence table between _db2unit_ version and _log4db2_ versions.
+
+db2unit | log4db2
+--------|--------
+Version 1A | Version 1B (>= 2014-04-21)
 
 ## Retrieve installation files (release)
 
