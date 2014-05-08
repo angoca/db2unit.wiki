@@ -36,8 +36,12 @@ Then, you will have the following output:
     TEST_8           -                      - Expected      : "A"                                             
     TEST_8           -                      - Actual        : "B"                                             
     After Suite      -                      - Finishing execution                                             
+                     -                      - 8 tests were executed                                           
+                     -                      - 4 tests passed                                                  
+                     -                      - 2 tests failed                                                  
+                     -                      - 2 tests with errors                                             
 
-    18 record(s) selected.
+    12 record(s) selected.
 
 
     Result set 2
