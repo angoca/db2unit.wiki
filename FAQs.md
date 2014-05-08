@@ -1,10 +1,26 @@
+## Execution time is too long
+
 The test execution could take a lot of time. It happens because the framework uses autonomous transactions to write the report and to execute each of the tests. The transaction change is expensive and takes time. If you want to see the progress execution, check the logs or query the report table with UR.
 
     db2 "CALL LOGGER.NEXT_LOGS()"
     db2 "SELECT * FROM myschema.REPORT_TESTS"
     db2 "SELECT * FROM DB2UNIT_1A.EXECUTION_REPORTS"
 
-## RESTRICTIONS
+## Message about concurrent execution
+
+There is a message at the end of the execution and in the EXECUTION_REPORTS table that says:
+
+     There is another execution of the same test suite concurrently.                                                                 
+     If not, please execute CALL DB2UNIT.RELEASE_LOCK('MY_SCHEMA')                                                     
+
+There are two reasons for this message:
+
+ * There is effectively another concurrent execution of the same test suite.
+ * The last execution of that test suite did not finished correctly, and the lock was not release. You just need to execute the procedure as explained in the report, or delete the row in the table SUITE_LOCKS.
+
+db2unit has a lock mechanism that prevents concurrent execution of the same test suite. The lock is just a row with the test suite name in the table SUITE_LOCKS.
+
+## Restrictions
 
 * The schema name for the test suite could have maximum 102 characters. Try to use a shorter schema if you have problems with very long names for the test suite names.
 * When comparing numbers, if a SQL0413N appears it is because the maximum BIG INT has been reached. You should test smaller numbers, because this number overpasses the DB2 capacity.
