@@ -24,3 +24,21 @@ db2unit has a lock mechanism that prevents concurrent execution of the same test
 
 * The schema name for the test suite could have maximum 102 characters. Try to use a shorter schema if you have problems with very long names for the test suite names.
 * When comparing numbers, if a SQL0413N appears it is because the maximum BIG INT has been reached. You should test smaller numbers, because this number overpasses the DB2 capacity.
+
+## Error `DUIN1` when installing (Step 1)
+
+The next error message appears when installing:
+
+    SQL0438N  Application raised error or warning with diagnostic text: "log4db2 
+    is not installed. Step 1".  SQLSTATE=DUIN1
+
+This means that _log4db2_ is not installed in the database. Please visit the [log4db2 site](https://github.com/angoca/log4db2) to install it in your database before installing _db2unit_.
+
+## Error `DUIN1` when installing (Step 5 or higher)
+
+The next error message appears when installing:
+
+    SQL0438N  Application raised error or warning with diagnostic text: "log4db2 
+    is not installed. Step 5".  SQLSTATE=DUIN1
+
+The _log4db2_ version is not recognized. Please visit the [log4db2 site](https://github.com/angoca/log4db2) to install a correct version in your database.
