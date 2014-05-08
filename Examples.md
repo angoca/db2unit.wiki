@@ -43,9 +43,10 @@ Then, you will have the following output:
     Result set 2
     --------------
 
-    TIME     EXECUTION_ID STATUS                           MESSAGE                                                         
-    -------- ------------ -------------------------------- ----------------------------------------------------------------
-    20:18:14        38902 Initialization                   Execution of TEST_DB2UNIT_EXAMPLE with ID 38902                 
+    TIME     EXECUTION_ID STATUS                MESSAGE                                                         
+    -------- ------------ --------------------- ----------------------------------------------------------------
+    20:18:14        38902 Initialization        Execution of TEST_DB2UNIT_EXAMPLE with ID 38902                 
+    03:21:27        14135 Generating reports    Total execution time is: 5 seconds                            
 
     1 record(s) selected.
 
