@@ -78,6 +78,8 @@ You do not need to use scripts, you just need to execute the SQL files directly.
 
 After the execution of the install scripts, all statements should have been successful.
 
+If you have any problem, please visit the [FAQs](FAQs) section or put an [issue](https://github.com/angoca/db2unit/issues).
+
 ---
 
 You can also [install the framework from the sources](Install from sources), not from a release. This will allow to execute the tests, the example, or use an older or newer version.
