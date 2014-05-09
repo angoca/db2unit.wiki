@@ -56,3 +56,20 @@ When you want to create a test suite from a file, your file will have the follow
       -- Your code using the test functions.
       ASSERT_STRING_EQUALS(EXPECTED, ACTUALS);
      END@
+
+## Autonomous execution
+
+You can control if the tests should be executed in the same transaction environment or in an independent transaction environment. This is important for test that do rollback.
+
+Let's suppose you exeucte the test with non-autonomous transactions. You did an assertion, and it was written in the report, then, the following test does a rollback. It will undo everything, and your previous tests results will be deleted.
+
+When using autonomous transaction, each message written to the reports, it remains in the report, independently of the rollbacks.
+
+However, each time a test is executed and each time a message is written, an autonomous transaction is created, and it is very expensive.
+
+You can switch the behaviour of this but calling one of the following procedures (they are self-descriptive):
+
+    CALL DB2UNIT.SET_AUTONOMOUS();
+    CALL DB2UNIT.SET_NON_AUTONOMOUS();
+
+In conclusion, with autonomous transactions, you are sure the messages are written, however the tests take longer. In contrast, with non-autonomous transactions, the tests are faster but you risk to lost the results of your previous tests. By default, the tests are in autonomous mode.
