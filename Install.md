@@ -6,9 +6,9 @@ _log4db2_ should be installed in your database before installing this framework.
 
 This is the correspondence table between _db2unit_ version and _log4db2_ versions.
 
-db2unit | log4db2
---------|--------
-Version 1A | Version 1B (>= 2014-04-21)
+db2unit | log4db2 | Tested
+--------|---------|-------
+Version 1A | Version 1B (>= 2014-04-21) | 1B, 1RC
 
 ## Retrieve installation files (release)
 
