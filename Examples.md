@@ -49,10 +49,11 @@ Then, you will have the following output:
 
     TIME     EXECUTION_ID STATUS                MESSAGE                                                         
     -------- ------------ --------------------- --------------------------------------------------------------
+    20:18:14        38902 Initialization        db2unit is license under the terms of the GPL v3  
     20:18:14        38902 Initialization        Execution of TEST_DB2UNIT_EXAMPLE with ID 38902                 
-    03:21:27        38902 Generating reports    Total execution time is: 5 seconds                            
+    20:18:19        38902 Generating reports    Total execution time is: 5 seconds                            
 
-    2 record(s) selected.
+    3 record(s) selected.
 
     Return Status = 0
 
