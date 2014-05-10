@@ -52,7 +52,7 @@ Then, you will have the following output:
     20:18:14        38902 Initialization        Execution of TEST_DB2UNIT_EXAMPLE with ID 38902                 
     03:21:27        38902 Generating reports    Total execution time is: 5 seconds                            
 
-    1 record(s) selected.
+    2 record(s) selected.
 
     Return Status = 0
 
