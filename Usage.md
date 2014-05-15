@@ -54,7 +54,7 @@ When you want to create a test suite from a file, your file will have the follow
     CREATE OR REPLACE PROCEDURE TEST_my_first_test()
      BEGIN
       -- Your code using the test functions.
-      ASSERT_STRING_EQUALS(EXPECTED, ACTUALS);
+      CALL DB2UNIT.ASSERT_STRING_EQUALS(EXPECTED, ACTUALS);
      END@
 
 ## Autonomous execution
