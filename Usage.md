@@ -30,25 +30,25 @@ Name | Description
 When you want to create a test suite from a file, your file will have the following structure:
 
     -- Test fixtures
-    CREATE OR REPLACE PROCEDURE BEFORE_SUITE()
-     P_BEFORE_SUITE: BEGIN
+    CREATE OR REPLACE PROCEDURE ONE_TIME_SETUP()
+     P_ONE_TIME_SETUP: BEGIN
       -- Your code
-     END P_BEFORE_SUITE @
+     END P_ONE_TIME_SETUP @
 
-    CREATE OR REPLACE PROCEDURE BEFORE()
-     P_BEFORE: BEGIN
+    CREATE OR REPLACE PROCEDURE SETUP()
+     P_SETUP: BEGIN
       -- Your code
-     END P_BEFORE @
+     END P_SETUP @
 
-    CREATE OR REPLACE PROCEDURE AFTER()
-     P_AFTER: BEGIN
+    CREATE OR REPLACE PROCEDURE TEAR_DOWN()
+     P_TEAR_DOWN: BEGIN
       -- Your code
-     END P_AFTER @
+     END P_TEAR_DOWN @
 
-    CREATE OR REPLACE PROCEDURE AFTER_SUITE()
-     P_AFTER_SUITE: BEGIN
+    CREATE OR REPLACE PROCEDURE ONE_TIME_TEAR_DOWN()
+     P_ONE_TIME_TEAR_DOWN: BEGIN
       -- Your code
-     END P_AFTER_SUITE @
+     END P_ONE_TIME_TEAR_DOWN @
 
     -- Tests
     CREATE OR REPLACE PROCEDURE TEST_my_first_test()
