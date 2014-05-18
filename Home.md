@@ -101,7 +101,7 @@ environment:
      END @
 
     CREATE OR REPLACE PROCEDURE SETUP()
-      BEGIN
+     BEGIN
       -- Your code
      END @
 
