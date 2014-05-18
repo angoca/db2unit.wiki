@@ -20,6 +20,15 @@ There are two reasons for this message:
 
 db2unit has a lock mechanism that prevents concurrent execution of the same test suite. The lock is just a row with the test suite name in the table SUITE_LOCKS.
 
+## Execution error
+
+    SQL0727N  An error occurred during implicit system action type "3". 
+    Information returned for the error includes SQLCODE "-206", SQLSTATE "42703" 
+    and message tokens "EXECUTION_REPORTS.EXECUTION_ID".  LINE NUMBER=13.  
+    SQLSTATE=56098
+
+_log4db2_ has been uninstalled and this tool is a prerequisite for _db2unit_. Reinstall an updated version.
+
 ## Restrictions
 
 * The schema name for the test suite could have maximum 102 characters. Try to use a shorter schema if you have problems with very long names for the test suite names.
