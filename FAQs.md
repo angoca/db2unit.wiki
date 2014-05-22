@@ -35,6 +35,13 @@ _log4db2_ has been uninstalled and this tool is a prerequisite for _db2unit_. Re
 
 The message associate to the assertion is too long, and it cannot be processed. Reduce the quantity of characters, reinstall the tests, and finally execute again.
 
+## Error in report
+
+    TEST_01          Error             301505 Executing TEST_01                                               
+    TEST_01          -                      - Exception: SQLCode-420-SQLState22018-SQL0420N  Invalid character
+
+If the test is valid, but you are still receiving this message, it is because the Assertion procedure used is not valid to compare the objects. For example you are using ARRERT_INT_EQUALS to compare two strings.
+
 ## Restrictions
 
 * The schema name for the test suite could have maximum 102 characters. Try to use a shorter schema if you have problems with very long names for the test suite names.
