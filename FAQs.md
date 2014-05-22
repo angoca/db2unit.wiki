@@ -29,6 +29,12 @@ db2unit has a lock mechanism that prevents concurrent execution of the same test
 
 _log4db2_ has been uninstalled and this tool is a prerequisite for _db2unit_. Reinstall an updated version.
 
+## Error in test
+
+    String too long: "SQL0433N  Value "XXXXX"
+
+The message associate to the assertion is too long, and it cannot be processed. Reduce the quantity of characters, reinstall the tests, and finally execute again.
+
 ## Restrictions
 
 * The schema name for the test suite could have maximum 102 characters. Try to use a shorter schema if you have problems with very long names for the test suite names.
