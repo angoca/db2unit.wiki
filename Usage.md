@@ -61,7 +61,7 @@ When you want to create a test suite from a file, your file will have the follow
 
 You can control if the tests should be executed in the same transaction environment or in an independent transaction environment. This is important for test that do rollback.
 
-Let's suppose you exeucte the test with non-autonomous transactions. You did an assertion, and it was written in the report, then, the following test does a rollback. It will undo everything, and your previous tests results will be deleted.
+Let's suppose you execute the test with non-autonomous transactions. You did an assertion, and it was written in the report, then, the following test does a rollback. It will undo everything, and your previous tests results will be deleted.
 
 When using autonomous transaction, each message written to the reports, it remains in the report, independently of the rollbacks.
 
@@ -73,3 +73,17 @@ You can switch the behaviour of this but calling one of the following procedures
     CALL DB2UNIT.SET_NON_AUTONOMOUS();
 
 In conclusion, with autonomous transactions, you are sure the messages are written, however the tests take longer. In contrast, with non-autonomous transactions, the tests are faster but you risk to lost the results of your previous tests. By default, the tests are in autonomous mode.
+
+## Random execution
+
+By default, tests are executed randomly. However, in some cases the tests should be executed sequentially. This can be the case when there is a problem with the environment.
+
+You change the execution behavior by calling:
+
+    CALL DB2UNIT.RANDOM_SORT(FALSE);
+
+The previous command change the internal behaviour, and execute the test in alphabetical order.
+
+In order to change this behavior to random, you call this:
+
+    CALL DB2UNIT.RANDOM_SORT(TRUE);
