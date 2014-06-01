@@ -4,15 +4,15 @@ Each test is defined in a stored procedure without parameters and the name must 
 
     TEST_CHECK_RATE()
 
-All procedures in a same schema belongs to the same test suite. A schema defines a test suite, and you run all tests in a given suite by calling the procedure: `RUN_SUITE(SCHEMA VARCHAR(128))`. For example, for the test suite `DB2INST1`, you execute:
+All procedures in a same given schema belong to the same test suite. A schema defines a test suite, and you run all tests in a given suite by calling the procedure: `RUN_SUITE(SCHEMA VARCHAR(128))`. For example, for the test suite `DB2INST1`, you execute:
 
     RUN_SUITE('DB2INST1')
 
 This will run all tests defined in the `DB2INST1` schema.
 
-**NOTE**: It is very important to indicate the name of the suite in capitals. Otherwise, the framework will search for a schema in no-capitals, which is not common.
+**NOTE**: It is very important to indicate the name of the suite in capitals. Otherwise, the framework will search for a schema in non-capitals, which is not an error, but it is not common to define a schema in non-capitals or a mix.
 
-The results will be generated in a table called REPORT_TESTS in the given schema. It means you should have the privilege CREATE_IN on the given schema.
+The results will be generated in a table called REPORT_TESTS in the given schema (For the previous example, it will be generated under `DB2INST`.) It means you should have the privilege CREATE_IN on the given schema.
 
 ## Test fixtures
 
