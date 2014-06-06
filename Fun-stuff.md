@@ -8,7 +8,7 @@ db2unit is a testing framework, and the framework itself is tested with this too
 Multidatabase tests
 
 * http://www.dbunit.org/ - http://dbunit.sourceforge.net/ - Database generic tests
-* http://dbfit.github.io/dbfit/index.html - dbFit
+* http://dbfit.github.io/dbfit/index.html - dbFit (FitNesse) for acceptance tests.
 
 PL/SQL frameworks:
 
