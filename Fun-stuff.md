@@ -5,6 +5,11 @@ db2unit is a testing framework, and the framework itself is tested with this too
 
 ## Similar projects
 
+Multidatabase tests
+
+* http://www.dbunit.org/ - http://dbunit.sourceforge.net/ - Database generic tests
+* http://dbfit.github.io/dbfit/index.html - dbFit
+
 PL/SQL frameworks:
 
 * http://code.google.com/p/pluto-test-framework/
@@ -21,7 +26,6 @@ Maven plugins for PL/SQL:
 
 Test frameworks for others DBs:
 
-* http://www.dbunit.org/ - http://dbunit.sourceforge.net/ - Database generic tests
 * http://sqlunit.sourceforge.net/
 * http://pgtap.org/ - Postgres
 * http://tsqlt.org/ - SQL Server
