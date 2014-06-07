@@ -64,3 +64,10 @@ The next error message appears when installing:
     is not installed. Step 5".  SQLSTATE=DUIN1
 
 The _log4db2_ version is not recognized. Please visit the [log4db2 site](https://github.com/angoca/log4db2) to install a correct version in your database.
+
+## How to test a not published function or procedure
+
+When using module, you can have non-published functions or procedures, and they are only accessible from members of the same module, but not from external routines.
+
+Because _db2unit_ is considered an external routine, because this utility is declared in its own module, thus, "private" routines cannot be called, nor tested. However, the content of the routines is stored in the database catalog, and it can be retrieved with a query, modified and re-executed with other parameters.
+
