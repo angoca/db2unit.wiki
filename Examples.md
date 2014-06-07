@@ -1,6 +1,6 @@
 You can run the included example that has different types of tests that generated different messages.
 
-First, you need to install the example in the database
+First, you need to install the example in the database (The file is included in the sources: https://github.com/angoca/db2unit/blob/master/src/examples/sql-pl/Tests_TEST_DB2UNIT_EXAMPLE.sql)
 
     cd examples
     db2 -tf Tests_TEST_DB2UNIT_EXAMPLE.sql
