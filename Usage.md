@@ -54,8 +54,19 @@ When you want to create a test suite from a file, your file will have the follow
     CREATE OR REPLACE PROCEDURE TEST_my_first_test()
      BEGIN
       -- Your code using the test functions.
-      CALL DB2UNIT.ASSERT_STRING_EQUALS(EXPECTED, ACTUALS);
+      CALL DB2UNIT.ASSERT_STRING_EQUALS(EXPECTED, ACTUAL);
      END@
+
+In the tests section, you create a stored procedure for each test. Inside the tests, you call the assertions (for more information, visit the [API](https://github.com/angoca/db2unit/wiki/API)) in order to verify the expected result with an actual value.
+
+When using the assertion, try to call the assertion by passing the values and even the message without doing any operation on the call. This will reduce the risk of generating an invalid error in the call. For example
+
+    -- Bad call
+    CALL DB2UNIT.ASSERT_INT_EQUALS(EXPECTED, MOD(5, 2));
+
+    -- Good call
+    SET ACTUAL = MOD(5, 2)
+    CALL DB2UNIT.ASSERT_INT_EQUALS(EXPECTED, ACTUAL);
 
 ## Autonomous execution
 
