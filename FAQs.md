@@ -71,3 +71,58 @@ When using module, you can have non-published functions or procedures, and they 
 
 Because _db2unit_ is considered an external routine, because this utility is declared in its own module, thus, "private" routines cannot be called, nor tested. However, the content of the routines is stored in the database catalog, and it can be retrieved with a query, modified and re-executed with other parameters.
 
+In the following example, a "private" procedure is recreated with a similar name, and some parameters are changed in order to be publish (published), and remove the possible name collision (specific). At the same type, a private type is dropped, in order to create a public type. At the end, everything is reversed.
+
+    -- Test fixtures
+    CREATE OR REPLACE PROCEDURE ONE_TIME_SETUP()
+     P_ONE_TIME_SETUP: BEGIN
+      DECLARE QUERY VARCHAR(4096);
+
+      -- Extract the private function and publish it.
+      SELECT
+        REPLACE
+         (REPLACE
+          (REPLACE
+           (REPLACE
+            (REPLACE
+             (BODY,
+             'ALTER MODULE LOGGER ADD',
+             'ALTER MODULE LOGGER PUBLISH'),
+            'FUNCTION GET_LOGGER_DATA',
+            'FUNCTION GET_LOGGER_DATA2'),
+           'SPECIFIC F_GET_LOGGER_DATA',
+           'SPECIFIC F_GET_LOGGER_DATA2'),
+          'F_GET_LOGGER_DATA: BEGIN',
+          'F_GET_LOGGER_DATA2: BEGIN'),
+         'END F_GET_LOGGER_DATA',
+         'END F_GET_LOGGER_DATA2')
+        INTO QUERY
+        FROM SYSCAT.FUNCTIONS
+        WHERE FUNCNAME LIKE 'GET_LOGGER_DATA'
+        AND FUNCSCHEMA LIKE 'LOGGER_1RC';
+      EXECUTE IMMEDIATE QUERY;
+      SET QUERY = 'ALTER MODULE LOGGER DROP TYPE LOGGERS_ROW';
+      EXECUTE IMMEDIATE QUERY;
+      SET QUERY = 'ALTER MODULE LOGGER PUBLISH '
+        || 'TYPE LOGGERS_ROW AS ROW ('
+        || 'NAME ANCHOR COMPLETE_LOGGER_NAME, '
+        || 'LEVEL_ID ANCHOR LOGDATA.LEVELS.LEVEL_ID, '
+        || 'HIERARCHY ANCHOR LOGDATA.CONF_LOGGERS_EFFECTIVE.HIERARCHY)';
+      EXECUTE IMMEDIATE QUERY;
+     END P_ONE_TIME_SETUP @
+
+    CREATE OR REPLACE PROCEDURE ONE_TIME_TEAR_DOWN()
+     P_ONE_TIME_TEAR_DOWN: BEGIN
+      DECLARE QUERY VARCHAR(4096);
+
+      SET QUERY = 'ALTER MODULE LOGGER DROP FUNCTION GET_LOGGER_DATA2';
+      EXECUTE IMMEDIATE QUERY;
+      SET QUERY = 'ALTER MODULE LOGGER DROP TYPE LOGGERS_ROW';
+      EXECUTE IMMEDIATE QUERY;
+      SET QUERY = 'ALTER MODULE LOGGER ADD '
+        || 'TYPE LOGGERS_ROW AS ROW ('
+        || 'NAME ANCHOR COMPLETE_LOGGER_NAME, '
+        || 'LEVEL_ID ANCHOR LOGDATA.LEVELS.LEVEL_ID, '
+        || 'HIERARCHY ANCHOR LOGDATA.CONF_LOGGERS_EFFECTIVE.HIERARCHY)';
+      EXECUTE IMMEDIATE QUERY;
+     END P_ONE_TIME_TEAR_DOWN @
