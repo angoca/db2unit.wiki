@@ -78,12 +78,14 @@ When using autonomous transaction, each message written to the reports, it remai
 
 However, each time a test is executed and each time a message is written, an autonomous transaction is created, and it is very expensive.
 
-You can switch the behaviour of this but calling one of the following procedures (they are self-descriptive):
+You can switch the behavior of this but calling one of the following procedures (they are self-descriptive):
 
     CALL DB2UNIT.SET_AUTONOMOUS();
     CALL DB2UNIT.SET_NON_AUTONOMOUS();
 
 In conclusion, with autonomous transactions, you are sure the messages are written, however the tests take longer. In contrast, with non-autonomous transactions, the tests are faster but you risk to lost the results of your previous tests. By default, the tests are in autonomous mode.
+
+When developing new tests, it could be better to not use autonomous transactions, in order to reduce the side effects. Once the tests are finished, they could be executed with autonomous transactions.
 
 ## Random execution
 
@@ -93,8 +95,10 @@ You change the execution behavior by calling:
 
     CALL DB2UNIT.RANDOM_SORT(FALSE);
 
-The previous command change the internal behaviour, and execute the test in alphabetical order.
+The previous command change the internal behavior, and execute the test in alphabetical order.
 
 In order to change this behavior to random, you call this:
 
     CALL DB2UNIT.RANDOM_SORT(TRUE);
+
+Sometimes, when developing tests, the environment is not restored correctly, and previous tests could change the behavior of following tests. This is a frequent error, and difficult to detect. In order to ease the problem, it is better to design and develop new test with non-random execution.
