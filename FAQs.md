@@ -127,6 +127,6 @@ In the following example, a "private" procedure is recreated with a similar name
       EXECUTE IMMEDIATE QUERY;
      END P_ONE_TIME_TEAR_DOWN @
 
-## What are the guidelines to develop tests
+## What are the guidelines to develop tests?
 
 New tests could difficult to isolate from previous executions, and it is even harder with random test executions because the error is more difficult to detect. For this reason, it is better to execute test sequentially (not random), to identify errors rapidly. Also, in order to reduce the possible exceptions, it is better to not execute autonomous transactions, because the exceptions take a long time to be rollbacked with autonomous transactions.
