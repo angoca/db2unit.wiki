@@ -8,7 +8,7 @@ The test execution could take a lot of time. It happens because the framework us
 
 ## Message about concurrent execution
 
-There is a message at the end of the execution and in the EXECUTION_REPORTS table that says:
+There is a message at the end of the execution and in the `EXECUTION_REPORTS` table that says:
 
      There is another execution of the same test suite concurrently.                                                                 
      If not, please execute CALL DB2UNIT.RELEASE_LOCK('MY_SCHEMA')                                                     
@@ -16,9 +16,9 @@ There is a message at the end of the execution and in the EXECUTION_REPORTS tabl
 There are two reasons for this message:
 
  * There is effectively another concurrent execution of the same test suite.
- * The last execution of that test suite did not finished correctly, and the lock was not release. You just need to execute the procedure as explained in the report, or delete the row in the table SUITE_LOCKS.
+ * The last execution of that test suite did not finished correctly, and the lock was not release. You just need to execute the procedure as explained in the report, or delete the row in the table `SUITE_LOCKS`.
 
-db2unit has a lock mechanism that prevents concurrent execution of the same test suite. The lock is just a row with the test suite name in the table SUITE_LOCKS.
+_db2unit_ has a lock mechanism that prevents concurrent execution of the same test suite. The lock is just a row with the test suite name in the table SUITE_LOCKS.
 
 ## Execution error
 
@@ -40,12 +40,12 @@ The message associate to the assertion is too long, and it cannot be processed. 
     TEST_01          Error             301505 Executing TEST_01                                               
     TEST_01          -                      - Exception: SQLCode-420-SQLState22018-SQL0420N  Invalid character
 
-If the test is valid, but you are still receiving this message, it is because the Assertion procedure used is not valid to compare the objects. For example you are using ARRERT_INT_EQUALS to compare two strings.
+If the test is valid, but you are still receiving this message, it is because the Assertion procedure used is not valid to compare the objects. For example you are using `ARRERT_INT_EQUALS` to compare two strings.
 
 ## Restrictions
 
 * The schema name for the test suite could have maximum 102 characters. Try to use a shorter schema if you have problems with very long names for the test suite names.
-* When comparing numbers, if a SQL0413N appears it is because the maximum BIG INT has been reached. You should test smaller numbers, because this number overpasses the DB2 capacity.
+* When comparing numbers, if a `SQL0413N` appears it is because the maximum BIG INT has been reached. You should test smaller numbers, because this number overpasses the _DB2_ capacity.
 
 ## Error `DUIN1` when installing (Step 1)
 
@@ -126,3 +126,7 @@ In the following example, a "private" procedure is recreated with a similar name
         || 'HIERARCHY ANCHOR LOGDATA.CONF_LOGGERS_EFFECTIVE.HIERARCHY)';
       EXECUTE IMMEDIATE QUERY;
      END P_ONE_TIME_TEAR_DOWN @
+
+## What are the guidelines to develop tests
+
+New tests could difficult to isolate from previous executions, and it is even harder with random test executions because the error is more difficult to detect. For this reason, it is better to execute test sequentially (not random), to identify errors rapidly. Also, in order to reduce the possible exceptions, it is better to not execute autonomous transactions, because the exceptions take a long time to be rollbacked with autonomous transactions.
