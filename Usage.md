@@ -102,3 +102,9 @@ In order to change this behavior to random, you call this:
     CALL DB2UNIT.RANDOM_SORT(TRUE);
 
 Sometimes, when developing tests, the environment is not restored correctly, and previous tests could change the behavior of following tests. This is a frequent error, and difficult to detect. In order to ease the problem, it is better to design and develop new test with non-random execution.
+
+## License
+
+You can see the license of this framework by executing:
+
+    CALL DB2UNIT.LOGGER();
