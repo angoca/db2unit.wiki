@@ -10,7 +10,7 @@ All procedures in a same given schema belong to the same test suite. A schema de
 
 This will run all tests defined in the `DB2INST1` schema.
 
-**NOTE**: It is very important to indicate the name of the suite in capitals. Otherwise, the framework will search for a schema in non-capitals, which is not an error, but it is not common to define a schema in non-capitals or a mix case. This comes from DB2, where you can define a schema in capitals (MYTEST) and it is different to other cases (MyTest, mytest).
+**NOTE**: In DB2 the schemas are case sensitive. It means, if your tests suite is called 'MyTests', you should call your suite with the exact case. Instead, if your tests suite is called 'MY_TESTS', you can call it by 'My_Tests', 'MY_TESTS', or any other combination. The framework will change the case to upper if it does not find a schema with the given case.
 
 The results will be generated in a table called REPORT_TESTS in the given schema (For the previous example, it will be generated under `DB2INST`.) It means you should have the privilege CREATE_IN on the given schema.
 
