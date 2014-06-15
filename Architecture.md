@@ -41,3 +41,5 @@ In addition to the xUnit architecture, this framework has an internal status tha
 This diagram shows the interactions of this framework. You as user of this framework should develop the _suite_ in order to test you _testedRoutine_:
 
 ![db2unit-sequence-diagram](https://raw.githubusercontent.com/angoca/db2unit/master/doc/db2unit-Sequence.png)
+
+Diagram develop at https://www.websequencediagrams.com/#
