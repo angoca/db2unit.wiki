@@ -32,6 +32,10 @@ The framework has a set of assertion for all data types.
 
 For more information about the assertions, please check the [API section](https://github.com/angoca/db2unit/wiki/API).
 
+## Internal status
+
+In addition to the xUnit architecture, this framework has an internal status that allows to identify which component is executing. These status could appear in the reports.
+
 ## Sequence diagram
 
 This diagram shows the interactions of this framework. You as user of this framework should develop the _suite_ in order to test you _testedRoutine_:
