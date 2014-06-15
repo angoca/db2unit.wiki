@@ -31,3 +31,9 @@ The results are stored in a table called `REPORT_TESTS`. At the end of the execu
 The framework has a set of assertion for all data types.
 
 For more information about the assertions, please check the [API section](https://github.com/angoca/db2unit/wiki/API).
+
+## Sequence diagram
+
+This diagram shows the interactions of this framework. You as user of this framework should develop the _testSuite_ in order to test you _testedRoutine_:
+
+![db2unit-sequence-diagram](https://raw.githubusercontent.com/angoca/db2unit/master/doc/db2unit-Sequence.png)
