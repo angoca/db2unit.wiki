@@ -59,6 +59,8 @@ When you want to create a test suite from a file, your file will have the follow
 
 In the tests section, you create a stored procedure for each test. Inside the tests, you call the assertions (for more information, visit the [API](https://github.com/angoca/db2unit/wiki/API)) in order to verify the expected result with an actual value.
 
+In order to understand how _db2unit_ works, and the interactions with the suite and testedRoutine, please checkout this [sequence diagram](https://github.com/angoca/db2unit/wiki/Architecture#sequence-diagram).
+
 When using the assertion, try to call the assertion by passing the values and even the message without doing any operation on the call. This will reduce the risk of generating an invalid error in the call. For example
 
     -- Bad call
