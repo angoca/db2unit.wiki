@@ -2,7 +2,7 @@
 
 Each test is defined in a stored procedure without parameters and the name must start with TEST_. For example:
 
-   TEST_CHECK_RATE()
+    TEST_CHECK_RATE()
 
 And the framework will call it like:
 
