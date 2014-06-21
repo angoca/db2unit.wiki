@@ -2,6 +2,10 @@
 
 Each test is defined in a stored procedure without parameters and the name must start with TEST_. For example:
 
+   TEST_CHECK_RATE()
+
+And the framework will call it like:
+
     CALL TEST_CHECK_RATE();
 
 All procedures in a same given schema belong to the same test suite. A schema defines a test suite, and you run all tests in a given suite by calling the procedure: `RUN_SUITE(SCHEMA VARCHAR(128))`. For example, for the test suite `DB2INST1`, you execute:
