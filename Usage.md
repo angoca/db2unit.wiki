@@ -110,3 +110,10 @@ Sometimes, when developing tests, the environment is not restored correctly, and
 You can see the license of this framework by executing:
 
     CALL DB2UNIT.LOGGER();
+
+## String too long
+
+If you provide messages to the assertions, and you are not sure they are less than 256 characters, you can pass the message by doing a substring before the calling. However, 256 characters for the message is more than enough, because the message should describe in few words the assertion being performed.
+
+    SET MSG = SUBSTR(MSG, 1, 256);
+    CALL DB2UNIT.ASSERT_INT_EQUALS(MSG, EXPECTED, ACTUAL);
