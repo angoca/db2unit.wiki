@@ -131,6 +131,8 @@ In the following example, a "private" procedure is recreated with a similar name
 
 New tests could difficult to isolate from previous executions, and it is even harder with random test executions because the error is more difficult to detect. For this reason, it is better to execute test sequentially (not random), to identify errors rapidly. Also, in order to reduce the possible exceptions, it is better to not execute autonomous transactions, because the exceptions take a long time to be rollbacked with autonomous transactions.
 
+Also, it is recommended to always provide a different message explaining what is the assertion. This is very useful when old test start to fail due to a new change. With descriptive message in the assertions, it is easier to find the bugs.
+
 ## What is the license of this framework
 
 This framework is licensed under the terms of the GPL v3 license. You can see the license by executing:
