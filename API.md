@@ -75,3 +75,5 @@ Name | Description
 `ASSERT_TABLE_EMPTY (MESSAGE VARCHAR(256), SCHEMA VARCHAR(128), TABLE_NAME VARCHAR(128))` | Checks if the given table is empty, providing a message to the test.
 `ASSERT_TABLE_NON_EMPTY (SCHEMA VARCHAR(128), TABLE_NAME VARCHAR(128))` | Checks if the given table is not empty.
 `ASSERT_TABLE_NON_EMPTY (MESSAGE VARCHAR(256), SCHEMA VARCHAR(128), TABLE_NAME VARCHAR(128))` | Checks if the given table is not empty, providing a message to the test.
+
+**NOTE**: If the provided message, of any of the values exceeds the precision defined here, DB2 will throw an exception that is not related to the assertion. Make sure your message is shorter than 256 chars, and the precision of the assertion is less that the provided.
