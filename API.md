@@ -1,6 +1,6 @@
 These are the API procedures that allows to run test and check your values or tables.
 
-**Note**: Try to not use any kind of operation in the values passed to the assertions. Operations like concatenations, substrings, etc., could generate exception before calling the assertion, and this could lead to an invalid errors.
+**Note**: Try to not use any kind of operation in the values passed to the assertions. Operations like concatenations, substrings, etc., could generate exception before calling the assertion, and this could lead to an invalid errors. Please check the [Usage section](Usage#test-general-structure)
 
 ## General
 
