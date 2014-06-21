@@ -1,6 +1,8 @@
 These are the API procedures that allows to run test and check your values or tables.
 
-**Note**: Try to not use any kind of operation in the values passed to the assertions. Operations like concatenations, substrings, etc., could generate exception before calling the assertion, and this could lead to an invalid errors. Please check the [Usage section](Usage#test-general-structure)
+All assertions provide two type of calls: With and without message. When there is a message, and the assertion fails, it will include the given message in the report. This could help to easily identify the reason of the fail.
+
+**Note**: Try to not use any kind of operation in the values passed to the assertions. Operations like concatenations, substrings, etc., could generate exception before calling the assertion, and this could lead to an invalid errors. Please check the [Usage section](Usage#test-general-structure) to see an example of a wrong call.
 
 ## General
 
