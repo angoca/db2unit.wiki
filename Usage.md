@@ -1,6 +1,6 @@
 ## Suite definition
 
-Each test is defined in a stored procedure without parameters and the name must start with TEST_. For example:
+Each test is defined in a stored procedure without parameters and the name must start with `TEST_` (The four letters for the word "test" in capitals, followed by an underscore). For example:
 
     TEST_CHECK_RATE()
 
@@ -8,15 +8,24 @@ And the framework will call it like:
 
     CALL TEST_CHECK_RATE();
 
-All procedures in a same given schema belong to the same test suite. A schema defines a test suite, and you run all tests in a given suite by calling the procedure: `RUN_SUITE(SCHEMA VARCHAR(128))`. For example, for the test suite `DB2INST1`, you execute:
+All procedures in a same given schema belong to the same test suite. You have two options to run your suite:
+
+ * Execute all tests that belong to a suite.
+ * Execute just one given test of a suite.
+
+As said before, a schema defines a test suite, and you can run all tests in the given suite by calling the procedure: `RUN_SUITE(SCHEMA VARCHAR(128))`. For example, for the test suite `DB2INST1`, you execute:
 
     CALL RUN_SUITE('DB2INST1');
 
 This will run all tests defined in the `DB2INST1` schema.
 
-**NOTE**: In DB2 the schemas are case sensitive. It means, if your tests suite is called 'MyTests', you should call your suite with the exact case. Instead, if your tests suite is called 'MY_TESTS', you can call it by 'My_Tests', 'MY_TESTS', or any other combination. The framework will change the case to upper if it does not find a schema with the given case.
+In contrast, if you want to execute just one test of a given suite, you need to specify the name of your test. Let's suppose you have a test called `TEST_MY_FIRST_TEST` in the same schema as the previous example `DB2UNIT`:
 
-The results will be generated in a table called REPORT_TESTS in the given schema (For the previous example, it will be generated under `DB2INST`.) It means you should have the privilege CREATE_IN on the given schema.
+    CALL RUN_SUITE('DB2INST1', 'TEST_MY_FIRST_TEST');
+
+**NOTE**: In _DB2_ the schemas are case sensitive. It means, if your tests suite is called 'MyTests', you should call your suite with the exact case. Instead, if your tests suite is called 'MY_TESTS', you can call it by 'My_Tests', 'MY_TESTS', or any other combination. The framework will change the case to capitals if it does not find a schema with the given case. The same happens for the name of the tests (procedures).
+
+The results will be generated in a table called REPORT_TESTS in the given schema (For the previous example, it will be generated under `DB2INST`.) It means you should have the privilege `CREATE_IN` on the given schema.
 
 ## Test fixtures
 
