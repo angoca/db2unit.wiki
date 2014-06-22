@@ -128,6 +128,12 @@ When a suite is executed, a lock on that suite is activated, and once the execut
 
     CALL DB2UNIT.RELEASE_LOCK('MY_SUITE');
 
+## Clean environment
+
+When a test suite execution is aborted, many global variables should still keep the old values, and that could restrict the normal execution of the following calls. In order to clean the environment, you can call the `CLEAN` procedure, and this will reset all global variables.
+
+    CALL DB2UNIT.CLEAN();
+
 ## License
 
 You can see the license of this framework by executing:
