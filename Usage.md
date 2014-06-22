@@ -113,7 +113,11 @@ Sometimes, when developing tests, the environment is not restored correctly, and
 
 You can see the license of this framework by executing:
 
-    CALL DB2UNIT.LOGGER();
+    CALL DB2UNIT.LICENSE();
+
+If you just want to check which license is used, you execute:
+
+    VALUES DB2UNIT.LICENSE();
 
 ## String too long
 
