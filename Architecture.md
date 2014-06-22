@@ -2,9 +2,10 @@ This architecture is based on the Wikipedia article about [xUnit](https://en.wik
 
 ## Test runner
 
-In order to run the tests, it is necessary to call the `RUN_SUITE` procedure with the name of the test suite.
+In order to run the tests, it is necessary to call the `RUN_SUITE` procedure with the name of the test suite, and eventually with the name of the test you want to execute.
 
     call db2unit.run_suite('MY_SUITE')
+    call db2unit.run_suite('MY_SUITE', 'TEST_MY_TEST')
 
 ## Test case
 
