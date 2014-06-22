@@ -6,26 +6,21 @@ The test execution could take a lot of time. It happens because the framework us
     db2 "SELECT * FROM myschema.REPORT_TESTS"
     db2 "SELECT * FROM DB2UNIT_1A.EXECUTION_REPORTS"
 
-## Message about concurrent execution
+## Message: There is another concurrent execution of the same test suite
 
 There is a message at the end of the execution and in the `EXECUTION_REPORTS` table that says:
 
-     There is another execution of the same test suite concurrently.                                                                 
+     There is another concurrent execution of the same test suite.                                                                 
      If not, please execute CALL DB2UNIT.RELEASE_LOCK('MY_SCHEMA')                                                     
+
+_db2unit_ has a lock mechanism that prevents concurrent executions of the same test suite. The lock is just a row with the test suite name in the table `SUITE_LOCKS`.
 
 There are two reasons for this message:
 
  * There is effectively another concurrent execution of the same test suite.
- * The last execution of that test suite did not finished correctly, and the lock was not release. You just need to execute the procedure as explained in the report, or delete the row in the table `SUITE_LOCKS`.
+ * The last execution of that test suite did not finished correctly, and the lock was not released.
 
-_db2unit_ has a lock mechanism that prevents concurrent execution of the same test suite. The lock is just a row with the test suite name in the table SUITE_LOCKS.
-
-## Message: There is another execution of the same test suite concurrently
-
-    12:21:24        85335 Initialization        There is another execution of the same test suite concurrently
-    12:21:24        85335 Initialization        If not, please execute CALL DB2UNIT.RELEASE_LOCK('TEST_DB2UNIT
-
-You could get this message when there is an execution of the same test suite in progress. This is a security to isolate executions. You have to options:
+In order to solve the problem, you have two options:
 
  * If there is really another execution, you just need to wait to finish. You can check what is happening by taking a look at the _logs_ (log4db2) or analysing the database with _db2top_ or similar tools.
  * if you are sure there is not another execution, you can release the lock manually by doing what the message says, by passing the suite name (schema).
@@ -33,6 +28,8 @@ You could get this message when there is an execution of the same test suite in 
 Way to release the lock:
 
     CALL DB2UNIT.RELEASE_LOCK('TEST_DB2UNIT');
+
+Or manually delete the corresponding row in the `SUITE_LOCKS` table.
 
 ## Execution error
 
@@ -45,13 +42,11 @@ _log4db2_ has been uninstalled and this tool is a prerequisite for _db2unit_. Re
 
 ## Message "String too long" in the report
 
-One reason you will get this message in the report is because you called an assertion with a very long message that overpass the limit of the assertion procedure. You can check the precision of the assertion procedures in the [API](API) section. The provided message to the assertion should be less than 256 characters.
-
-## Error in test
-
     String too long: "SQL0433N  Value "XXXXX"
 
-The message associate to the assertion is too long, and it cannot be processed. Reduce the quantity of characters, reinstall the tests, and finally execute again.
+One reason you will get this message in the report is because you called an assertion with a very long message that overpass the limit of the assertion procedure. You can check the precision of the assertion procedures in the [API](API) section. The provided message to the assertion should be less than 256 characters.
+
+You need to modify the messages of your test suite, reinstall it and execute it again.
 
 ## Error in report
 
