@@ -83,6 +83,10 @@ When using the assertion, try to call the assertion by passing the values and ev
     SET ACTUAL = MOD(5, 2)
     CALL DB2UNIT.ASSERT_INT_EQUALS(EXPECTED, ACTUAL);
 
+In some cases, tests do not call any assertion, because the test's objective is to check the normal execution. However, in those cases, uncontrolled exception could raise, and it is helpful to provide a message about the kind of execution (normal execution):
+
+    CALL DB2UNIT.REGISTER_MESSAGE('INSERTING A NEW PERSON');
+
 ## Autonomous execution
 
 You can control if the tests should be executed in the same transaction environment or in an independent transaction environment. This is important for test that do rollback.
