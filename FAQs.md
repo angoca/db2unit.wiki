@@ -167,3 +167,8 @@ You could arrive to a situation when you call a test suite execution you get not
 
     CALL DB2UNIT.CLEAN();
 
+## There are too many messages in the logs about 'write_in_report'
+
+You can change the log granularity by changing the _log4db2_ configuration. In order to prevent the messages about `WRITE_IN_REPORT`, you can execute this:
+
+    CALL LOGADMIN.REGISTER_LOGGER('DB2UNIT_1B.DB2UNIT.WRITE_IN_REPORT', 0);
