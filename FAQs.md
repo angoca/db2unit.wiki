@@ -170,5 +170,5 @@ You can change the log granularity by changing the _log4db2_ configuration. In o
 
 ## Message `CLI0112E  Error in assignment.` when calling `RUN_SUITE`
 
-This is due to an invalid call. Probably you are trying to execute just one test of a suite, but the `PROC_NAME` parameter should be named (`PROC_NAME => 'TEST_1'`).
+This is due to an invalid call. Probably you are trying to execute just one test of a suite, but the `PROC_NAME` parameter should be named (`PROC_NAME => 'TEST_1'`). This is the same error as SQL0420N.
     
