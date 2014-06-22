@@ -33,6 +33,10 @@ The framework has a set of assertion for all data types.
 
 For more information about the assertions, please check the [API section](https://github.com/angoca/db2unit/wiki/API).
 
+## Execution ID
+
+Each time a execution is done, an unique ID is assigned to that execution. This helps to reproduce the execution, if there are errors in a particular tests order.
+
 ## Internal status and lock
 
 In addition to the xUnit architecture, this framework has an internal status that allows to identify which component is executing. These status could appear in the reports.
