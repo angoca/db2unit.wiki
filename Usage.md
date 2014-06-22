@@ -118,6 +118,12 @@ In order to change this behavior to random, you call this:
 
 Sometimes, when developing tests, the environment is not restored correctly, and previous tests could change the behavior of following tests. This is a frequent error, and difficult to detect. In order to ease the problem, it is better to design and develop new test with non-random execution.
 
+## Clean lock
+
+When a suite is executed, a lock on that suite is activated, and once the executing is finished that lock is released. However, there are cases when the execution is aborted, and the lock is never released. In order to clean the locks for a given suite, just call:
+
+    CALL DB2UNIT.RELEASE_LOCK('MY_SUITE');
+
 ## License
 
 You can see the license of this framework by executing:
