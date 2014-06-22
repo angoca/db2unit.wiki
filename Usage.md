@@ -136,7 +136,7 @@ You can see the license of this framework by executing:
 
 If you just want to check which license is used, you execute:
 
-    VALUES DB2UNIT.LICENSE();
+    VALUES DB2UNIT.LICENSE;
 
 ## String too long
 
