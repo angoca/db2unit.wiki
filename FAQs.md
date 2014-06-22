@@ -139,6 +139,10 @@ This framework is licensed under the terms of the GPL v3 license. You can see th
 
     CALL DB2UNIT.LICENSE;
 
+If you just want to check which license is used in this framework:
+
+    VALUES DB2UNIT.LICENSE;
+
 ## Message "String too long" in the report
 
 One reason you will get this message in the report is because you called an assertion with a very long message that overpass the limit of the assertion procedure. You can check the precision of the assertion procedures in the [API](API) section. The provided message to the assertion should be less than 256 characters.
