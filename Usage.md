@@ -97,10 +97,10 @@ When using autonomous transaction, each message written to the reports, it remai
 
 However, each time a test is executed and each time a message is written, an autonomous transaction is created, and it is very expensive.
 
-You can switch the behavior of this but calling one of the following procedures (they are self-descriptive):
+You can switch the behavior of this but calling the following procedure by passing true or false, depending if autonomous execution should be activate or not:
 
-    CALL DB2UNIT.SET_AUTONOMOUS();
-    CALL DB2UNIT.SET_NON_AUTONOMOUS();
+    CALL DB2UNIT.SET_AUTONOMOUS(TRUE);
+    CALL DB2UNIT.SET_AUTONOMOUS(FALSE);
 
 In conclusion, with autonomous transactions, you are sure the messages are written, however the tests take longer. In contrast, with non-autonomous transactions, the tests are faster but you risk to lost the results of your previous tests. By default, the tests are in autonomous mode.
 
