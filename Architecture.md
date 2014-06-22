@@ -33,9 +33,25 @@ The framework has a set of assertion for all data types.
 
 For more information about the assertions, please check the [API section](https://github.com/angoca/db2unit/wiki/API).
 
-## Internal status
+## Internal status and lock
 
 In addition to the xUnit architecture, this framework has an internal status that allows to identify which component is executing. These status could appear in the reports.
+
+1. Initialization
+2. Prepare report
+3. Generate list
+4. Sort list
+5. Executing
+  a. BeforeSuite
+  b. Before
+  c. Test
+  d. After
+  e. AfterSuite
+6. Calculating time
+7. Generating reports
+8. Clean environment
+
+Also, in order to prevent concurrent executions of the same suite and generate invalid errors, a lock for each suite is activate at the suite execution, and released once it has finished. 
 
 ## Sequence diagram
 
