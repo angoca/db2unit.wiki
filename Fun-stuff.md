@@ -1,7 +1,21 @@
-db2unit is a testing framework, and the framework itself is tested with this tool. If you want to run the test, install the framework from the sources, execute the files: Tests_TEST_DB2UNIT_ASSERTIONS.sql and Tests_TEST_DB2UNIT_EXECUTION.sql against the database, and then just run the test suites:
+## Self testing
+
+_db2unit_ is a testing framework, and the framework itself is tested with this tool. If you want to run the test, install the framework from the sources, execute the files: `Tests_TEST_DB2UNIT_ASSERTIONS.sql` and `Tests_TEST_DB2UNIT_EXECUTION.sql` against the database, and then just run the test suites:
 
     CALL DB2UNIT.RUN_SUITE('TEST_DB2UNIT_EXECUTION')
     CALL DB2UNIT.RUN_SUITE('TEST_DB2UNIT_ASSERTIONS')
+
+## Projects using _db2unit_
+
+There are not too many open source projects in DB2, and that is the reason this is a small list for the moment:
+
+ * [_log4db2_](https://github.com/angoca/log4db2)
+
+## DB2 versions
+
+This is the list of DB2 versions where the framework has been used / tested:
+
+ * DB2 10.1 FP 2 on Ubuntu
 
 ## Similar projects
 
