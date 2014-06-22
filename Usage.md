@@ -27,6 +27,12 @@ In contrast, if you want to execute just one test of a given suite, you need to 
 
 The results will be generated in a table called REPORT_TESTS in the given schema (For the previous example, it will be generated under `DB2INST`.) It means you should have the privilege `CREATE_IN` on the given schema.
 
+If you execute `RUN_SUITE` without any parameter or with null, you will execute the test suite of the current schema. The following three are equivalent:
+
+    CALL RUN_SUITE();
+    CALL RUN_SUITE(NULL);
+    CALL RUN_SUITE(CURRENT SCHEMA);
+
 ### Execution ID
 
 Each call to `RUN_SUITE` is done, a unique ID is associated to that execution. This allows to identify every single execution. Eventually, you will face cases where a particular order of tests generate errors. For theses cases, you can execute the tests in the same order by providing the ID of the execution that generated the errors.
