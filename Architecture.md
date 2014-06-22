@@ -41,12 +41,7 @@ In addition to the xUnit architecture, this framework has an internal status tha
 2. Prepare report
 3. Generate list
 4. Sort list
-5. Executing
-5.1. BeforeSuite
-5.2. Before
-5.3. Test
-5.4. After
-5.5. AfterSuite
+5. Executing (a. BeforeSuite. b. Before. c. Test. d. After. e. AfterSuite)
 6. Calculating time
 7. Generating reports
 8. Clean environment
