@@ -8,6 +8,7 @@ All assertions provide two type of calls: With and without message. When there i
 
 Name | Description
 -----|------------
+`REGISTER_MESSAGE (MESSAGE VARCHAR(256))` | Register a message for the test, and it will be used if an exception is raised.
 `FAIL ()` | Fail the test.
 `FAIL (MESSAGE VARCHAR(256))` | Fail the test, providing a message.
 
