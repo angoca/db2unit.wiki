@@ -171,4 +171,15 @@ You can change the log granularity by changing the _log4db2_ configuration. In o
 ## Message `CLI0112E  Error in assignment.` when calling `RUN_SUITE`
 
 This is due to an invalid call. Probably you are trying to execute just one test of a suite, but the `PROC_NAME` parameter should be named (`PROC_NAME => 'TEST_1'`). This is the same error as SQL0420N.
-    
+
+# Message "Previous execution ID (PREV_EXEC_ID) and a test name (PROC_NAME) were given"
+
+When you see a message like this:
+
+    Previous execution ID (PREV_EXEC_ID) and a test name (PROC_NAME) were given (0, test_1)
+
+It means that you called the `RUN_SUITE` procedure with three parameters. The first one is mandatory, and you could pass any or none of the two others. However, you cannot pass the three parameters:
+
+ * SCHEMA_NAME: Execute the given suite.
+ * SCHEMA_NAME and PREV_EXEC_ID: For self testing. Actually, you should never use this kind of call.
+ * SCHEMA_NAME and PROC_NAME: Execute the given test name that is in the given suite.
