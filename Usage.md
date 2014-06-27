@@ -150,6 +150,12 @@ When a test suite execution is aborted, many global variables should still keep 
 
     CALL DB2UNIT.CLEAN();
 
+## Reset framework tables
+
+You could eventually need to clean all the content of the framework tables (old tests, invalid schemas, etc.). In order to do that you can call the following procedure that delete all rows and drop all registered `REPORT_TABLES` at once:
+
+    CALL DB2UNIT.RESET_TABLES();
+
 ## License
 
 You can see the license of this framework by executing:
