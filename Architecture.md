@@ -56,6 +56,12 @@ Also, in order to prevent concurrent executions of the same suite and generate i
 
 This diagram shows the interactions of this framework. You as user of this framework should develop the _suite_ in order to test you _testedRoutine_:
 
-![db2unit-sequence-diagram](https://raw.githubusercontent.com/angoca/db2unit/master/doc/db2unit-Sequence.png)
+![db2unit-sequence-diagram](https://raw.githubusercontent.com/angoca/db2unit/master/doc/db2unit-Sequence-diagram.png)
 
 Diagram develop at https://www.websequencediagrams.com/#
+
+## ER diagram
+
+All objects are defined in the database. The following diagram explain how the objects are distributed:
+
+![db2unit-ER-diagram](https://raw.githubusercontent.com/angoca/db2unit/master/doc/db2unit-ER-diagram.png)
