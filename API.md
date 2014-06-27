@@ -80,3 +80,17 @@ Name | Description
 `ASSERT_TABLE_NON_EMPTY (MESSAGE VARCHAR(256), SCHEMA VARCHAR(128), TABLE_NAME VARCHAR(128))` | Checks if the given table is not empty, providing a message to the test.
 
 **NOTE**: If the provided message, of any of the values exceeds the precision defined here, DB2 will throw an exception that is not related to the assertion. Make sure your message is shorter than 256 chars, and the precision of the assertion is less that the provided.
+
+# RUN_SUITE
+
+This is the main procedure of this framework. It can be called in three ways
+
+1. All tests in a suite
+2. A test in a suite
+3. Self-testing (not direct call)
+
+Also, it returns an error code about the execution:
+
+ * 0: no errors in execution, all tests passed.
+ * 1: At least one test failed or had an error.
+ * 2: Error executing this procedure. 
