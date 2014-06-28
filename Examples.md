@@ -63,6 +63,10 @@ Each time a suite is executed, it will have an execution ID. This allows to see 
 
 The suite report has the name of the test, the status, the elapsed time, and messages about the execution.
 
-The status means how the test was finished. The possible values are Passed, Failed (the assertion execution failed), Error (before the assertion, the test failed.)
+The status means how the test was finished. The possible values are:
+
+ * Passed
+ * Failed (the assertion execution failed)
+ * Error (before the assertion, the test failed.)
 
 The messages always include the name of the test, but in the case of an error or a failure, it will include relative messages. In the case of a failed assertion, it will show the expected valued and the actual value.
