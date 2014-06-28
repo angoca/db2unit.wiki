@@ -190,7 +190,15 @@ It means that you called the `RUN_SUITE` procedure with three parameters. The fi
  * SCHEMA_NAME and PREV_EXEC_ID: For self testing. Actually, you should never use this kind of call.
  * SCHEMA_NAME and PROC_NAME: Execute the given test name that is in the given suite.
 
-# Error "" when executing installation from PowerShell
+# Error "PSSecurityException" when executing installation from PowerShell
+
+Like this:
+
+    No se puede cargar el archivo C:\Users\AngocA\Documents\GitHub\db2unit\src\test\scripts\init-dev.ps1 porque en el sistema está deshabilitada la ejecución de scripts. Vea "get-help about_signing" para obtener más información.
+    En línea: 1 Carácter: 15
+        + .\init-dev.ps1 <<<<
+        + CategoryInfo          : NotSpecified: (:) [], PSSecurityException
+        + FullyQualifiedErrorId : RuntimeException
 
 The PowerShell scripts are not allowed to be executed by default. You should change this policy in order to execute these scripts. You execute PowerShell as **administrator**, and run this:
 
