@@ -59,7 +59,7 @@ Then, you will have the following output:
 
 The upper part shows a report about the current test suite execution. The downer part is a general information (common for all suites executions.)
 
-Each time a suite is executed, it will have an execution ID. This allows to see the results of a specific execution. The execution ID is stored in the EXECUTION_REPORTS table and in the REPORT_TESTS table for the current suite.
+Each time a suite is executed, it will have an execution ID. This allows to see the results of a specific execution. The execution ID is stored in the `EXECUTION_REPORTS` table and in the `REPORT_TESTS` table for the current suite.
 
 The suite report has the name of the test, the status, the elapsed time, and messages about the execution.
 
