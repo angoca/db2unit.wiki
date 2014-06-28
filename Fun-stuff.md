@@ -5,6 +5,10 @@ _db2unit_ is a testing framework, and the framework itself is tested with this t
     CALL DB2UNIT.RUN_SUITE('TEST_DB2UNIT_EXECUTION')
     CALL DB2UNIT.RUN_SUITE('TEST_DB2UNIT_ASSERTIONS')
 
+For more information visit these pages"
+
+ * https://github.com/angoca/db2unit/wiki/Install-from-sources
+
 ## Projects using _db2unit_
 
 There are not too many open source projects in DB2, and that is the reason this is a small list for the moment:
