@@ -40,6 +40,8 @@ Or manually delete the corresponding row in the `SUITE_LOCKS` table.
 
 _log4db2_ has been uninstalled and this tool is a prerequisite for _db2unit_. Reinstall an updated version.
 
+For more information visit this section: https://github.com/angoca/db2unit/wiki/Install#log4db2-prerequisite
+
 ## Message "String too long" in the report
 
     String too long: "SQL0433N  Value "XXXXX"
@@ -69,6 +71,8 @@ The next error message appears when installing:
 
 This means that _log4db2_ is not installed in the database. Please visit the [log4db2 site](https://github.com/angoca/log4db2) to install it in your database before installing _db2unit_.
 
+For more information visit this section: https://github.com/angoca/db2unit/wiki/Install#log4db2-prerequisite
+
 ## Error `DUIN1` when installing (Step 5 or higher)
 
 The next error message appears when installing:
@@ -77,6 +81,8 @@ The next error message appears when installing:
     is not installed. Step 5".  SQLSTATE=DUIN1
 
 The _log4db2_ version is not recognized. Please visit the [log4db2 site](https://github.com/angoca/log4db2) to install a correct version in your database.
+
+For more information visit this section: https://github.com/angoca/db2unit/wiki/Install#log4db2-prerequisite
 
 ## How to test a not published function or procedure
 
