@@ -61,6 +61,8 @@ In order to run the installation, it is necessary to indicate where the installa
 
 To ease this part, the _init_ script will set the value of this variable, and it will be set based on the `DB2UNIT_PATH` variable.
 
+**NOTE**: The installation process changes the DB2's internal `CURRENT PATH` special register (`SYSTEM PATH, CURRENT USER`).
+
 ### UNIX like
 
     tar -zxf db2unit.tar.gz
