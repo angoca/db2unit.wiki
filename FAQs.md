@@ -189,3 +189,9 @@ It means that you called the `RUN_SUITE` procedure with three parameters. The fi
  * SCHEMA_NAME: Execute the given suite.
  * SCHEMA_NAME and PREV_EXEC_ID: For self testing. Actually, you should never use this kind of call.
  * SCHEMA_NAME and PROC_NAME: Execute the given test name that is in the given suite.
+
+# Error "" when executing installation from PowerShell
+
+The PowerShell scripts are not allowed to be executed by default. You should change this policy in order to execute these scripts. You execute PowerShell as **administrator**, and run this:
+
+    Set-ExecutionPolicy unrestricted
