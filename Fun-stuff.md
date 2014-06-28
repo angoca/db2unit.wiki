@@ -5,9 +5,9 @@ _db2unit_ is a testing framework, and the framework itself is tested with this t
     CALL DB2UNIT.RUN_SUITE('TEST_DB2UNIT_EXECUTION')
     CALL DB2UNIT.RUN_SUITE('TEST_DB2UNIT_ASSERTIONS')
 
-For more information visit these pages"
+For more information visit this page"
 
- * https://github.com/angoca/db2unit/wiki/Install-from-sources
+ * https://github.com/angoca/db2unit/wiki/Install-from-sources#run-test
 
 ## Projects using _db2unit_
 
