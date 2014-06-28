@@ -105,6 +105,14 @@ If you have any problem, please visit the [FAQs](FAQs) section or put an [issue]
 
 You can also [install the framework from the sources](Install from sources), not from a release. This will allow to execute the tests, the example, or use an older or newer version.
 
+### Error codes
+
+Once the installation script finish its execution, it returns an error code. This could be helpful if you integrate _db2unit_ in an installation chain. The error codes are:
+
+ * 0: Installation success.
+ * 1: There were errors during the installations.
+ * 2: There is not an established connection to any database.
+
 ## Reinstalling
 
 If you want to reinstall the framework, you use the `reinstall` command (`reinstall.bat`, `reinstall.ps1` or `reinstall`).
