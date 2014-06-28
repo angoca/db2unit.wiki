@@ -10,6 +10,12 @@ db2unit | log4db2 | Tested
 --------|---------|-------
 Version 1A | Version 1B (>= 2014-04-21) | 1B, 1RC
 
+### log4db2 prerequisite
+
+As said before, _log4db2_ is a prerequisite to install this framework. You can download the sources it from https://github.com/angoca/log4db2 and then installed. However, if you do not want to use that software, you can install a fake _log4db2_ from: https://github.com/angoca/log4db2/tree/master/src/examples/sql-pl/disable
+
+The files there allow you to create the necessary tables and empty procedures from _log4db2_. This framework will use the fake procedures, and this does not generate any impact. The only thing, is that you will not log any operation of _db2unit_ and sometimes, messages could be better explained in the logs.
+
 ## Retrieve installation files (release)
 
 First, you need to retrieve a release that contains the files for the installation. These files are part of the sources, but they do not contain the tests, nor the examples.
@@ -96,8 +102,3 @@ Once you are sure a given version of this framework is not longer used in your d
 
 If you want to uninstall the framework you just call the 'uninstall'.
 
-## log4db2 prerequisite
-
-As said before, _log4db2_ is a prerequisite to install this framework. You can download the sources it from https://github.com/angoca/log4db2 and then installed. However, if you do not want to use that software, you can install a fake _log4db2_ from: https://github.com/angoca/log4db2/tree/master/src/examples/sql-pl/disable
-
-The files there allow you to create the necessary tables and empty procedures from _log4db2_. This framework will use the fake procedures, and this does not generate any impact. The only thing, is that you will not log any operation of _db2unit_ and sometimes, messages could be better explained in the logs.
