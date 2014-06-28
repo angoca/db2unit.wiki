@@ -16,6 +16,21 @@ As said before, _log4db2_ is a prerequisite to install this framework. You can d
 
 The files there allow you to create the necessary tables and empty procedures from _log4db2_. This framework will use the fake procedures, and this does not generate any impact. The only thing, is that you will not log any operation of _db2unit_ and sometimes, messages could be better explained in the logs.
 
+### Steps to check _log4db2_
+
+When installing, there are several steps to check if _log4db2_ is installed. If that utility is not present, or incorrectly installed, you can face an error like this:
+
+    log4db2 is not installed. Step X
+
+X represents any of the following steps.
+
+1. Check `LOGGER` module in `LOGGER_X` schema.
+2. Check public `LOGGER` module.
+3. Check `LOG` procedure in `LOGGER` module.
+4. Check `GET_LOGGER` procedure in `LOGGER` module.
+5. Check date.
+6. Test the _log4db2_ procedures for no errors.
+
 ## Retrieve installation files (release)
 
 First, you need to retrieve a release that contains the files for the installation. These files are part of the sources, but they do not contain the tests, nor the examples.
@@ -101,4 +116,3 @@ Once you are sure a given version of this framework is not longer used in your d
 ## Uninstalling
 
 If you want to uninstall the framework you just call the 'uninstall'.
-
