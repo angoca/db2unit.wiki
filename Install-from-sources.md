@@ -55,23 +55,36 @@ Make sure to put the dot before the command. This will 'source' the values and u
 
 After the install, all statements should have been successful.
 
-## Run test
+## Install & Run tests
 
-TODO FIXME
-
-Once you have installed the program, you can execute the test to verify the tool. You just need to call the `allTests` (with the corresponding extension for your environment.)
+There is a script that allows you to install all tests from a suite, an execute them. You can control the behavior according to its parameters. The tool exist for the three supported consoles (bash, CMD.exe, PowerShell).
 
     . ./allTest  -- Linux
     allTest      -- Windows
     .\allTest    -- Windows PowerShell
 
-Once execute, it will call every single test suite and you can see the output. You have to press enter between calls.
+The parameters to control the execution are:
 
-If you want to run one specific test suite, you use the `test` script
+ * No parameters : The script executes the suites with pauses in between. It means, you have to press enter in each step.
+ * -np : Executes the installed suites without pauses in between. This is useful for Benchmarking.
 
-    . ./test ../sql-pl/TestLogs.sql  -- Linux
-    test ..\sql-pl\TestLogs.sql      -- Windows
-    .\test ..\sql-pl\TestLogs.sql    -- Windows PowerShell
+When no parameters are given, the script will install and execute the tests.
+
+On the other hand, when -np is passed, it will measure the time for the complete execution (Start time, End time, Elapse time).
+
+### `test`
+
+For each suite, this script calls another one to install or, install and execute. The other script is `test` and can be adapted for any suite. These are some examples:
+
+    . ./test ../sql-pl/TestLogs.sql x  -- Linux
+    test ..\sql-pl\TestLogs.sql i x    -- Windows
+    .\test ..\sql-pl\TestLogs.sql i    -- Windows PowerShell
+
+This script receives three parameter: `SCHEMA`, `OPTION_1` and `OPTION_2`.
+
+ * The schema is the name of the suite to execute.
+ * When `i` is one of the options, it means it will be installed.
+ * When `x` is one of the options, it means that the suite will be executed.
 
 ## Examples
 
