@@ -86,6 +86,10 @@ This script receives three parameter: `SCHEMA`, `OPTION_1` and `OPTION_2`.
  * When `i` is one of the options, it means it will be installed.
  * When `x` is one of the options, it means that the suite will be executed.
 
+***
+
+If you want to check how does it work, you can check the [Travis-CI execution output](https://travis-ci.org/angoca/db2unit/builds).
+
 ## Examples
 
 In a similar way to the tests, you can execute the examples. For more information, please visit the [Running examples](Examples) section.
