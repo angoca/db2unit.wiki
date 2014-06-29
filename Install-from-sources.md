@@ -33,6 +33,12 @@ These variables are initialized via the `init-dev` script. However, they are alw
 
 Before installing the scripts in a database, a connection to it has to be established. If not, an error will be raised.
 
+**NOTE**: There should exist the `SYSTOOLSPACE` before execute the tests, because one of them uses `ADMID_DROP_SCHEMA`.
+
+    CREATE TABLESPACE SYSTOOLSPACE IN IBMCATGROUP 
+      MANAGED BY AUTOMATIC STORAGE USING STOGROUP IBMSTOGROUP
+      EXTENTSIZE 4
+
 ### Linux/UNIX/Mac OS:
 
     cd src/test/scripts
