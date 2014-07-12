@@ -9,6 +9,14 @@ For more information visit this page"
 
  * https://github.com/angoca/db2unit/wiki/Install-from-sources#run-test
 
+## Continuous Integration
+
+This framework is part of the continuous integration with Travis-CI. Each time a block of code is published, it will be tested and the results can be seen in the right column of this text (failing or passing.)
+
+You can see the output by looking the jobs at https://travis-ci.org/angoca/db2unit
+
+This is a great feature to ensure that the _db2unit_ code is self tested and the tests work. This integration shows how this framework has been developed following the TDD (Test Driven Development) guidelines.
+
 ## Projects using _db2unit_
 
 There are not too many open source projects in DB2, and that is the reason this is a small list for the moment:
