@@ -12,19 +12,6 @@ Name | Description
 `FAIL ()` | Fail the test.
 `FAIL (MESSAGE VARCHAR(256))` | Fail the test, providing a message.
 
-## Strings
-
-These assertions are for char and varchar data type.
-
-Name | Description
------|------------
-`ASSERT_STRING_EQUALS (EXPECTED VARCHAR(32672), ACTUAL VARCHAR(32672))` | Compares two strings.
-`ASSERT_STRING_EQUALS (MESSAGE VARCHAR(256), EXPECTED VARCHAR(32672), ACTUAL VARCHAR(32672))` | Compares two strings, providing a message to the test.
-`ASSERT_STRING_NULL (STRING VARCHAR(32672))` | Checks if the given string is null.
-`ASSERT_STRING_NULL (MESSAGE VARCHAR(256), STRING VARCHAR(32672))` | Checks if the given string is null, providing a message to the test.
-`ASSERT_STRING_NOT_NULL (STRING VARCHAR(32672))` | Checks if the given string is not null.
-`ASSERT_STRING_NOT_NULL (MESSAGE VARCHAR(256), STRING VARCHAR(32672))` | Checks if the given string is not null, providing a message to the test.
-
 ## Booleans
 
 These tests are for boolean data type.
@@ -42,6 +29,19 @@ Name | Description
 `ASSERT_BOOLEAN_NOT_NULL (CONDITION BOOLEAN)` | Checks if the given boolean is not null.
 `ASSERT_BOOLEAN_NOT_NULL (MESSAGE VARCHAR(256), CONDITION BOOLEAN)` | Checks if the given boolean is not null, providing a message to the test.
 
+## Decimals
+
+These tests are for real, double, float and decfloat data types.
+
+Name | Description
+-----|------------
+`ASSERT_DEC_EQUALS (EXPECTED DOUBLE, ACTUAL DOUBLE)` | Compares two decimals.
+`ASSERT_DEC_EQUALS (MESSAGE VARCHAR(256), EXPECTED DOUBLE, ACTUAL DOUBLE)` | Compares two decimals, providing a message to the test.
+`ASSERT_DEC_NULL (VALUE DOUBLE)` | Checks if the given decimal is null.
+`ASSERT_DEC_NULL (MESSAGE VARCHAR(256), VALUE DOUBLE)` | Checks if the given decimal is null, providing a message of the test.
+`ASSERT_DEC_NOT_NULL (VALUE DOUBLE)` | Checks if the given decimal is not null.
+`ASSERT_DEC_NOT_NULL (MESSAGE VARCHAR(256), OBJECT DOUBLE)` | Checks if the given decimal is not null, providing a message to the test.
+
 ## Integers
 
 These tests are for smallint, int, and bigint data types.
@@ -55,18 +55,18 @@ Name | Description
 `ASSERT_INT_NOT_NULL (VALUE BIGINT)` | Checks if the given integer is not null.
 `ASSERT_INT_NOT_NULL (MESSAGE VARCHAR(256), VALUE BIGINT)` | Checks if the given integer is not null, providing a message to the test.
 
-## Decimals
+## Strings
 
-These tests are for real, double, float and decfloat data types.
+These assertions are for char and varchar data type.
 
 Name | Description
 -----|------------
-`ASSERT_DEC_EQUALS (EXPECTED DOUBLE, ACTUAL DOUBLE)` | Compares two decimals.
-`ASSERT_DEC_EQUALS (MESSAGE VARCHAR(256), EXPECTED DOUBLE, ACTUAL DOUBLE)` | Compares two decimals, providing a message to the test.
-`ASSERT_DEC_NULL (VALUE DOUBLE)` | Checks if the given decimal is null.
-`ASSERT_DEC_NULL (MESSAGE VARCHAR(256), VALUE DOUBLE)` | Checks if the given decimal is null, providing a message of the test.
-`ASSERT_DEC_NOT_NULL (VALUE DOUBLE)` | Checks if the given decimal is not null.
-`ASSERT_DEC_NOT_NULL (MESSAGE VARCHAR(256), OBJECT DOUBLE)` | Checks if the given decimal is not null, providing a message to the test.
+`ASSERT_STRING_EQUALS (EXPECTED VARCHAR(32672), ACTUAL VARCHAR(32672))` | Compares two strings.
+`ASSERT_STRING_EQUALS (MESSAGE VARCHAR(256), EXPECTED VARCHAR(32672), ACTUAL VARCHAR(32672))` | Compares two strings, providing a message to the test.
+`ASSERT_STRING_NULL (STRING VARCHAR(32672))` | Checks if the given string is null.
+`ASSERT_STRING_NULL (MESSAGE VARCHAR(256), STRING VARCHAR(32672))` | Checks if the given string is null, providing a message to the test.
+`ASSERT_STRING_NOT_NULL (STRING VARCHAR(32672))` | Checks if the given string is not null.
+`ASSERT_STRING_NOT_NULL (MESSAGE VARCHAR(256), STRING VARCHAR(32672))` | Checks if the given string is not null, providing a message to the test.
 
 ## Tables
 
