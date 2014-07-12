@@ -29,6 +29,31 @@ Name | Description
 `ASSERT_BOOLEAN_NOT_NULL (CONDITION BOOLEAN)` | Checks if the given boolean is not null.
 `ASSERT_BOOLEAN_NOT_NULL (MESSAGE VARCHAR(256), CONDITION BOOLEAN)` | Checks if the given boolean is not null, providing a message to the test.
 
+## Datetime
+
+These tests are for timestamps, date and time data types.
+
+Name | Description
+-----|------------
+`ASSERT_TIMESTAMP_EQUALS (EXPECTED TIMESTAMP, ACTUAL TIMESTAMP)` | Compares two timestamps.
+`ASSERT_TIMESTAMP_EQUALS (MESSAGE VARCHAR(256), EXPECTED TIMESTAMP, ACTUAL TIMESTAMP)` | Compares two timestamps, providing a message to the test.
+`ASSERT_TIMESTAMP_NULL (VALUE TIMESTAMP)` | Checks if the given timestamp is null.
+`ASSERT_TIMESTAMP_NULL (MESSAGE VARCHAR(256), VALUE TIMESTAMP)` | Checks if the given timestamp is null, providing a message of the test.
+`ASSERT_TIMESTAMP_NOT_NULL (VALUE TIMESTAMP)` | Checks if the given timestamp is not null.
+`ASSERT_TIMESTAMP_NOT_NULL (MESSAGE VARCHAR(256), OBJECT TIMESTAMP)` | Checks if the given timestamp is not null, providing a message to the test.
+`ASSERT_DATE_EQUALS (EXPECTED DATE, ACTUAL DATE)` | Compares two dates.
+`ASSERT_DATE_EQUALS (MESSAGE VARCHAR(256), EXPECTED DATE, ACTUAL DATE)` | Compares two dates, providing a message to the test.
+`ASSERT_DATE_NULL (VALUE DATE)` | Checks if the given date is null.
+`ASSERT_DATE_NULL (MESSAGE VARCHAR(256), VALUE DATE)` | Checks if the given date is null, providing a message of the test.
+`ASSERT_DATE_NOT_NULL (VALUE DATE)` | Checks if the given date is not null.
+`ASSERT_DATE_NOT_NULL (MESSAGE VARCHAR(256), OBJECT DATE)` | Checks if the given date is not null, providing a message to the test.
+`ASSERT_TIME_EQUALS (EXPECTED TIME, ACTUAL TIME)` | Compares two times.
+`ASSERT_TIME_EQUALS (MESSAGE VARCHAR(256), EXPECTED TIME, ACTUAL TIME)` | Compares two times, providing a message to the test.
+`ASSERT_TIME_NULL (VALUE TIME` | Checks if the given time is null.
+`ASSERT_TIME_NULL (MESSAGE VARCHAR(256), VALUE TIME)` | Checks if the given time is null, providing a message of the test.
+`ASSERT_TIME_NOT_NULL (VALUE TIME)` | Checks if the given time is not null.
+`ASSERT_TIME_NOT_NULL (MESSAGE VARCHAR(256), OBJECT TIME)` | Checks if the given time is not null, providing a message to the test.
+
 ## Decimals
 
 These tests are for real, double, float and decfloat data types.
