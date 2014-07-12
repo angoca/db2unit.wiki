@@ -6,8 +6,8 @@ All assertions provide two type of calls: With and without message. When there i
 
 ## General
 
-Name | Description
------|------------
+Signature | Description
+----------|------------
 `REGISTER_MESSAGE (MESSAGE VARCHAR(256))` | Register a message for the test, and it will be used if an exception is raised.
 `FAIL ()` | Fail the test.
 `FAIL (MESSAGE VARCHAR(256))` | Fail the test, providing a message.
@@ -16,8 +16,8 @@ Name | Description
 
 These tests are for boolean data type.
 
-Name | Description
------|------------
+Signature | Description
+----------|------------
 `ASSERT_BOOLEAN_EQUALS (EXPECTED VARCHAR(32672), ACTUAL VARCHAR(32672))` | Compares two booleans.
 `ASSERT_BOOLEAN_EQUALS (MESSAGE VARCHAR(256), EXPECTED VARCHAR(32672), ACTUAL VARCHAR(32672))` | Compares two booleans, providing a message to the test.
 `ASSERT_BOOLEAN_TRUE (CONDITION BOOLEAN)` | Checks if the given BOOLEAN has a value of TRUE.
@@ -33,8 +33,8 @@ Name | Description
 
 These tests are for timestamps, date and time data types.
 
-Name | Description
------|------------
+Signature | Description
+----------|------------
 `ASSERT_TIMESTAMP_EQUALS (EXPECTED TIMESTAMP, ACTUAL TIMESTAMP)` | Compares two timestamps.
 `ASSERT_TIMESTAMP_EQUALS (MESSAGE VARCHAR(256), EXPECTED TIMESTAMP, ACTUAL TIMESTAMP)` | Compares two timestamps, providing a message to the test.
 `ASSERT_TIMESTAMP_NULL (VALUE TIMESTAMP)` | Checks if the given timestamp is null.
@@ -58,8 +58,8 @@ Name | Description
 
 These tests are for real, double, float and decfloat data types.
 
-Name | Description
------|------------
+Signature | Description
+----------|------------
 `ASSERT_DEC_EQUALS (EXPECTED DOUBLE, ACTUAL DOUBLE)` | Compares two decimals.
 `ASSERT_DEC_EQUALS (MESSAGE VARCHAR(256), EXPECTED DOUBLE, ACTUAL DOUBLE)` | Compares two decimals, providing a message to the test.
 `ASSERT_DEC_NULL (VALUE DOUBLE)` | Checks if the given decimal is null.
@@ -84,8 +84,8 @@ Name | Description
 
 These assertions are for char and varchar data type.
 
-Name | Description
------|------------
+Signature | Description
+----------|------------
 `ASSERT_STRING_EQUALS (EXPECTED VARCHAR(32672), ACTUAL VARCHAR(32672))` | Compares two strings.
 `ASSERT_STRING_EQUALS (MESSAGE VARCHAR(256), EXPECTED VARCHAR(32672), ACTUAL VARCHAR(32672))` | Compares two strings, providing a message to the test.
 `ASSERT_STRING_NULL (STRING VARCHAR(32672))` | Checks if the given string is null.
@@ -95,8 +95,8 @@ Name | Description
 
 ## Tables
 
-Name | Description
------|------------
+Signature | Description
+----------|------------
 `ASSERT_TABLE_EQUALS (EXPECTED_SCHEMA VARCHAR(128), EXPECTED_TABLE_NAME VARCHAR(128), ACTUAL_SCHEMA VARCHAR(128), ACTUAL_TABLE_NAME VARCHAR(128))` | Compares two tables in structure and content.
 `ASSERT_TABLE_EQUALS (MESSAGE VARCHAR(256), EXPECTED_SCHEMA VARCHAR(128), EXPECTED_TABLE_NAME VARCHAR(128), ACTUAL_SCHEMA VARCHAR(128), ACTUAL_TABLE_NAME VARCHAR(128))` | Compares two tables in structure and content, providing a message to the test.
 `ASSERT_TABLE_EMPTY (SCHEMA VARCHAR(128), TABLE_NAME VARCHAR(128))` | Checks if the given table is empty.
