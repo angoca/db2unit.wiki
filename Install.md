@@ -25,7 +25,7 @@ When installing, there are several steps to check if _log4db2_ is installed. If 
 
     log4db2 is not installed. Step X
 
-X represents any of the following steps.
+X represents any of the following steps of the check process:
 
 1. Check `LOGGER` module in `LOGGER_X` schema.
 2. Check public `LOGGER` module.
