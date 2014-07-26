@@ -2,7 +2,7 @@
 
 These are the features added in this release.
 
- * The main feature in this release was the integration with Travis-CI. This is a free Continuous Integration server, and many of the new features are related in some way to this integration.
+ * The main feature in this release was the integration with [Travis-CI](https://travis-ci.org/angoca/db2unit). This is a free Continuous Integration server, and many of the new features are related in some way to this integration.
  * Set of assertions to test datetime (timestamp, date, time). More information in the [API](API#datetime) section.
  * New procedure to associate a message with a test, when the test does not have assertions. A typical case to test the correct execution. More information in the [API](API#general) section.
  * Way to execute just one test from a suite. More information in the [Usage](Usage#suite-definition) section.
