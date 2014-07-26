@@ -21,7 +21,7 @@ This will run all tests defined in the `DB2INST1` schema.
 
 In contrast, if you want to execute just one test of a given suite, you need to specify the name of your test. Let's suppose you have a test called `TEST_MY_FIRST_TEST` in the same schema as the previous example `DB2UNIT`:
 
-    CALL RUN_SUITE('DB2INST1', 'TEST_MY_FIRST_TEST');
+    CALL RUN_SUITE('DB2INST1', PROC_NAME => 'TEST_MY_FIRST_TEST');
 
 **NOTE**: In _DB2_ the schemas are case sensitive. It means, if your tests suite is called 'MyTests', you should call your suite with the exact case. Instead, if your tests suite is called 'MY_TESTS', you can call it by 'My_Tests', 'MY_TESTS', or any other combination. The framework will change the case to capitals if it does not find a schema with the given case. The same happens for the name of the tests (procedures).
 
