@@ -10,8 +10,8 @@ This is the correspondence table between _db2unit_ version and _log4db2_ version
 
 db2unit | log4db2 | Tested
 --------|---------|-------
-Version 1B | Version 1B (>= 2014-04-21) | 1B, 1RC
-Version 1A | Version 1B (>= 2014-04-21) | 1B, 1RC
+Version 1B (2014-07-26) | Version 1B (>= 2014-04-21) | 1B, 1RC
+Version 1A (2014-05-11) | Version 1B (>= 2014-04-21) | 1B, 1RC
 
 ### log4db2 prerequisite
 
