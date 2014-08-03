@@ -103,4 +103,4 @@ All objects are defined in the database. The following diagram explain how the o
                                  | * Message_Report |
                                  +------------------+
 
-There are other tables that are just too anchor the limits (Max_Values, Max_String and Max_Signal) and for the license.
+There are other tables that are just too anchor the limits (`Max_Values`, `Max_String` and `Max_Signal`) and for the license.
