@@ -71,24 +71,36 @@ All objects are defined in the database. The following diagram explain how the o
     * Mandatory field.
     o Optional field.
 
-    +-----------+            +------------+
-    | SUITE     |=====- - - <| SUITE_LOCK |
-    +-----------+            +------------+
+    +--------------+            +--------------+
+    | SUITE        |=====- - -|<| SUITE_LOCK   |
+    | # Suite_Name |            | # Suite_Name |
+    +--------------+            +--------------+
           ||
-          ||                +-------+
-          ''  ++======- - -<| SORTS |
-          ''  ||            +-------+
-          ''  ||
-          -A- ||
-    +-----------------+
-    | SUITE_EXECUTION |
-    +-----------------+
-          -V- ||
-          ''  ||
-          ''  ||            +-------------+
-          ''  ++======- - -<| REPORT_TEST |
-          ||                +-------------+
+          ||                +----------------+
+          ''  ++====- - - -<| SORTS          |
+          ''  ||            | # Suite_Name   |
+          ''  ||            | # Execution_ID |
+          -A- ||            | # Position     |
+    +-----------------+     | * Proc_Name    |
+    | SUITE_EXECUTION |     +----------------+
+    | # Suite_Name    |
+    | # Execution_ID  |     +----------------+
+    +-----------------+     | REPORT_TEST    |
+          -V- ||            | * Date         |
+          ''  ||            | * Suite_Name   |
+          ''  ||            | * Execution_ID |
+          ''  ++======- - -<| o Test_Name    |
+          ||                | o Final_State  |
+          ||                | o Time         |
+          ||                | * Message      |
+          ||                +----------------+
           ||
-    +-----------+           +------------------+
-    | EXECUTION |====- - - <| EXECUTION_REPORT |
-    +-----------+           +------------------+
+    +----------------+           +------------------+
+    | EXECUTION      |====- - - <| EXECUTION_REPORT |
+    | # Execution_ID |           | * Date           |
+    +----------------+           | * Execution_ID   |
+                                 | * Status         |
+                                 | * Message_Report |
+                                 +------------------+
+
+There are other tables that are just too anchor the limits (Max_Values, Max_String and Max_Signal) and for the license.
