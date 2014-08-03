@@ -65,3 +65,30 @@ Diagram develop at https://www.websequencediagrams.com/#
 All objects are defined in the database. The following diagram explain how the objects are distributed:
 
 ![db2unit-ER-diagram](https://raw.githubusercontent.com/angoca/db2unit/master/doc/db2unit-ER-diagram.png)
+
+    First line: Table's name
+    # Primary key (mandatory.)
+    * Mandatory field.
+    o Optional field.
+
+    +-----------+            +------------+
+    | SUITE     |=====- - - <| SUITE_LOCK |
+    +-----------+            +------------+
+          ||
+          ||                +-------+
+          ''  ++======- - -<| SORTS |
+          ''  ||            +-------+
+          ''  ||
+          -A- ||
+    +-----------------+
+    | SUITE_EXECUTION |
+    +-----------------+
+          -V- ||
+          ''  ||
+          ''  ||            +-------------+
+          ''  ++======- - -<| REPORT_TEST |
+          ||                +-------------+
+          ||
+    +-----------+           +------------------+
+    | EXECUTION |====- - - <| EXECUTION_REPORT |
+    +-----------+           +------------------+
