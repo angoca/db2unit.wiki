@@ -104,3 +104,5 @@ All objects are defined in the database. The following diagram explain how the o
                                  +------------------+
 
 There are other tables that are just too anchor the limits (`Max_Values`, `Max_String` and `Max_Signal`) and for the license.
+
+The `Report_Test` table exist in the schema of each suite. It means that there are as much as `Report_Test` tables as executed suites. There is also one in the installation schema, but it is just the skeleton for the others.
