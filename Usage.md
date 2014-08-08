@@ -181,9 +181,11 @@ You can integrate your test suites into a Continuous Integration system by retri
 
 This procedure will generate two files:
 
- * Linux
+ * Linux/Mac/UNIX
    * `/tmp/listOfTestSuites` - Script that contains all suites in a random order, and with the necessary code to check the return code. This script uses a file called `/tmp/sum` that will keep the returned codes during the execution.
    * `/tmp/returnCode` - Simple script that return the code of the global execution of all suites.
+ * Windows
+   * `%TMP%\listOfTestSuites` - Script that contains all suites in a random order. This script does not deal with the returned error code.
 
 This procedure was designed to be used with Travis CI. The _log4db2_ uses this implementation:
 
