@@ -172,3 +172,20 @@ If you provide messages to the assertions, and you are not sure they are less th
 
     SET MSG = SUBSTR(MSG, 1, 256);
     CALL DB2UNIT.ASSERT_INT_EQUALS(MSG, EXPECTED, ACTUAL);
+
+# Batch processing
+
+You can integrate your test suites into a Continuous Integration system by retrieving the set of registered suites, execute all of them and then analyzing the returned error code. Normally, if it is 0, it means all tests passed. To retrieve the set of suites you can use the following line:
+
+    CALL DB2UNIT.EXPORT_TESTS_LIST();
+
+This procedure will generate two files:
+
+ * Linux
+   * `/tmp/listOfTestSuites` - Script that contains all suites in a random order, and with the necessary code to check the return code. This script uses a file called `/tmp/sum` that will keep the returned codes during the execution.
+   * `/tmp/returnCode` - Simple script that return the code of the global execution of all suites.
+
+This procedure was designed to be used with Travis CI. The _log4db2_ uses this implementation:
+
+ * [Code for TravisCI](https://github.com/angoca/log4db2/blob/master/.travis.yml)
+ * [Execution](https://travis-ci.org/angoca/log4db2)
