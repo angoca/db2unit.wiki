@@ -146,3 +146,11 @@ The user that will create this framework should have the necessary rights to cre
 Once you have these rights, you can install the utility with the -A option (Non-administrative objects.)
 
     install -A
+
+# Memory and storage distribution
+
+The installation process creates several tables in the default tablespace. It does not assign any tablespace for those configuration tables. You can modify the installation scripts in order to assign your own tablespaces.
+
+There is an additional tablespace, for a big table, for this is only used for anchoring datatypes. You can put that table in other tablespace that fit that page size (32KB), because that table will never store data.
+
+All schemas, tablespaces and bufferpools defined in the `ObjectsAdmin.sql`. If you do not have the necessary right to create these objects in the database, this is the script you have to give to your DBA.
