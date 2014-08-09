@@ -142,4 +142,7 @@ You can install this framework in a database where you do not have `DBADM` autho
 Most of the tables are installed in a default tablespace, normally 4KB pagesize. However, one of the anchor model table needs a 32KB pagesize tablespace. This can be changed to any 32KB pagesize tablespace, because it will not contain data, just the table structure is important.
 
 The user that will create this framework should have the necessary rights to create objects in the assigned schema. In a similar way, the user that install this framework should have access to _log4db2_.
- 
+
+Once you have these rights, you can install the utility with the -A option (Non-administrative objects.)
+
+    install -A
