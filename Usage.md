@@ -82,7 +82,9 @@ When you want to create a test suite from a file, your file will have the follow
      BEGIN
       -- Your code using the test functions.
       CALL DB2UNIT.ASSERT_STRING_EQUALS(EXPECTED, ACTUAL);
-     END@
+     END @
+
+     CALL DB2UNIT.REGISTER_MESSAGE(CURRENT SCHEMA) @
 
 In the tests section, you create a stored procedure for each test. Inside the tests, you call the assertions (for more information, visit the [API](https://github.com/angoca/db2unit/wiki/API)) in order to verify the expected result with an actual value.
 
