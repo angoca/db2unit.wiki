@@ -95,12 +95,13 @@ You do not need to use scripts, you just need to execute the SQL files directly.
     cd db2unit
     cd sql-pl
     clpplus -nw username@localhost/db2unit
-    @ObjectsAdmin.sql
-    @Objects.sql
-    @Headers.sql
-    @Body.sql
-    @Asserts.sql
-    @AssertNoMessage.sql
+    @01-ObjectsAdmin.sql
+    @02-Objects.sql
+    @03-Headers.sql
+    @04-Body.sql
+    @05-Asserts.sql
+    @06-AssertNoMessage.sql
+    @07-Version.sql
 
 After the execution of the install scripts, all statements should have been successful.
 
