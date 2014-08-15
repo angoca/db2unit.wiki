@@ -4,7 +4,7 @@ The test execution could take a lot of time. It happens because the framework us
 
     db2 "CALL LOGGER.NEXT_LOGS()"
     db2 "SELECT * FROM myschema.REPORT_TESTS"
-    db2 "SELECT * FROM DB2UNIT_1A.EXECUTION_REPORTS"
+    db2 "SELECT * FROM DB2UNIT_EXECUTION_REPORTS"
 
 ## Message: There is another concurrent execution of the same test suite
 
