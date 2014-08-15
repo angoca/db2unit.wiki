@@ -103,7 +103,7 @@ In some cases, tests do not call any assertion, because the test's objective is 
 
     CALL DB2UNIT.REGISTER_MESSAGE('INSERTING A NEW PERSON');
 
-## Execution output
+## Execution's output
 
 Once the execution of a suite is finished, it shows two result sets. Once is for the specific execution (table `mySchema.REPORT_TESTS`) and the other is general for all suites (table `DB2UNIT_x.EXECUTION_REPORTS`). This output is truncated in order to fit in the screen. If you want to see the complete output, you can query these tables directly
 
