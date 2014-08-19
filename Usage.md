@@ -175,6 +175,14 @@ If you need to drop all tests from a Suite, you can use the `ADMIN_DROP_SCHEMA` 
 
     CALL SYSPROC.ADMIN_DROP_SCHEMA('MY_SUITE', NULL, 'ERRORSCHEMA', 'ERRORTABLE');
 
+If there is an error while executing, you could probably need to drop the messages table:
+
+    DROP TABLE ERRORSCHEMA.ERRORTABLE;
+
+If the procedure cannot drop your schema, you should see the content of the table:
+
+    SELECT * FROM ERRORSCHEMA.ERRORTABLE;
+
 ## License
 
 You can see the license of this framework by executing:
