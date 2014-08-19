@@ -169,6 +169,12 @@ You could eventually need to clean all the content of the framework tables (old 
 
     CALL DB2UNIT.RESET_TABLES();
 
+## Drop all tests
+
+If you need to drop all tests from a Suite, you can use the `ADMIN_DROP_SCHEMA` procedure:
+
+    CALL SYSPROC.ADMIN_DROP_SCHEMA('MY_SUITE', NULL, 'ERRORSCHEMA', 'ERRORTABLE');
+
 ## License
 
 You can see the license of this framework by executing:
