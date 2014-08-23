@@ -31,57 +31,6 @@ Author:
 Andres Gomez Casanova (@AngocA)
 
 
-------------------
-## Installation ##
-
-One variable needs to the specified in order to run the install and example
-scripts.
-
-    DB2UNIT_PATH
-
-This variable is initialized via the `init` script.
-
-Before installing the scripts in a database, a connection to it has to be
-established. If not, an error will be raised.
-
-**Linux/UNIX/MAC OS**:
-
-Just follow these steps:
-
-    tar -zxf db2unit.tar.gz
-    cd db2unit
-    . ./install
-
-Make sure to put the dot before the command. This will source the values and
-use the current connection.
-
-**Windows Terminal (CMD - db2clp)**:
-
-First, unzip the file db2unit.zip, and then:
-
-    cd db2unit
-    install.bat
-
-**Windows PowerShell**:
-
-First, unzip the file db2unit.zip, and then:
-
-    cd db2unit
-    .\install.ps1
-
-====
-
-After the install, all statements should have been successful.
-
-A more detailed guide to install the utility can be found in the _Install_
-section of the wiki:
-https://github.com/angoca/db2unit/wiki/Install
-
-You can also install the utility from the sources and run the examples and
-tests:
-https://github.com/angoca/db2unit/wiki/Install%20from%20sources
-
-
 -----------
 ## Usage ##
 
