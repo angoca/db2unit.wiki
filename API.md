@@ -1,4 +1,4 @@
-These are the API procedures that allows to run test and check your values or tables.
+This is the set of procedures and functions that are part of the API, and they allow to run tests by checking values or tables.
 
 All assertions provide two type of calls: With and without message. When there is a message, and the assertion fails, it will include the given message in the report. This could help to easily identify the reason of the fail.
 
