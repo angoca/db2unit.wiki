@@ -32,6 +32,12 @@ This is the list of DB2 versions where the framework has been used / tested:
  * DB2 10.5 FP 1 on Windows 7
  * DB2 9.7 FP 5 on Ubuntu
 
+## Media
+
+In this section, all Internet resources different to this wiki are listed.
+
+ * Initial description of this framework - http://angocadb2.blogspot.fr/2014/02/unit-testing-framework-for-db2.html?q=db2unit
+
 ## Similar projects
 
 Multidatabase tests
