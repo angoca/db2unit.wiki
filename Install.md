@@ -131,7 +131,7 @@ Once you are sure a given version of this framework is not longer used in your d
 
 If you want to uninstall the framework you just call the 'uninstall'.
 
-# Installation with restrictive rights
+## Installation with restrictive rights
 
 You can install this framework in a database where you do not have `DBADM` authority. However, the DBA should create for you different objects and give you the necessary rights to use them. The DBA should execute the file `ObjectsAdmin.sql` and give you the following rights:
 
@@ -148,7 +148,7 @@ Once you have these rights, you can install the utility with the -A option (Non-
 
     install -A
 
-# Memory and storage distribution
+## Memory and storage distribution
 
 The installation process creates several tables in the default tablespace. It does not assign any tablespace for those configuration tables. You can modify the installation scripts in order to assign your own tablespaces.
 
