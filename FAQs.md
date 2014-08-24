@@ -31,6 +31,23 @@ Way to release the lock:
 
 Or manually delete the corresponding row in the `SUITE_LOCKS` table.
 
+## Errors in `db2diag.log` while installing
+
+* Context:
+ * You are installing the utility and you are monitoring the diagnostic file.
+
+* Question:
+ * What is the meaning of the following messages?
+
+`db2diag.log`:
+
+    FUNCTION: DB2 UDB, relation data serv, sqlr_init_tstat, probe:14696
+    FUNCTION: DB2 UDB, relation data serv, sqlr_init_tstat, probe:14717
+    FUNCTION: DB2 UDB, relation data serv, sqlr_init_tstat, probe:14777
+
+* Answer:
+ * They are normal, however the origin of these messages is unknown. They are produced when executing the file: `04-Body.sql`, specifically when creating the `RUN_SUITE` procedure.
+
 ## Execution error
 
     SQL0727N  An error occurred during implicit system action type "3". 
