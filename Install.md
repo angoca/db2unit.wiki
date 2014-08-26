@@ -88,6 +88,10 @@ _Unzip the file db2unit.zip_
     cd db2unit
     .\install.ps1
 
+If an error about signing (PSSecurityException) appears, you need to deactivate the Execution strategie:
+
+    Set-ExecutionPolicy unrestricted
+
 ### CLPPlus
 
 You do not need to use scripts, you just need to execute the SQL files directly.
