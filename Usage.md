@@ -15,13 +15,13 @@ All procedures in a same given schema belong to the same test suite. You have tw
 
 As said before, a schema defines a test suite, and you can run all tests in the given suite by calling the procedure: `RUN_SUITE(SCHEMA VARCHAR(128))`. For example, for the test suite `DB2INST1`, you execute:
 
-    CALL RUN_SUITE('DB2INST1');
+    CALL DB2UNIT.RUN_SUITE('DB2INST1');
 
 This will run all tests defined in the `DB2INST1` schema.
 
 In contrast, if you want to execute just one test of a given suite, you need to specify the name of your test. Let's suppose you have a test called `TEST_MY_FIRST_TEST` in the same schema as the previous example `DB2UNIT`:
 
-    CALL RUN_SUITE('DB2INST1', PROC_NAME => 'TEST_MY_FIRST_TEST');
+    CALL DB2UNIT.RUN_SUITE('DB2INST1', PROC_NAME => 'TEST_MY_FIRST_TEST');
 
 **NOTE**: In _DB2_ the schemas are case sensitive. It means, if your tests suite is called 'MyTests', you should call your suite with the exact case. Instead, if your tests suite is called 'MY_TESTS', you can call it by 'My_Tests', 'MY_TESTS', or any other combination. The framework will change the case to capitals if it does not find a schema with the given case. The same happens for the name of the tests (procedures).
 
@@ -29,15 +29,15 @@ The results will be generated in a table called REPORT_TESTS in the given schema
 
 If you execute `RUN_SUITE` without any parameter or with null, you will execute the test suite of the current schema. The following three are equivalent:
 
-    CALL RUN_SUITE();
-    CALL RUN_SUITE(NULL);
-    CALL RUN_SUITE(CURRENT SCHEMA);
+    CALL DB2UNIT.RUN_SUITE();
+    CALL DB2UNIT.RUN_SUITE(NULL);
+    CALL DB2UNIT.RUN_SUITE(CURRENT SCHEMA);
 
 ### Execution ID
 
 Each call to `RUN_SUITE` is done, a unique ID is associated to that execution. This allows to identify every single execution. Eventually, you will face cases where a particular order of tests generate errors. For theses cases, you can execute the tests in the same order by providing the ID of the execution that generated the errors.
 
-    CALL RUN_SUITE('DB2INST1', 12345);
+    CALL DB2UNIT.RUN_SUITE('DB2INST1', 12345);
 
 If the execution ID does not exist, _db2unit_ will execute an empty set of tests.
 
