@@ -98,8 +98,8 @@ All objects are defined in the database. The following diagram explain how the o
     +----------------+           +------------------+
     | EXECUTION      |====- - - <| EXECUTION_REPORT |
     | # Execution_ID |           | * Date           |
-    +----------------+           | * Execution_ID   |
-                                 | * Status         |
+    | * Date         |           | * Execution_ID   |
+    +----------------+           | * Status         |
                                  | * Message_Report |
                                  +------------------+
 
