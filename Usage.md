@@ -223,13 +223,23 @@ One way to replicate the execution order is with Export/Import. Let's suppose th
     WHERE SUITE_NAME ='MY_TESTS'
     AND EXECUTION_ID = 1234;
 
-Once you have the sequence, you connect to the other database, and just import the sequence
+Once you have the sequence, you connect to the other database, you insert the new ID and just import the sequence:
 
+    INSERT INTO EXECUTIONS (EXECUTION_ID)
+      VALUES (1234);
+    INSERT INTO SUITES_EXECUTIONS (SUITE_NAME, EXECUTION_ID)
+      VALUES ('MY_TESTS_', 1234);
     IMPORT FROM SEQ.DAT OF DEL INSERT INTO SORTS;
+
+If that tests suite has never been executed in the database (or it has not been registered), you need to insert an extra row for the Suite name in the `Suites` table.
 
 Finally, you just need to call the suite again, by indicating the ID:
 
     CALL DB2UNIT.RUN_SUITE('MY_TESTS', 1234);
+
+When executing the Export/Import, you need to have the current schema as the _db2unit_ schema version (i.e. DB2UNIT_1). Also, you need to be sure that the Execution ID does not exist in the target environment; in that case, you need to modify the exported file.
+
+If you do not want to use Export/Import, you can create the insert statements with the order that you want. The important is to insert a row for the execution ID in the `Executions` table and in the `Suites_Executions`.
 
 # Batch processing
 
