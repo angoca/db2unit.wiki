@@ -200,6 +200,37 @@ If you provide messages to the assertions, and you are not sure they are less th
     SET MSG = SUBSTR(MSG, 1, 256);
     CALL DB2UNIT.ASSERT_INT_EQUALS(MSG, EXPECTED, ACTUAL);
 
+# Insert sequence of tests
+
+Tests can be executed randomly, and sometimes this randomness should be repeated if an error was detected with a specific order. _db2unit_ saves the order of the tests for each execution, and this information could be replicated in another database.
+
+For example, you have a Continuous Integration server, and an unknown error was detected with a specific tests order. In that case, you need to replicate the same tests order in your development environment.
+
+First, you need to recover the tests execution order:
+
+    SELECT SUITE_NAME, EXECUTION_ID, POSITION, PROC_NAME
+    FORM SORTS
+    WHERE SUITE_NAME ='XXXX'
+    AND EXECUTION_ID = ####
+
+Where XXXX is the name of your Tests Suite and #### is the execution ID to replicate.
+
+One way to replicate the execution order is with Export/Import. Let's suppose the Tests Suite is called My_Tests and the execution ID is 1234:
+
+    EXPORT INTO SEQ.DAT OF DEL
+    SELECT SUITE_NAME, EXECUTION_ID, POSITION, PROC_NAME
+    FORM SORTS
+    WHERE SUITE_NAME ='MY_TESTS'
+    AND EXECUTION_ID = 1234;
+
+Once you have the sequence, you connect to the other database, and just import the sequence
+
+    IMPORT FROM SEQ.DAT OF DEL INSERT INTO SORTS;
+
+Finally, you just need to call the suite again, by indicating the ID:
+
+    CALL DB2UNIT.RUN_SUITE('MY_TESTS', 1234);
+
 # Batch processing
 
 You can integrate your test suites into a Continuous Integration system by retrieving the set of registered suites, execute all of them and then analyzing the returned error code. Normally, if it is 0, it means all tests passed. To retrieve the set of suites you can use the following line:
