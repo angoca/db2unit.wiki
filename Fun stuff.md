@@ -1,0 +1,74 @@
+## Self testing
+
+_db2unit_ is a testing framework, and the framework itself is tested with this tool. If you want to run the test, install the framework from the sources, execute the files: `Tests_TEST_DB2UNIT_ASSERTIONS.sql` and `Tests_TEST_DB2UNIT_EXECUTION.sql` against the database, and then just run the test suites:
+
+    CALL DB2UNIT.RUN_SUITE('TEST_DB2UNIT_EXECUTION')
+    CALL DB2UNIT.RUN_SUITE('TEST_DB2UNIT_ASSERTIONS')
+
+For more information visit this page"
+
+ * https://github.com/angoca/db2unit/wiki/Install-from-sources#run-test
+
+## Continuous Integration
+
+This framework is part of the continuous integration with Travis-CI. Each time a block of code is published, it will be tested and the results can be seen in the right column of this text (failing or passing.)
+
+You can see the output by looking the jobs at https://travis-ci.org/angoca/db2unit
+
+This is a great feature to ensure that the _db2unit_ code is self tested and the tests work. This integration shows how this framework has been developed following the TDD (Test Driven Development) guidelines.
+
+## Projects using _db2unit_
+
+There are not too many open source projects for DB2, and that is the reason this is a small list for the moment:
+
+ * [_log4db2_](https://github.com/angoca/log4db2)
+ * [_db2-hash-routines_](http://mod-auth-ibmdb2.sourceforge.net/) - Forge https://github.com/tessus/db2-hash-routines
+
+## DB2 versions
+
+This is the list of DB2 versions where the framework has been used / tested:
+
+ * DB2 10.1 FP 2 on Ubuntu
+ * DB2 10.1 GA on Mac OS
+ * DB2 10.5 FP 1 on Windows 7
+ * DB2 9.7 FP 5 on Ubuntu
+
+## Media
+
+In this section, all Internet resources different to this wiki are listed.
+
+ * Initial description of this framework - http://angocadb2.blogspot.fr/2014/02/unit-testing-framework-for-db2.html?q=db2unit
+
+## Similar projects
+
+Multidatabase tests
+
+* http://www.dbunit.org/ - http://dbunit.sourceforge.net/ - Database generic tests
+* http://dbfit.github.io/dbfit/index.html - dbFit (FitNesse) for acceptance tests.
+
+PL/SQL frameworks:
+
+* http://code.google.com/p/pluto-test-framework/
+* http://utplsql.sourceforge.net/
+* https://github.com/sodonnel/plsql-unit-test
+* http://www.quest.com/toad-development-suite-for-oracle/code-tester-for-oracle.aspx
+* https://github.com/rsim/ruby-plsql-spec
+* http://plunit.com/
+
+Maven plugins for PL/SQL:
+
+* https://code.google.com/p/maven-utplsql-plugin/ - Maven plugin for PL/SQL
+* http://code.google.com/p/plsqlmaven/ - Maven plugin for PL/SQL
+
+Test frameworks for others DBs:
+
+* http://sqlunit.sourceforge.net/
+* http://pgtap.org/ - Postgres
+* http://tsqlt.org/ - SQL Server
+* http://en.wikipedia.org/wiki/Test_Anything_Protocol
+
+More useful information:
+
+* http://sqlmag.com/t-sql/unit-test-your-stored-procedures
+* http://blogs.msdn.com/b/ssdt/archive/2012/12/07/getting-started-with-sql-server-database-unit-testing-in-ssdt.aspx
+* https://maven.apache.org/surefire/maven-surefire-report-plugin/ - Maven tests report
