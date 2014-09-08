@@ -21,6 +21,7 @@ This is a great feature to ensure that the _db2unit_ code is self tested and the
 
 There are not too many open source projects for DB2, and that is the reason this is a small list for the moment:
 
+ * The  project itself [_db2unit_](https://github.com/angoca/db2unit)
  * [_log4db2_](https://github.com/angoca/log4db2)
  * [_db2-hash-routines_](http://mod-auth-ibmdb2.sourceforge.net/) - Forge https://github.com/tessus/db2-hash-routines
 
