@@ -204,7 +204,7 @@ If you provide messages to the assertions, and you are not sure they are less th
 
 Tests can be executed randomly, and sometimes this randomness should be repeated if an error was detected with a specific order. _db2unit_ saves the order of the tests for each execution, and this information could be replicated in another database.
 
-For example, you have a Continuous Integration server, and an unknown error was detected with a specific tests order. In that case, you need to replicate the same tests order in your development environment.
+Let's suppose you have a Continuous Integration server (like Travis-CI), and an unknown error was detected with a specific tests order. In that case, you need to replicate the same tests order in your development environment.
 
 First, you need to recover the tests execution order:
 
@@ -213,9 +213,9 @@ First, you need to recover the tests execution order:
     WHERE SUITE_NAME ='XXXX'
     AND EXECUTION_ID = ####
 
-Where XXXX is the name of your Tests Suite and #### is the execution ID to replicate.
+Where `XXXX` is the name of your Tests Suite and `####` is the execution ID to replicate.
 
-One way to replicate the execution order is with Export/Import. Let's suppose the Tests Suite is called My_Tests and the execution ID is 1234:
+One way to replicate the execution order is with Export/Import. Let's suppose the Tests Suite is called `My_Tests` and the execution ID is `1234`:
 
     EXPORT INTO SEQ.DAT OF DEL
     SELECT SUITE_NAME, EXECUTION_ID, POSITION, PROC_NAME
@@ -239,7 +239,7 @@ Finally, you just need to call the suite again, by indicating the ID:
 
 When executing the Export/Import, you need to have the current schema as the _db2unit_ schema version (i.e. DB2UNIT_1). Also, you need to be sure that the Execution ID does not exist in the target environment; in that case, you need to modify the exported file.
 
-If you do not want to use Export/Import, you can create the insert statements with the order that you want. The important is to insert a row for the execution ID in the `Executions` table and in the `Suites_Executions`.
+If you do not want to use Export/Import, you can create the insert statements with the order that you want. The important is to insert a row for the execution ID in the `EXECUTIONS` table and in the `SUISTES_EXECUTIONS`.
 
 # Batch processing
 
