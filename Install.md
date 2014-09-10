@@ -1,8 +1,8 @@
 This page explains how to retrieve the necessary files to install the framework in a database.
 
-The framework could be installed in recent versions of DB2 (starting from 9.7). For more information, check this [section](Fun-stuff#db2-versions).
-
 ## Prerequisites
+
+The framework could be installed in recent versions of DB2 (starting from 9.7). For more information, check this [section](Fun-stuff#db2-versions).
 
 _log4db2_ should be installed in your database before installing this framework. For more information about this project, please visit https://github.com/angoca/log4db2
 
