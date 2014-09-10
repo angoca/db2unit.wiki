@@ -13,9 +13,7 @@ db2unit | log4db2 | Tested
 Version 1B (2014-07-26) | Version 1B (>= 2014-04-21) | 1B, 1RC
 Version 1A (2014-05-11) | Version 1B (>= 2014-04-21) | 1B, 1RC
 
-The necessary rights to install this framework are:
-
- * Authority `CREATETAB` on database.
+In addition, the user used to execute the installation has to have higher privileges. If the user has not `DBADM` authority, you should review the section [Installation with restrictive rights](Install#installation-with-restrictive-rights)
 
 ### log4db2 prerequisite
 
