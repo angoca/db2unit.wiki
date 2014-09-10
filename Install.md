@@ -13,6 +13,10 @@ db2unit | log4db2 | Tested
 Version 1B (2014-07-26) | Version 1B (>= 2014-04-21) | 1B, 1RC
 Version 1A (2014-05-11) | Version 1B (>= 2014-04-21) | 1B, 1RC
 
+The necessary rights to install this framework are:
+
+ * Authority `CREATETAB` on database.
+
 ### log4db2 prerequisite
 
 As said before, _log4db2_ is a prerequisite to install this framework. You can download the sources it from https://github.com/angoca/log4db2 and then installed. However, if you do not want to use that software, you can install a fake _log4db2_ from: https://github.com/angoca/log4db2/tree/master/src/examples/sql-pl/disable
