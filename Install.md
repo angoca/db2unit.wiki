@@ -141,14 +141,16 @@ If you want to uninstall the framework you just call the 'uninstall'.
 
 You can install this framework in a database where you do not have `DBADM` authority. However, the DBA should create for you different objects and give you the necessary rights to use them. The DBA should execute the file `ObjectsAdmin.sql` and give you the following rights:
 
+    grant execute on module LOGGER_1RC.logadmin to user USERNAME;
     grant execute on module LOGGER_1RC.logger to user USERNAME;
+
     grant createtab on database to user USERNAME;
     grant createin on schema DB2UNIT_1 to user USERNAME;
     grant use of tablespace MAX_VALUES_TS to user USERNAME
 
 Most of the tables are installed in a default tablespace, normally 4KB pagesize. However, one of the anchor model table needs a 32KB pagesize tablespace. This can be changed to any 32KB pagesize tablespace, because it will not contain data, just the table structure is important.
 
-The user that will create this framework should have the necessary rights to create objects in the assigned schema. In a similar way, the user that install this framework should have access to _log4db2_.
+The user that will create this framework should have the necessary rights to create objects in the assigned schema. In a similar way, the user that installs this framework should have access to _log4db2_.
 
 Once you have these rights, you can install the utility with the -A option (Non-administrative objects.)
 
