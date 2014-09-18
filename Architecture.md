@@ -15,9 +15,9 @@ The test cases are each of the stored procedure that its name starts by `TEST_` 
 
 The four stored procedures called `ONE_TIME_SETUP`, `SETUP`, `TEAR_DOWN` and `ONE_TIME_TEAR_DOWN`
 
-## Test suites
+## Tests suite
 
-A test suite is a schema under the stored procedures are defined.
+A tests suite is a schema under the stored procedures are defined.
 
 ## Test execution
 
