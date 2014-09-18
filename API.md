@@ -108,11 +108,12 @@ Signature | Description
 
 # RUN_SUITE
 
-This is the main procedure of this framework. It can be called in three ways
+This is the main procedure of this framework. It can be called in four ways
 
 1. All tests in a suite
 2. A test in a suite
-3. Self-testing (not direct call)
+3. Execution of test with a previous order.
+4. Self-testing (not direct call)
 
 Also, it returns an error code about the execution:
 
