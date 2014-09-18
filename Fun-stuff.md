@@ -32,6 +32,7 @@ This is the list of DB2 versions where the framework has been used / tested:
  * DB2 10.1 FP 2 on Ubuntu
  * DB2 10.1 GA on Mac OS
  * DB2 10.5 FP 1 on Windows 7
+ * DB2 10.5 FP 4 Cancun on Ubuntu
  * DB2 9.7 FP 5 on Ubuntu
 
 ## Media
