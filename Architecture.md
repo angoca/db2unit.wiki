@@ -81,7 +81,7 @@ All objects are defined in the database. The following diagram explain how the o
           ''  ||            | # Suite_Name   |
           ''  ||            | # Execution_ID |
           -A- ||            | # Position     |
-    +-----------------+     | * Proc_Name    |
+    +-----------------+     | * Test_Name    |
     | SUITE_EXECUTION |     +----------------+
     | # Suite_Name    |
     | # Execution_ID  |     +----------------+
