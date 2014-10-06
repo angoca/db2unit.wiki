@@ -22,7 +22,7 @@ If you have **M2 (Maven plugin) in Eclipse**, then configure the project by impo
 
 If you do not have any of those tools, you have to change to the `src/test/scripts` directory.
 
-Once you have decided a way to use the sources, 3 variables need to be defined in order to run the install, example and test scripts.
+Once you have decided a way to use the sources, 4 variables need to be defined in order to run the script to install, run examples and tests.
 
 * `DB2UNIT_SRC_MAIN_CODE_PATH`
 * `DB2UNIT_SRC_MAIN_SCRIPT_PATH`
