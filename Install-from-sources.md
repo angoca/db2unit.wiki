@@ -63,7 +63,7 @@ After the install, all statements should have been successful.
 
 ## Install & Run tests
 
-There is a script that allows you to install all tests from a suite, an execute them. You can control the behavior according to its parameters. The tool exist for the three supported consoles (bash, CMD.exe, PowerShell).
+There is a script that allows you to install all tests from a suite, and execute them. You can control the behavior according to its parameters. The tool exist for the three supported consoles (bash, CMD.exe, PowerShell).
 
     . ./allTest  -- Linux
     allTest      -- Windows
