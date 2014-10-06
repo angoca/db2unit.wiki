@@ -1,4 +1,4 @@
-The code is distributed according to the Maven's Standard Directory Layout. This allows to developers (Specifically Java developers) to identify where each component is stored following the 'Convention over Configuration' pattern.
+The code is distributed according to the Maven's Standard Directory Layout. This allows to developers (Particularly Java developers) to identify where each component is stored following the 'Convention over Configuration' pattern.
 
 These instructions describe how to install the application from the source code.
 
