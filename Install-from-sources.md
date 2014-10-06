@@ -16,7 +16,7 @@ If you have **Maven**, you can build the project and execute the scripts from th
     mvn
     cd target/db2unit/db2unit
 
-If you use **Eclipse** or **DataStudio** you can import the sources in an Eclipse project (Java perspective). You have to include the source directory as build path (`src/main/sql-pl`, `src/main/scripts`, `src/test/sql-pl`, `src/test/scripts`) and then go to the `bin` directory in the shell to execute them.
+If you use **Eclipse** or **DataStudio** you can import the sources in an Eclipse project (Java perspective). You have to include the source directory as build path (`src/main`, `src/main/scripts`, `src/test`, `src/test/scripts`) and then go to the `bin` directory in the shell to execute them.
 
 If you have **M2 (Maven plugin) in Eclipse**, then configure the project by importing a Maven project. Finally, you only need to go to your bin directory to use the scripts.
 
@@ -63,7 +63,7 @@ After the install, all statements should have been successful.
 
 ## Install & Run tests
 
-There is a script that allows you to install all tests from a suite, and execute them. You can control the behavior according to its parameters. The tool exist for the three supported consoles (bash, CMD.exe, PowerShell).
+There is a script that allows you to install all tests from a suite, and execute them. You can control the behavior according to its parameters. The tool exist for the three supported shells (bash, CMD.exe, PowerShell).
 
     . ./allTest  -- Linux
     allTest      -- Windows
