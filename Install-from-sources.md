@@ -6,7 +6,7 @@ First you have to retrieve the code from [GitHub](https://github.com/angoca/db2u
 
 * Via a Clone in Desktop (zip file download)
 * Via a `git clone https://github.com/angoca/db2unit`
-* If you are using an IDE like Eclipse, you can use the Git plugin (egit) and put the previous URL.
+* If you are using an IDE like Eclipse, you can use the Git plugin (egit) and put the URL of the command in the previous item.
 
 Once the sources in the computer, there are many different ways to work with and to build a release.
 
