@@ -1,3 +1,25 @@
+##Version 1##
+
+These are the features changed or added for the first stable release
+
+ * The assertion to check two tables was finally corrected, it used the MINUS operator.
+ * All db2unit locks in the database can be released at the same time.
+ * Autonomous execution generate errors in some cases. Those errors are captured and logged as part of the execution report.
+ * The date of an execution is stored in the database.
+ * The last execution id of the current session can be retrieved via a UDF.
+ * The test fixture that is represented by a stored procedure was renamed from PROC_NAME to TEST_NAME.
+ * Sources files were renamed in order to show the execution order when installing. This allows the users to understand how objects are created, and they can be executing without shell scripts, for example from Data Studio.
+ * Carriage return was specified for Windows files and Linux files.
+ * The seed to generate the random execution Id is independent in each connection. This assure a different ExecId when there are parallel executions.
+ * Register tests suite does not fail if it has previously registered.
+ * Error codes returned by assertions were put into constants.
+ *The DB2 environment is reseted after installation.
+ * The configuration for Travis-CI was improved. Now, it configures the virtual machine in parallel, the DB2 installer is download with multiple connections. It also uses DB2 v10.5 FP 4 Cancun Release with just the necessary libraries to install.
+ * ExecutionReports table is now a public alias.
+ * Uninstall now uses a dynamic schema which is not related to the current version.
+ * Shell scripts for installation and tests were modified in order to support different scenarios. They were tested in different platforms, and minor bugs were corrected.
+ * Tests suite names were changed in order to use the shell scripts in the same was as log4db2.
+
 ##Version 1 - Beta##
 
 These are the features added in this release.
