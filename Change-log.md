@@ -10,7 +10,7 @@ These are the features that have been changed or added for the first stable rele
  * The configuration for Travis-CI was improved. Now, it configures the virtual machine in parallel, the DB2 installer is downloaded with multiple connections. It also uses DB2 v10.5 FP 4 Cancun Release with just the necessary libraries to install. (Issue #62.)
  * The installer shows an error that directs to the Wiki when an error appears (Issue #46).
  * The DB2 environment is reestablish after installation - CURRENT SCHEMA, CURRENT PATH (Issue #63).
- * It is possible to export to a file the list of registered suites (Issue #60).
+ * It is possible to export to a file the list of registered suites with test sorted randomly (Issue #60).
  * The test fixture that is represented by a stored procedure was renamed from PROC_NAME to TEST_NAME (Issue #76).
  * There is a new column that describes the tests (metadata). This is not currently used but it will be the base for many features in future versions (Issue #59).
  * Shell scripts for installation and tests were modified in order to support different scenarios. They were tested in different platforms, and minor bugs were corrected (Issue #77)
@@ -20,6 +20,7 @@ These are the features that have been changed or added for the first stable rele
  * Sources files were renamed in order to show the execution order when installing. This allows the users to understand how objects are created, and they can be executing without shell scripts, for example from Data Studio.
  * Carriage return was specified for specific Windows files different from Linux files.
  * Error codes returned by assertions were put into constants.
+ * Handlers in SQL-PL use defined conditions instead of sqlstate.
  * ExecutionReports table is now a public alias.
  * Uninstall script now uses a dynamic schema which is not related to the current version.
  * Tests suite names were changed in order to use the shell scripts in the same way as log4db2 does.
