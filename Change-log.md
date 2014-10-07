@@ -2,7 +2,25 @@
 
 These are the features changed or added for the first stable release
 
- * The assertion to check two tables was finally corrected, it used the MINUS operator.
+###Documentation###
+
+ * The wiki was completely reviewed.
+ * There is a new section that describe how to insert a given order of tests in the database, in order to be reused (Issue #39).
+
+###Enhancements###
+
+ * The installation can be done by a normal user or a privileged user. The DDLs were separated into different files in order to separate the duties (DBA objects, user objects). The corresponding procedure was described in the wiki (Issue #61).
+ * Now it is possible to register a suite in the framework. It allows you to executed all related suites once they have been registered. Register tests suite does not fail if it has previously registered (Issue #57).
+ * The configuration for Travis-CI was improved. Now, it configures the virtual machine in parallel, the DB2 installer is download with multiple connections. It also uses DB2 v10.5 FP 4 Cancun Release with just the necessary libraries to install. (Issue #62.)
+ * The installer shows an error that directs to the Wiki when an error appears (Issue #46).
+ * The DB2 environment is reestablish after installation (Issue #63).
+ * It is possible to export the list of suites (Issue #60).
+ * There is a new column that describes the tests. This is not currently used but it will be the base for many features in future versions (Issue #59).
+
+###Bugs###
+ * The assertion to check the content of two tables was finally corrected, it used the MINUS operator to determine the differences (Issue #55).
+ * The seed to generate the random execution Id is independent in each connection. This assure a different ExecId when there are parallel executions (Issue #46).
+
  * All db2unit locks in the database can be released at the same time.
  * Autonomous execution generate errors in some cases. Those errors are captured and logged as part of the execution report.
  * The date of an execution is stored in the database.
@@ -10,11 +28,8 @@ These are the features changed or added for the first stable release
  * The test fixture that is represented by a stored procedure was renamed from PROC_NAME to TEST_NAME.
  * Sources files were renamed in order to show the execution order when installing. This allows the users to understand how objects are created, and they can be executing without shell scripts, for example from Data Studio.
  * Carriage return was specified for Windows files and Linux files.
- * The seed to generate the random execution Id is independent in each connection. This assure a different ExecId when there are parallel executions.
- * Register tests suite does not fail if it has previously registered.
+
  * Error codes returned by assertions were put into constants.
- *The DB2 environment is reseted after installation.
- * The configuration for Travis-CI was improved. Now, it configures the virtual machine in parallel, the DB2 installer is download with multiple connections. It also uses DB2 v10.5 FP 4 Cancun Release with just the necessary libraries to install.
  * ExecutionReports table is now a public alias.
  * Uninstall now uses a dynamic schema which is not related to the current version.
  * Shell scripts for installation and tests were modified in order to support different scenarios. They were tested in different platforms, and minor bugs were corrected.
