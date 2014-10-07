@@ -76,7 +76,8 @@ Here, a more sophisticated version of the previous assert method:
       DECLARE CUR_BRAND VARCHAR(32);
       DECLARE RET INT;
 
-      CALL LOGGER.GET_LOGGER('DB2UNIT_1.DB2UNIT.ASSERT_EXIST_TOOL', LOGGER_ID);
+      CALL LOGGER.GET_LOGGER('DB2UNIT_1.DB2UNIT.ASSERT_EXIST_TOOL',
+        LOGGER_ID);
       -- Pre process
       SET MESSAGE = PROC_MESSAGE(MESSAGE);
       SET RET = RET_OK;
