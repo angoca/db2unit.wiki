@@ -55,6 +55,8 @@ The previous assert method is a basic one, with the minimal functionality. It ca
  * Use an assert type to identify the kind of assertion.
  * Use _log4db2_ to log messages about the execution.
 
+Here, a more sophisticated version of the previous assert method:
+
     ALTER MODULE DB2UNIT ADD
       PROCEDURE ASSERT_EXIST_TOOL (
       IN MESSAGE ANCHOR MAX_VALUES.MESSAGE_ASSERT,
