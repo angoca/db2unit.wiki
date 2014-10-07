@@ -9,8 +9,8 @@ These are the features that have been changed or added for the first stable rele
   * Register tests suite does not fail if it has previously registered (Issue #57).
  * The configuration for Travis-CI was improved. Now, it configures the virtual machine in parallel, the DB2 installer is downloaded with multiple connections. It also uses DB2 v10.5 FP 4 Cancun Release with just the necessary libraries to install. (Issue #62.)
  * The installer shows an error that directs to the Wiki when an error appears (Issue #46).
- * The DB2 environment is reestablish after installation - CURRENT SCHEMA, CURRENT PATH (Issue #63).
- * It is possible to export to a file the list of registered suites with test sorted randomly (Issue #60).
+ * The DB2 environment is reestablished after installation - CURRENT SCHEMA, CURRENT PATH (Issue #63).
+ * It is possible to export to a file the list of registered suites with tests sorted randomly (Issue #60).
  * The test fixture that is represented by a stored procedure was renamed from PROC_NAME to TEST_NAME (Issue #76).
  * There is a new column that describes the tests (metadata). This is not currently used but it will be the base for many features in future versions (Issue #59).
  * Shell scripts for installation and tests were modified in order to support different scenarios. They were tested in different platforms, and minor bugs were corrected (Issue #77)
@@ -26,7 +26,8 @@ These are the features that have been changed or added for the first stable rele
  * Tests suite names were changed in order to use the shell scripts in the same way as log4db2 does.
 
 ###Bugs###
- * The assertion to check the content of two tables was finally corrected, it used the MINUS operator to determine the differences (Issue #55).
+
+ * The assertion to check the content of two tables was finally corrected, it uses the MINUS operator to determine the differences (Issue #55).
  * The seed to generate the random execution Id is independent in each connection. This assure a different ExecId when there are parallel executions (Issue #46).
  * There was a bug when executing a single test after a complete tests suite (Issue #64).
  * Autonomous execution generate errors in some cases. Those errors are captured and logged as part of the execution report.
