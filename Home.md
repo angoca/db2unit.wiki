@@ -3,7 +3,7 @@ db2unit
 
 [![Download Tar file](https://angoca.github.io/db2unit/images/downloadTar.png)] (https://github.com/angoca/db2unit/releases/download/db2unit-1-Beta/db2unit.tar.gz) [![Download Zip file](https://angoca.github.io/db2unit/images/downloadZip.png)](https://github.com/angoca/db2unit/releases/download/db2unit-1-Beta/db2unit.zip)
 
-_db2unit_ is a unit testing framework for the IBM DB2 database written in SQL-PL language, that allows you to automate your tests. You can integrate this framework with your Test-Driven Development (TDD) strategie. It is _xUnit_ framework, that takes the same design as the well-known jUnit. _db2unit_ could be considered as a jUnit porting from Java to DB2 SQL-PL.
+_db2unit_ is a unit testing framework for the IBM DB2 database written in SQL-PL language. This framework allows you to automate the tests for your routines (Stored procedure and functions), and it can integrated with your Test-Driven Development (TDD) strategy. _db2unit_ is a _xUnit_ framework with the same design as the well-known jUnit, and it uses the same terms and components of the other framework. By sharing the same terms and elements of jUnit, the learning curve is reduced and the developers with adopt this framework more easily.
 
  * jUnit
     http://junit.org
