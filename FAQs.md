@@ -1,9 +1,9 @@
 ## Execution time is too long
 
-The test execution could take a lot of time. It happens because the framework uses autonomous transactions to write the report and to execute each of the tests. The transaction mode change is expensive and takes time. If you want to see the progress execution, check the logs or query the report table with UR.
+The test execution could take a lot of time. It happens because the framework uses autonomous transactions to write the report and to execute each of the tests. The transaction mode change is expensive and takes time. If you want to see the progress execution, check the logs or query the report table with UR isolation.
 
     db2 "CALL LOGGER.NEXT_LOGS()"
-    db2 "SELECT * FROM myschema.REPORT_TESTS"
+    db2 "SELECT * FROM myschema.REPORT_TESTS WITH UR"
     db2 "SELECT * FROM DB2UNIT_EXECUTION_REPORTS"
 
 ## Message: There is another concurrent execution of the same test suite
@@ -220,3 +220,7 @@ Like this:
 The PowerShell scripts are not allowed to be executed by default. You should change this policy in order to execute these scripts. You execute PowerShell as **administrator**, and run this:
 
     Set-ExecutionPolicy unrestricted
+
+# How to prevent the execution of a tests suite
+
+The tests suites are installed on DB2, and they depend on the security of the database. If you have a strong security schema, you can prevent the execution of your tests by allowing some users to execute the procedures that contain your tests. If the same way, if you cannot execute an existing tests suite, probably is because you do not have the necessary rights to run it.
