@@ -63,12 +63,16 @@ Maven plugins for PL/SQL:
 * https://code.google.com/p/maven-utplsql-plugin/ - Maven plugin for PL/SQL
 * http://code.google.com/p/plsqlmaven/ - Maven plugin for PL/SQL
 
+Test framework for Ms SQL Server
+
+* http://tsqlt.org/ - SQL Server
+* http://sourceforge.net/projects/tsqlunit/ - SQL Server
+
 Test frameworks for others DBs:
 
 * http://sqlunit.sourceforge.net/
 * http://pgtap.org/ - Postgres
-* http://tsqlt.org/ - SQL Server
-* http://sourceforge.net/projects/tsqlunit/ - SQL Server
+* http://utmysql.sourceforge.net/ - MySQL / MariaDB
 * http://en.wikipedia.org/wiki/Test_Anything_Protocol
 
 More useful information:
