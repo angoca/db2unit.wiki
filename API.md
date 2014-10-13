@@ -40,19 +40,19 @@ Signature | Description
 `ASSERT_TIMESTAMP_NULL (`<br/>`VALUE TIMESTAMP)` | Checks if the given timestamp is null.
 `ASSERT_TIMESTAMP_NULL (`<br/>`MESSAGE VARCHAR(256),`<br/>`VALUE TIMESTAMP)` | Checks if the given timestamp is null, providing a message of the test.
 `ASSERT_TIMESTAMP_NOT_NULL (`<br/>`VALUE TIMESTAMP)` | Checks if the given timestamp is not null.
-`ASSERT_TIMESTAMP_NOT_NULL (`<br/>`MESSAGE VARCHAR(256),`<br/>`OBJECT TIMESTAMP)` | Checks if the given timestamp is not null, providing a message to the test.
-`ASSERT_DATE_EQUALS (`<br/>`EXPECTED DATE, ACTUAL DATE)` | Compares two dates.
-`ASSERT_DATE_EQUALS (`<br/>`MESSAGE VARCHAR(256),`<br/>`EXPECTED DATE, ACTUAL DATE)` | Compares two dates, providing a message to the test.
+`ASSERT_TIMESTAMP_NOT_NULL (`<br/>`MESSAGE VARCHAR(256),`<br/>`VALUE TIMESTAMP)` | Checks if the given timestamp is not null, providing a message to the test.
+`ASSERT_DATE_EQUALS (`<br/>`EXPECTED DATE,`<br/>`ACTUAL DATE)` | Compares two dates.
+`ASSERT_DATE_EQUALS (`<br/>`MESSAGE VARCHAR(256),`<br/>`EXPECTED DATE,`<br/>`ACTUAL DATE)` | Compares two dates, providing a message to the test.
 `ASSERT_DATE_NULL (`<br/>`VALUE DATE)` | Checks if the given date is null.
 `ASSERT_DATE_NULL (`<br/>`MESSAGE VARCHAR(256),`<br/>`VALUE DATE)` | Checks if the given date is null, providing a message of the test.
 `ASSERT_DATE_NOT_NULL (`<br/>`VALUE DATE)` | Checks if the given date is not null.
-`ASSERT_DATE_NOT_NULL (`<br/>`MESSAGE VARCHAR(256),`<br/>`OBJECT DATE)` | Checks if the given date is not null, providing a message to the test.
-`ASSERT_TIME_EQUALS (`<br/>`EXPECTED TIME, ACTUAL TIME)` | Compares two times.
+`ASSERT_DATE_NOT_NULL (`<br/>`MESSAGE VARCHAR(256),`<br/>`VALUE DATE)` | Checks if the given date is not null, providing a message to the test.
+`ASSERT_TIME_EQUALS (`<br/>`EXPECTED TIME,`<br/>`ACTUAL TIME)` | Compares two times.
 `ASSERT_TIME_EQUALS (`<br/>`MESSAGE VARCHAR(256),`<br/>`EXPECTED TIME,`<br/>`ACTUAL TIME)` | Compares two times, providing a message to the test.
-`ASSERT_TIME_NULL (`<br/>`VALUE TIME` | Checks if the given time is null.
+`ASSERT_TIME_NULL (`<br/>`VALUE TIME)` | Checks if the given time is null.
 `ASSERT_TIME_NULL (`<br/>`MESSAGE VARCHAR(256),`<br/>`VALUE TIME)` | Checks if the given time is null, providing a message of the test.
 `ASSERT_TIME_NOT_NULL (`<br/>`VALUE TIME)` | Checks if the given time is not null.
-`ASSERT_TIME_NOT_NULL (`<br/>`MESSAGE VARCHAR(256),`<br/>`OBJECT TIME)` | Checks if the given time is not null, providing a message to the test.
+`ASSERT_TIME_NOT_NULL (`<br/>`MESSAGE VARCHAR(256),`<br/>`VALUE TIME)` | Checks if the given time is not null, providing a message to the test.
 
 ## Decimals
 
@@ -61,7 +61,7 @@ These tests are for real, double, float and decfloat data types.
 Signature | Description
 ----------|------------
 `ASSERT_DEC_EQUALS (`<br/>`EXPECTED DOUBLE,`<br/>`ACTUAL DOUBLE)` | Compares two decimals.
-`ASSERT_DEC_EQUALS (`<br/>`MESSAGE VARCHAR(256), EXPECTED DOUBLE, ACTUAL DOUBLE)` | Compares two decimals, providing a message to the test.
+`ASSERT_DEC_EQUALS (`<br/>`MESSAGE VARCHAR(256),`<br/>`EXPECTED DOUBLE,`<br/>`ACTUAL DOUBLE)` | Compares two decimals, providing a message to the test.
 `ASSERT_DEC_NULL (`<br/>`VALUE DOUBLE)` | Checks if the given decimal is null.
 `ASSERT_DEC_NULL (`<br/>`MESSAGE VARCHAR(256),`<br/>`VALUE DOUBLE)` | Checks if the given decimal is null, providing a message of the test.
 `ASSERT_DEC_NOT_NULL (`<br/>`VALUE DOUBLE)` | Checks if the given decimal is not null.
