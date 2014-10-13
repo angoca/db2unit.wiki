@@ -19,8 +19,6 @@ These are some useful links:
 
  * The source code and project is hosted in GitHub at:
     https://github.com/angoca/db2unit
- * The Wiki is at:
-    https://github.com/angoca/db2unit/wiki
  * The released versions are published at:
     https://github.com/angoca/db2unit/releases
  * The issue tracked for bugs and comments is at:
