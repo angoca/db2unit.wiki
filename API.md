@@ -8,9 +8,9 @@ All assertions provide two type of calls: With and without message. When there i
 
 Signature | Description
 ----------|------------
-`REGISTER_MESSAGE (MESSAGE VARCHAR(256))` | Register a message for the test, and it will be used if an exception is raised.
+`REGISTER_MESSAGE (`<br/>`MESSAGE VARCHAR(256)`<br/>`)` | Register a message for the test, and it will be used if an exception is raised.
 `FAIL ()` | Fail the test.
-`FAIL (MESSAGE VARCHAR(256))` | Fail the test, providing a message.
+`FAIL (`<br/>`MESSAGE VARCHAR(256)`<br/>`)` | Fail the test, providing a message.
 
 ## Booleans
 
@@ -18,16 +18,16 @@ These tests are for boolean data type.
 
 Signature | Description
 ----------|------------
-`ASSERT_BOOLEAN_EQUALS (EXPECTED VARCHAR(32672), ACTUAL VARCHAR(32672))` | Compares two booleans.
-`ASSERT_BOOLEAN_EQUALS (MESSAGE VARCHAR(256), EXPECTED VARCHAR(32672), ACTUAL VARCHAR(32672))` | Compares two booleans, providing a message to the test.
-`ASSERT_BOOLEAN_TRUE (CONDITION BOOLEAN)` | Checks if the given BOOLEAN has a value of TRUE.
-`ASSERT_BOOLEAN_TRUE (MESSAGE VARCHAR(256), CONDITION BOOLEAN)` | Checks if the given BOOLEAN has a value of TRUE, providing a message to the test.
-`ASSERT_BOOLEAN_FALSE (CONDITION BOOLEAN)` | Checks if the given BOOLEAN has a values of FALSE.
-`ASSERT_BOOLEAN_FALSE (MESSAGE VARCHAR(256), CONDITION BOOLEAN)` | Checks if the given BOOLEAN has a values of FALSE, providing a message to the test.
-`ASSERT_BOOLEAN_NULL (CONDITION BOOLEAN)` | Checks if the given boolean is null.
-`ASSERT_BOOLEAN_NULL (MESSAGE VARCHAR(256), CONDITION BOOLEAN)` | Checks if the given boolean is null, providing a message to the test.
-`ASSERT_BOOLEAN_NOT_NULL (CONDITION BOOLEAN)` | Checks if the given boolean is not null.
-`ASSERT_BOOLEAN_NOT_NULL (MESSAGE VARCHAR(256), CONDITION BOOLEAN)` | Checks if the given boolean is not null, providing a message to the test.
+`ASSERT_BOOLEAN_EQUALS (`<br/>`EXPECTED VARCHAR(32672),`<br/>`ACTUAL VARCHAR(32672)`<br/>`)` | Compares two booleans.
+`ASSERT_BOOLEAN_EQUALS (`<br/>`MESSAGE VARCHAR(256),`<br/>`EXPECTED VARCHAR(32672),`<br/>`ACTUAL VARCHAR(32672)`<br/>`)` | Compares two booleans, providing a message to the test.
+`ASSERT_BOOLEAN_TRUE (`<br/>`CONDITION BOOLEAN`<br/>`)` | Checks if the given BOOLEAN has a value of TRUE.
+`ASSERT_BOOLEAN_TRUE (`<br/>`MESSAGE VARCHAR(256),`<br/>`CONDITION BOOLEAN`<br/>`)` | Checks if the given BOOLEAN has a value of TRUE, providing a message to the test.
+`ASSERT_BOOLEAN_FALSE (`<br/>`CONDITION BOOLEAN`<br/>`)` | Checks if the given BOOLEAN has a values of FALSE.
+`ASSERT_BOOLEAN_FALSE (`<br/>`MESSAGE VARCHAR(256),`<br/>`CONDITION BOOLEAN`<br/>`)` | Checks if the given BOOLEAN has a values of FALSE, providing a message to the test.
+`ASSERT_BOOLEAN_NULL (`<br/>`CONDITION BOOLEAN`<br/>`)` | Checks if the given boolean is null.
+`ASSERT_BOOLEAN_NULL (`<br/>`MESSAGE VARCHAR(256),`<br/>`CONDITION BOOLEAN`<br/>`)` | Checks if the given boolean is null, providing a message to the test.
+`ASSERT_BOOLEAN_NOT_NULL (`<br/>`CONDITION BOOLEAN`<br/>`)` | Checks if the given boolean is not null.
+`ASSERT_BOOLEAN_NOT_NULL (`<br/>`MESSAGE VARCHAR(256),`<br/>`CONDITION BOOLEAN`<br/>`)` | Checks if the given boolean is not null, providing a message to the test.
 
 ## Datetime
 
