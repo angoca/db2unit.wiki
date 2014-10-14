@@ -25,7 +25,7 @@ The execution has the structure setup > test > tearDown. For more information, c
 
 ## Test result formatter
 
-The results are stored in a table called `REPORT_TESTS`. At the end of the execution, the report is presented to the user, however it can be accessed later by querying this table.
+The results are stored in a table called `REPORT_TESTS` under the schema of the Test Suite name. At the end of the execution, the report is presented to the user, however the report can be accessed later by querying the table. All executions are appended to this table, and the `ExecutionID` groups them by execution.
 
 ## Assertions
 
