@@ -29,7 +29,7 @@ The results are stored in a table called `REPORT_TESTS` under the schema of the 
 
 ## Assertions
 
-The framework has a set of assertion for all data types.
+The framework has a set of assertion for all data types that check if the predicates are true or false.
 
 For more information about the assertions, please check the [API section](https://github.com/angoca/db2unit/wiki/API).
 
