@@ -62,7 +62,7 @@ Diagram develop at https://www.websequencediagrams.com/#
 
 ## ER diagram
 
-All objects are defined in the database. The following diagram explain how the objects are distributed:
+All objects are defined in the database. The following diagram explains how the objects are distributed:
 
 ![db2unit-ER-diagram](https://raw.githubusercontent.com/angoca/db2unit/master/doc/db2unit-ER-diagram.png)
 
