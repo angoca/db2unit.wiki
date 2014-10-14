@@ -21,7 +21,7 @@ A tests suite is a schema in DB2, and the test cases (stored procedures) are def
 
 ## Test execution
 
-The execution has the structure setup > test > tearDown. For more information, check the [source code](https://github.com/angoca/db2unit/blob/master/src/main/sql-pl/04-Body.sql#L276)
+The execution has the structure setup > test > tearDown. For more information, check the [source code](https://github.com/angoca/db2unit/blob/master/src/main/sql-pl/04-Body.sql#L684)
 
 ## Test result formatter
 
