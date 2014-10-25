@@ -58,7 +58,7 @@ This diagram shows the interactions of this framework. You, as user of this fram
 
 ![db2unit-sequence-diagram](https://raw.githubusercontent.com/angoca/db2unit/master/doc/db2unit-Sequence-diagram.png)
 
-Diagram develop at https://www.websequencediagrams.com/#
+Diagram developed at https://www.websequencediagrams.com/#
 
 ## ER diagram
 
