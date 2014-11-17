@@ -1,17 +1,18 @@
-You can run the included example that has different types of tests that generated different messages.
+You can run the included example that has different types of tests with different generated messages.
 
 First, you need to install the example in the database (The file is included in the sources: https://github.com/angoca/db2unit/blob/master/src/examples/sql-pl/Tests_TEST_DB2UNIT_EXAMPLE.sql)
 
     cd examples
+    cd sql-pl
     db2 -tf Tests_TEST_DB2UNIT_EXAMPLE.sql
 
 All sentences should have been run successfully.
 
-And then, just call the suite:
+And then, just call the test suite:
 
     db2 CALL DB2UNIT.RUN_SUITE('TEST_DB2UNIT_EXAMPLE')
 
-Then, you will have the following output:
+Then, you will have the following output (The order of the tests could not be the same if random execution is active):
 
     Result set 1
     --------------
@@ -57,16 +58,16 @@ Then, you will have the following output:
 
     Return Status = 0
 
-The upper part shows a report about the current test suite execution. The downer part is a general information (common for all suites executions.)
+The upper part shows a report about the current test suite execution. The downer part is general information (common for all suite executions.)
 
-Each time a suite is executed, it will have an execution ID. This allows to see the results of a specific execution. The execution ID is stored in the `EXECUTION_REPORTS` table and in the `REPORT_TESTS` table for the current suite.
+Each time a test suite is executed, it will have an execution ID. This allows to see the results of a specific execution. The execution ID is stored in the `EXECUTION_REPORTS` table and in the `REPORT_TESTS` table for the current suite.
 
 The suite report has the name of the test, the status, the elapsed time, and messages about the execution.
 
 The status means how the test was finished. The possible values are:
 
  * Passed
- * Failed (the assertion execution failed)
- * Error (before the assertion, the test failed.)
+ * Failed (the assertion execution failed).
+ * Error (the test failed before the assertion).
 
 The messages always include the name of the test, but in the case of an error or a failure, it will include relative messages. In the case of a failed assertion, it will show the expected valued and the actual value.
