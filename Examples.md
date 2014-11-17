@@ -12,7 +12,7 @@ And then, just call the test suite:
 
     db2 CALL DB2UNIT.RUN_SUITE('DB2UNIT_EXAMPLE')
 
-Then, you will have the following output (The order of the tests could not be the same if [random execution](https://github.com/angoca/db2unit/wiki/Usage) is active):
+Then, you will have the following output (The order of the tests could not be the same if [random execution](https://github.com/angoca/db2unit/wiki/Usage#random-execution) is active):
 
     Result set 1
     --------------
