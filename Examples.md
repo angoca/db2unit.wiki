@@ -1,18 +1,18 @@
 You can run the included example that has different types of tests with different generated messages.
 
-First, you need to install the example in the database (The file is included in the sources: https://github.com/angoca/db2unit/blob/master/src/examples/sql-pl/Tests_TEST_DB2UNIT_EXAMPLE.sql)
+First, you need to install the example in the database (The file is included in the sources: https://github.com/angoca/db2unit/blob/master/src/examples/sql-pl/Tests_DB2UNIT_EXAMPLE.sql)
 
     cd examples
     cd sql-pl
-    db2 -tf Tests_TEST_DB2UNIT_EXAMPLE.sql
+    db2 -tf Tests_DB2UNIT_EXAMPLE.sql
 
 All sentences should have been run successfully.
 
 And then, just call the test suite:
 
-    db2 CALL DB2UNIT.RUN_SUITE('TEST_DB2UNIT_EXAMPLE')
+    db2 CALL DB2UNIT.RUN_SUITE('DB2UNIT_EXAMPLE')
 
-Then, you will have the following output (The order of the tests could not be the same if random execution is active):
+Then, you will have the following output (The order of the tests could not be the same if [random execution](https://github.com/angoca/db2unit/wiki/Usage) is active):
 
     Result set 1
     --------------
