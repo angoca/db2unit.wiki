@@ -22,11 +22,12 @@ Then, you will have the following output (The order of the tests could not be th
     Before Suite     -                      - Starting execution                                              
     TEST_1           Passed             61845 Executing TEST_1                                                
     TEST_2           Error             122541 Executing TEST_2                                                
-    TEST_2           -                      - Exception: SQLCode0-SQLState12345-SQL0438N  Application raised e
+    TEST_2           -                      - Exception(2): SQLCode -438, SQLState 12345-SQL0438N  Application
     TEST_3           Error             102843 Executing TEST_3                                                
-    TEST_3           -                      - Exception: SQLCode0-SQLState12345-SQL0438N  Application raised e
+    TEST_3           -                      - Exception(2): SQLCode -438, SQLState 12345-SQL0438N  Application
     TEST_4           Passed            127028 Executing TEST_4                                                
     TEST_5           Failed            301666 Executing TEST_5                                                
+    TEST_5           -                      - STRING_EQUALS                                                   
     TEST_5           -                      - Strings have different lengths                                  
     TEST_5           -                      - Expected      : "A"                                             
     TEST_5           -                      - Actual        : "AB"                                            
@@ -34,6 +35,7 @@ Then, you will have the following output (The order of the tests could not be th
     TEST_7           Passed             32031 Executing TEST_7                                                
     TEST_8           Failed            233767 Executing TEST_8                                                
     TEST_8           -                      - Different strings. The content of both strings is different     
+    TEST_8           -                      - STRING_EQUALS                                                   
     TEST_8           -                      - Expected      : "A"                                             
     TEST_8           -                      - Actual        : "B"                                             
     After Suite      -                      - Finishing execution                                             
@@ -42,7 +44,7 @@ Then, you will have the following output (The order of the tests could not be th
                      -                      - 2 tests failed                                                  
                      -                      - 2 tests with errors                                             
 
-    12 record(s) selected.
+    24 record(s) selected.
 
 
     Result set 2
@@ -50,13 +52,14 @@ Then, you will have the following output (The order of the tests could not be th
 
     TIME     EXECUTION_ID STATUS                MESSAGE                                                         
     -------- ------------ --------------------- --------------------------------------------------------------
-    20:18:14        38902 Initialization        db2unit is license under the terms of the GPL v3  
-    20:18:14        38902 Initialization        Execution of TEST_DB2UNIT_EXAMPLE with ID 38902                 
+    20:18:14        38902 Initialization        db2unit is license under the terms of the GPL v3              
+    20:18:14        38902 Initialization        Execution of DB2UNIT_EXAMPLE with ID 38902                    
+    20:18:14        38902 Initialization        The reports table created: DB2UNIT_EXAMPLE.REPORT_TESTS       
     20:18:19        38902 Calculating time      Total execution time is: 5 seconds                            
 
-    3 record(s) selected.
+    4 record(s) selected.
 
-    Return Status = 0
+    Return Status = 1
 
 The upper part shows a report about the current test suite execution. The downer part is general information (common for all suite executions.)
 
