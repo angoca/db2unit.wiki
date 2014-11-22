@@ -208,18 +208,22 @@ Let's suppose you have a Continuous Integration server (like Travis-CI), and an 
 
 First, you need to recover the tests execution order:
 
+    -- Set the current schema to the DB2UNIT version.
+    SET CURRENT SCHEMA DB2UNIT_X;
     SELECT SUITE_NAME, EXECUTION_ID, POSITION, TEST_NAME
-    FORM SORTS
+    FROM SORTS
     WHERE SUITE_NAME ='XXXX'
-    AND EXECUTION_ID = ####
+    AND EXECUTION_ID = ####;
 
 Where `XXXX` is the name of your Tests Suite and `####` is the execution ID to replicate.
 
 One way to replicate the execution order is with Export/Import. Let's suppose the Tests Suite is called `My_Tests` and the execution ID is `1234`:
 
-    EXPORT INTO SEQ.DAT OF DEL
+    -- Set the current schema to the DB2UNIT version.
+    SET CURRENT SCHEMA DB2UNIT_X;
+    EXPORT TO SEQ.DAT OF DEL
     SELECT SUITE_NAME, EXECUTION_ID, POSITION, TEST_NAME
-    FORM SORTS
+    FROM SORTS
     WHERE SUITE_NAME ='MY_TESTS'
     AND EXECUTION_ID = 1234;
 
