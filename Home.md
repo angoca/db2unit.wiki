@@ -4,7 +4,7 @@ db2unit
 _db2unit_ is a unit testing framework for the IBM DB2 database written in SQL-PL language.
 
 This framework allows you to automate the tests for your routines (Stored procedure and functions), and it can integrated with your Test-Driven Development (TDD) strategy.
-_db2unit_ is a _xUnit_ framework with the same design as the well-known jUnit, using the same terms and components for the structure of the other framework. 
+_db2unit_ is a _xUnit_ framework with the same design as the well-known jUnit, using the same terms and components for the structure. 
 By sharing the same terms and elements of jUnit, the learning curve is reduced and the developers with adopt this framework more easily.
 
  * jUnit
