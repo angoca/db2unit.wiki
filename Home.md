@@ -7,7 +7,7 @@ This framework allows you to automate the tests for your routines (Stored proced
 _db2unit_ is a _xUnit_ framework with the same design as the well-known jUnit, using the same terms and components for the structure. 
 By sharing the same terms and elements of jUnit, the learning curve is reduced and developers can adopt this framework more easily.
 
-_db2unit? could be considered as a jUnit porting to DB2 SQL-PL.
+_db2unit_ could be considered as a jUnit porting to DB2 SQL-PL.
 
  * jUnit
     http://junit.org
