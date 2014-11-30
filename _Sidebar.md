@@ -1,7 +1,7 @@
 [![Download Tar file](https://angoca.github.io/db2unit/images/downloadTar.png)] (https://github.com/angoca/db2unit/releases/download/db2unit-1/db2unit.tar.gz)
 [![Download Zip file](https://angoca.github.io/db2unit/images/downloadZip.png)](https://github.com/angoca/db2unit/releases/download/db2unit-1/db2unit.zip)
 
-![Logo: Danta or Mountain Tapir (Tapirus pinchaque)](https://raw.githubusercontent.com/angoca/db2unit/master/doc/danta.png)
+[![Logo: Danta or Mountain Tapir (Tapirus pinchaque)](https://raw.githubusercontent.com/angoca/db2unit/master/doc/danta.png)](logo)
 
 
 Last built status:
