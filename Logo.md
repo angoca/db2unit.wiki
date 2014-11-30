@@ -13,4 +13,4 @@ If you want to support db2unit, I prefer that you support a cause that really ne
 
 The Nature will thank you.
 
-![Danta montañera](https://commons.wikimedia.org/wiki/File:Tapirus_pinchaque_portrait.jpg)
+![Danta montañera](https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Tapirus_pinchaque_portrait.jpg/320px-Tapirus_pinchaque_portrait.jpg)
