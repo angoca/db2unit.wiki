@@ -1,6 +1,6 @@
 The db2unit logo is a Danta, as Colombians call the Tapir. The logo specifically depicts a [Mountain Tapir (Tapirus pinchaque)](https://en.wikipedia.org/wiki/Mountain_tapir), an animal that lives in the mountains of the north part of South America (Colombia, Ecuador, Peru and Venezuela).
 
-This animal is in danger of extinction as many other animals in Colombia are. I (Andres) wanted to support them and share the word about this environmental problem.
+This animal is in [danger of extinction](http://www.iucnredlist.org/details/21473/0) as many other animals in Colombia are. I (Andres) wanted to support them and share the word about this environmental problem.
 
 If you want to support db2unit, I prefer that you support a cause that really needs your money. Please be free to support any conservation society:
 
