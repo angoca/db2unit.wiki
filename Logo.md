@@ -12,3 +12,5 @@ If you want to support db2unit, I prefer that you support a cause that really ne
  * Greenpeace Colombia. http://www.greenpeace.org/colombia/es/
 
 The Nature will thank you.
+
+![](https://commons.wikimedia.org/wiki/File:Tapirus_pinchaque_portrait.jpg#mediaviewer/File:Tapirus_pinchaque_portrait.jpg)
