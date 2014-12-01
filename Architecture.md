@@ -99,9 +99,11 @@ All objects are defined in the database. The following diagram explains how the 
     | EXECUTION      |====- - - <| EXECUTION_REPORT |
     | # Execution_ID |           | * Date           |
     | * Date         |           | * Execution_ID   |
-    +----------------+           | * Status         |
-                                 | * Message_Report |
-                                 +------------------+
+    | o Total_Tests  |           | * Status         |
+    | o Passed_Tests |           | * Message_Report |
+    | o Failed_Tests |           +------------------+
+    | o Error_Tests  |
+    +----------------+
 
 There are other tables that are just to anchor the limits of the variables (`Max_Values`, `Max_String` and `Max_Signal`) and for the license.
 
