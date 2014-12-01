@@ -119,7 +119,7 @@ Signature | Type | Description
 ----------|------|------------
 `CLEAN()` | Proc | Cleans the environment. This procedure sets to null of sessions variables used by the framework.
 `CLEAN_TEST_RESULT()` | Proc | Clean some environment variables. This procedure is used for self-testing of db2unit.
-`EXPORT_TESTS_LIST() | Proc | For UNIX/Linux/Mac OS X: Generates a file that contains the commands to execute all test suites registered in the database. This is useful to integrate the framework with an external tool.
+`EXPORT_TESTS_LIST()` | Proc | For UNIX/Linux/Mac OS X: Generates a file that contains the commands to execute all test suites registered in the database. This is useful to integrate the framework with an external tool.
 `GET_LAST_EXEC_ID()` | Proc | Retrieves the ID of the last execution of a test suite. If there has not been executed any test suite in the current session, this will return null.
 `GET_LAST_EXECUTION_ORDER()` | Proc | Returns a result set with the order of the tests of the most recent execution in the current session.
 `LICENSE()` | Proc | Returns a result set with the license of this framework.
