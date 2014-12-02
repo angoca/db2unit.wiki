@@ -110,3 +110,18 @@ The columns associated with tests in the Execution table are part of version 2.
 There are other tables that are just to anchor the limits of the variables (`Max_Values`, `Max_String` and `Max_Signal`) and for the license.
 
 The `Report_Test` table exists in the schema of each suite. It means that there are as much as `Report_Test` tables as executed suites. There is also one in the installation schema, but it is just the skeleton for the others.
+
+###  Description
+
+This is the description for each table:
+
+ * EXECUTION
+   * This table contains the generated IDs for each execution. Each time `RUN_SUITE` is called, a new GENERATED_ID will be written in this table. If the execution fails, the GENERATED_ID will be saved in the table
+ * EXECUTION_REPORT
+   * This table contains the messages generated during an execution. This table is not in 3rd normal form, there is data redundancy. This table has this structure because it is considered as a log, and provide an easy way to see the reports.
+ * SUITE
+   * Contains the names of the registered suites. This does not ensures the associated schema exist in the database, just that a test suite was registered or it has been already executed.
+ * SUITE_LOCK
+   * This table contains the locks of the test suites currently being executed. During the execution of a test suite, a lock is put in this table. When the execution finishes, the lock is release (the row is deleted). If the execution is aborted (Ctrl+c) the lock should be removed manually.
+ * SUITE_EXECUTION
+   * This table contains the execution of test suites. (In version 2) This table contains the results of the execution, with the quantity of tests executed and the quantity in each state.
