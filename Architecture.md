@@ -77,17 +77,17 @@ All objects are defined in the database. The following diagram explains how the 
     +--------------+            +--------------+
           ||
           ||                +----------------+
-          ''  ++====- - - -<| SORTS          |
+          ''  ++====- - - -<| SORT           |
           ''  ||            | # Suite_Name   |
           ''  ||            | # Execution_ID |
-          -A- ||            | # Position     |
-    +-----------------+     | * Test_Name    |
-    | SUITE_EXECUTION |     +----------------+
-    | # Suite_Name    |
-    | # Execution_ID  |     +----------------+
-    +-----------------+     | REPORT_TEST    |
-          -V- ||            | * Date         |
-          ''  ||            | * Suite_Name   |
+          -A- ||            | # Position     |     +----------------+
+    +-----------------+     | * Test_Name    |     | RESULT_TEST    |
+    | SUITE_EXECUTION |     +----------------+     | # Suite_Name   |
+    | # Suite_Name    |================= - - - - |<| # Execution_ID |
+    | # Execution_ID  |     +----------------+     | # Test_Name    |
+    +-----------------+     | REPORT_TEST    |     | * Final_State  |
+          -V- ||            | * Date         |     | * Time         |
+          ''  ||            | * Suite_Name   |     +----------------+
           ''  ||            | * Execution_ID |
           ''  ++======- - -<| o Test_Name    |
           ||                | o Final_State  |
@@ -125,3 +125,9 @@ This is the description for each table:
    * This table contains the locks of the test suites currently being executed. During the execution of a test suite, a lock is put in this table. When the execution finishes, the lock is release (the row is deleted). If the execution is aborted (Ctrl+c) the lock should be removed manually.
  * SUITE_EXECUTION
    * This table contains the execution of test suites. (In version 2) This table contains the results of the execution, with the quantity of tests executed and the quantity in each state.
+ * SORT
+   * Order of the test for each execution. This is generated at then beginning of each execution, and this help to reproduce a random execution.
+ * REPORT_TEST
+   * Output of the executed tests. This table is not in 3rd normal form, and it has redundancy; however, its objective is to provide an easy way to see the messages from an execution.
+ * RESULT_TEST (V. 2)
+   * Contains the result of the execution of each test.
