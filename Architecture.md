@@ -84,26 +84,26 @@ All objects are defined in the database. The following diagram explains how the 
     +-----------------+     | * Test_Name    |     | RESULT_TEST    |
     | SUITE_EXECUTION |     +----------------+     | # Suite_Name   |
     | # Suite_Name    |================= - - - - |<| # Execution_ID |
-    | # Execution_ID  |     +----------------+     | # Test_Name    |
-    +-----------------+     | REPORT_TEST    |     | * Final_State  |
-          -V- ||            | * Date         |     | * Time         |
-          ''  ||            | * Suite_Name   |     +----------------+
-          ''  ||            | * Execution_ID |
-          ''  ++======- - -<| o Test_Name    |
-          ||                | o Final_State  |
-          ||                | o Time         |
+    | # Execution_ID  |                            | # Test_Name    |
+    | o Total_Tests   |                            | * Final_State  |
+    | o Passed_Tests  |     +----------------+     | * Time         |
+    | o Failed_Tests  |     | REPORT_TEST    |     +----------------+
+    | o Error_Tests   |     | * Date         |
+    +-----------------+     | * Suite_Name   |
+          -V- ||            | * Execution_ID |
+          ''  ||            | o Test_Name    |
+          ''  ||            | o Final_State  |
+          ''  ++======- - -<| o Time         |
           ||                | * Message      |
           ||                +----------------+
-          ||
-    +----------------+           +------------------+
-    | EXECUTION      |====- - - <| EXECUTION_REPORT |
-    | # Execution_ID |           | * Date           |
-    | * Date         |           | * Execution_ID   |
-    | o Total_Tests  |           | * Status         |
-    | o Passed_Tests |           | * Message_Report |
-    | o Failed_Tests |           +------------------+
-    | o Error_Tests  |
-    +----------------+
+          ||           
+          ||                     +------------------+
+    +----------------+           | EXECUTION_REPORT |
+    | EXECUTION      |           | * Date           |
+    | # Execution_ID |====- - - <| * Execution_ID   |
+    | * Date         |           | * Status         |
+    +----------------+           | * Message_Report |
+                                 +------------------+
 
 The columns associated with tests in the Execution table are part of version 2.
 
