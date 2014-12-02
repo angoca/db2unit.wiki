@@ -83,8 +83,8 @@ All objects are defined in the database. The following diagram explains how the 
           -A- ||            | # Position     |     +----------------+
     +-----------------+     | * Test_Name    |     | RESULT_TEST    |
     | SUITE_EXECUTION |     +----------------+     | # Suite_Name   |
-    | # Suite_Name    |================= - - - - |<| # Execution_ID |
-    | # Execution_ID  |                            | # Test_Name    |
+    | # Suite_Name    |                            | # Execution_ID |
+    | # Execution_ID  |================= - - - - |<| # Test_Name    |
     | o Total_Tests   |                            | * Final_State  |
     | o Passed_Tests  |     +----------------+     | * Time         |
     | o Failed_Tests  |     | REPORT_TEST    |     +----------------+
