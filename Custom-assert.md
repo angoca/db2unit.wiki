@@ -1,5 +1,13 @@
 _db2unit_ provides a set of assert methods that allow to compare a value against another, and to perform other tests to validate your code. However, the provided assert methods could not be enough for all cases, and the user could require other methods in order to facilitate the tests.
 
+You could need to create your own assertions when using other objects, or testing other elements like:
+
+ * Arrays.
+ * Cursors.
+ * Distinct types.
+ * Row types.
+ * Data in the database.
+
 Let's suppose you need to check if a row exists in a table, and it is associated with the given values.
 
     CREATE TABLE TOOLS (
@@ -45,7 +53,7 @@ With the given table and values, let's suppose you need to create an assert that
 
 There are some important elements to take into account when developing your own assert methods:
 
- * The `TEST_RESULT` variable should be set to `RESULT_FAILED` when the assertion is not satisfied. This global variable tells to the framework when consider a test as failed, errored or passed. This variable is set to null when executing the test. If the execution of the test is finished, and this variable is still null, it is changed to PASSED. If a condition was catched by the framework during the test execution, the variable is changed to ERROR. And if the test does not satisfy a assertion, it should be changed to FAILED by the assert method.
+ * The `TEST_RESULT` variable should be set to `RESULT_FAILED` when the assertion is not satisfied. This global variable tells to the framework when consider a test as failed, hit errors or passed. This variable is set to null when executing the test. If the execution of the test is finished, and this variable is still null, it is changed to PASSED. If a condition was catched by the framework during the test execution, the variable is changed to ERROR. And if the test does not satisfy a assertion, it should be changed to FAILED by the assert method.
  * The `WRITE_IN_REPORT` procedure allows you to write in the tests report. This report provides explicit message why the assertion was not satisfied.
  * Return a `Return Status` after the execution. This is useful to provide a mechanism external to DB2 that check that all assertion were successful or not. 0 indicates that everything is OK, otherwise is an error. There is a set of predefined numbers in the `asserts.sql` file. You can define any number greater to 12 in order to not have collisions with the existing numbers, however it does not have an impact as long as you make the difference between 0 as OK, and any other number as error.
 
