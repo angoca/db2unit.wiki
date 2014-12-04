@@ -86,9 +86,9 @@ All objects are defined in the database. The following diagram explains how the 
     | # Suite_Name    |                            | # Execution_ID |
     | # Execution_ID  |================= - - - - |<| # Test_Name    |
     | o Total_Tests   |                            | * Final_State  |
-    | o Passed_Tests  |     +----------------+     | * Time         |
-    | o Failed_Tests  |     | REPORT_TEST    |     +----------------+
-    | o Error_Tests   |     | * Date         |
+    | o Passed_Tests  |     +----------------+     | * Date         |
+    | o Failed_Tests  |     | REPORT_TEST    |     | * Duration     |
+    | o Error_Tests   |     | * Date         |     +----------------+
     +-----------------+     | * Suite_Name   |
           -V- ||            | * Execution_ID |
           ''  ||            | o Test_Name    |
