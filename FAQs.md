@@ -224,3 +224,7 @@ The PowerShell scripts are not allowed to be executed by default. You should cha
 # How to prevent the execution of a tests suite
 
 The tests suites are installed on DB2, and they depend on the security of the database. If you have a strong security schema, you can prevent the execution of your tests by allowing some users to execute the procedures that contain your tests. If the same way, if you cannot execute an existing tests suite, probably is because you do not have the necessary rights to run it.
+
+# What is the purpose of a dedicated user temporary table space
+
+This tablespace is created as part of the installation process. This is necessary for some process, like create the TAP report. If there is another user temporary tablespace, you can delete the on created at the _db2unit_ installation. The important thing is to have access to a user tablespace with the same page size.
