@@ -118,22 +118,28 @@ These are the stored procedure that you call to interact with the framework
 Signature | Type | Description
 ----------|------|------------
 `CLEAN()` | Proc | Cleans the environment. This procedure sets to null of sessions variables used by the framework.
+`CLEAN_LAST_EXEC` | Proc | Cleans the values of the last execution. This is mainly used to test the framework itself (self-testing).
 `CLEAN_TEST_RESULT()` | Proc | Clean some environment variables. This procedure is used for self-testing of db2unit.
+`CREATE_TAP_REPORT` | Proc | Creates a TAP report. The output is generated in TAP v13.
 `EXPORT_TESTS_LIST()` | Proc | For UNIX/Linux/Mac OS X: Generates a file that contains the commands to execute all test suites registered in the database. This is useful to integrate the framework with an external tool.
-`GET_LAST_EXEC_ID()` | Proc | Retrieves the ID of the last execution of a test suite. If there has not been executed any test suite in the current session, this will return null.
+`GET_CURRENT_EXEC_ID` | Func | Retrieves the ID of the current test suite execution. This is mainly used to test the framework itself (self-testing).
+`GET_CURRENT_TEST_SUITE_NAME` | Func | Retrieves the test suite name of the current execution. This is mainly used to test the framework itself (self-testing).
+`GET_LAST_EXEC_ID()` | Func | Retrieves the ID of the last test suite execution. If there has not been executed any test suite in the current session, this will return null. This is mainly used to test the framework itself (self-testing).
+`GET_LAST_TEST_SUITE_NAME` | Func | Retrieves the test suite name of the most recent execution. This is mainly used to test the framework itself (self-testing).
 `GET_LAST_EXECUTION_ORDER()` | Proc | Returns a result set with the order of the tests of the most recent execution in the current session.
 `LICENSE()` | Proc | Returns a result set with the license of this framework.
 `RANDOM_SORT(RANDOM BOOLEAN)` | Proc |  Changes the configuration of the current session to execute the tests of the test suites in random order or not.
 `REPORT_RECENT_EXECUTIONS()` | Proc | Returns a result set of the most recent execution for all test suites registered in the database. This shows the quantity of test that passed, failed or hit errors.
 `REGISTER_SUITE(SCHEMA_NAME VARCHAR(128))` | Proc | Registers the name of a test suite in the table of test suites. This is useful when configuring an environment, and all test suites will be executed. This procedure does not execute the test suite.
 `RELEASE_LOCK(SCHEMA_NAME VARCHAR(128))` | Proc | Release the lock associated with the test suite name given if exist. When a test suite is executed, a lock is created during the execution to prevent concurrent executions. If the execution did not finish correctly, the lock is kept in the database. This procedure release this lock.
-`RELEASE_LOCKS()` | Proc | Release all locks from the database. This is useful when the database was stopped, or several connections were forced. 
+`RELEASE_LOCKS()` | Proc | Release all locks from the database. This is useful when the database was stopped, or several connections were forced.
+`REPORT_RECENT_EXECUTIONS` | Proc | Shows a report of the most recent execution of all test suites.
 `RESET_TABLES()` | Proc | Delete the values from all tables of the framework. This brings the installation as when it was installed. All executions, all test suites are deleted.
 `RUN_SUITE(SCHEMA_NAME VARCHAR(128), PREV_EXEC_ID INT, TEST_NAME VARCHAR(128))` | Proc | Main procedure of this project. The schema_name is the test suite. The prev_exec_id is the ID of a previous execution that execute the suite in the same random order; if this is null, the order will be randomized again. Test_name is the name of the test that is going to be executed; if null, all tests of the given suite are executed. This procedure registers the test suites in the test suites table.
 `RUN_SUITE(SCHEMA_NAME VARCHAR(128), PREV_EXEC_ID INT)` | Proc | A wrapper of the previous procedure.
 `SET_AUTONOMOUS(AUTONOMOUS BOOLEAN)` | Proc | Changes the configuration of the current session to execute the test suites in autonomous mode or not.
 
-# RUN_SUITE
+## RUN_SUITE description
 
 This is the main procedure of this framework. It can be called in four ways
 
