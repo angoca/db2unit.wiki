@@ -263,3 +263,29 @@ This procedure was designed to be used with Travis CI. The _log4db2_ uses this i
 
  * [Code for TravisCI](https://github.com/angoca/log4db2/blob/master/.travis.yml)
  * [Execution](https://travis-ci.org/angoca/log4db2)
+
+# Test script
+
+There is a `test` script as part of the binaries that provides a simple way to install your test suite and execute them. There is a script like that for all platforms:
+
+ * `test` for bash
+ * `test.bat` for CMD
+ * `test.ps1` for PowerShell
+
+In order to execute them you just need to define a environment variable that indicates the directory where the test is. The name of the variable is: `DB2UNIT_SRC_TEST_CODE_PATH`
+
+The name of the test suite (the schema) is part of the name of the file: `Test_{SCHEMA_NAME}.sql` Just one test suite can be defined in a file.
+
+The purpose of this script is to clean the environment, prepare the execute, execute and show the results.
+
+There are three parameters to call this script:
+
+ * Name of the schema (Test suite name)
+ * `i` to install the test suite. If just the schema is provided, this is the default behavior.
+ * `x` to execute the test suite.
+
+For example:
+
+ * `test MY_TESTS` - This will install the test suite `MY_TESTS` that is defined in a file called `Tests_MY_TEST.sql`. This is equivalent to `test MY_TESTS i`. 
+ * `test PERF_TESTS x` - This will execute the test suite called `PERF_TESTS` in a file called `Tests_PERF_TESTS.sql`. The suite should have been previously installed.
+ * `test OTHER i x` - This will install and execute a test suite called `OTHER` defined in the file `Test_OTHER.sql`.
