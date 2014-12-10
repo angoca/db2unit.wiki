@@ -60,7 +60,7 @@ This diagram shows the interactions of this framework. You, as user of this fram
 
 Diagram developed at https://www.websequencediagrams.com/#
 
-## States of the tests
+## States of the tests (V. 2)
 
 When a test suite is executing, each test passes across different status that describe what is happening. 
 
