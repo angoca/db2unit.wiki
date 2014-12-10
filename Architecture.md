@@ -60,6 +60,14 @@ This diagram shows the interactions of this framework. You, as user of this fram
 
 Diagram developed at https://www.websequencediagrams.com/#
 
+## States of the tests
+
+When a test suite is executing, each test passes across different status that describe what is happening. 
+
+![db2unit-test-states](https://raw.githubusercontent.com/angoca/db2unit/master/doc/test_states.png)
+
+As you can see, the environment is set to `Unstarted` when the test has not been selected not started. When the execution starts, the status is changed to `Executing`. Depending on the execution result, it could have any of the final states: `Passed`, `Failed` or `Error`. If there is an internal error, the status passes to `Unknown` and this should be notified as an issue.
+
 ## ER diagram
 
 All objects are defined in the database. The following diagram explains how the objects are distributed:
