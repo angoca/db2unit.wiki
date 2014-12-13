@@ -4,7 +4,7 @@ Version 1:
 
 [![Logo: Danta or Mountain Tapir (Tapirus pinchaque)](https://raw.githubusercontent.com/angoca/db2unit/master/doc/danta.png)](logo)
 
-==[Cheat-sheet](https://github.com/angoca/db2unit/raw/master/doc/db2unit-Cheat-Sheet.pdf)==
+## [Cheat-sheet](https://github.com/angoca/db2unit/raw/master/doc/db2unit-Cheat-Sheet.pdf)
 
 Last built status:
 
