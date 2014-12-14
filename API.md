@@ -111,6 +111,8 @@ Signature | Description
 
 ## XML
 
+Since version 2.
+
 Depending on the DB2 version, the XML documents could be referenced as CLOB (v10 and previous version) or like XML directly (most recent versions).
 
 Signature | Description
