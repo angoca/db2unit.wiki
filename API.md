@@ -109,6 +109,21 @@ Signature | Description
 `ASSERT_TABLE_NON_EMPTY (`<br/>`SCHEMA VARCHAR(128),`<br/>`TABLE_NAME VARCHAR(128))` | Checks if the given table is not empty.
 `ASSERT_TABLE_NON_EMPTY (`<br/>`MESSAGE VARCHAR(256),`<br/>`SCHEMA VARCHAR(128),`<br/>`TABLE_NAME VARCHAR(128))` | Checks if the given table is not empty, providing a message to the test.
 
+## XML
+
+Depending on the DB2 version, the XML documents could be referenced as CLOB (v10 and previous version) or like XML directly (most recent versions).
+
+Signature | Description
+----------|------------
+`ASSERT_XML_EQUALS (`<br/>`EXPECTED CLOB|XML,`<br/>`ACTUAL CLOB|XML)` | Compares two XML documents.
+`ASSERT_XML_EQUALS (`<br/>`MESSAGE VARCHAR(256),`<br/>`EXPECTED CLOB|XML,`<br/>`ACTUAL CLOB|XML)` | Compares two XML documents, providing a descriptive message.
+`ASSERT_XML_NULL (`<br/>`VALUE CLOB|XML)` | Check if the XML document is null.
+`ASSERT_XML_NULL (`<br/>`VALUE CLOB|XML)` | Check if the XML document is null, providing a descriptive message.
+`ASSERT_XML_NOT_NULL (`<br/>`VALUE CLOB|XML)` | Check if the XML document is not null.
+`ASSERT_XML_NOT_NULL (`<br/>`VALUE CLOB|XML)` | Check if the XML document is not null, providing a descriptive message.
+
+----
+
 **NOTE**: If the provided message, of any of the values exceeds the precision defined here, DB2 will throw an exception that is not related to the assertion. Make sure your message is shorter than 256 chars, and the precision of the asserted data type is greater than the provided.
 
 # Administration and usage
