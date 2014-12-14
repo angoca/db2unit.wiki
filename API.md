@@ -144,7 +144,7 @@ Signature | T | V | Description
 `GET_LAST_EXEC_ID()` | F | 1 | Retrieves the ID of the last test suite execution. If there has not been executed any test suite in the current session, this will return null. This is mainly used to test the framework itself (self-testing).
 `GET_LAST_TEST_SUITE_NAME()` | F | 2 | Retrieves the test suite name of the most recent execution. This is mainly used to test the framework itself (self-testing).
 `GET_LAST_EXECUTION_ORDER()` | P | 2 | Returns a result set with the order of the tests of the most recent execution in the current session.
-`LICENSE()` | Proc | 1 | Returns a result set with the license of this framework.
+`LICENSE()` | P | 1 | Returns a result set with the license of this framework.
 `RANDOM_SORT(RANDOM BOOLEAN)` | P | 1 | Changes the configuration of the current session to execute the tests of the test suites in random order or not.
 `REGISTER_SUITE(SCHEMA_NAME VARCHAR(128))` | P | 1 | Registers the name of a test suite in the table of test suites. This is useful when configuring an environment, and all test suites will be executed. This procedure does not execute the test suite.
 `RELEASE_LOCK(SCHEMA_NAME VARCHAR(128))` | P | 1 | Release the lock associated with the test suite name given if exist. When a test suite is executed, a lock is created during the execution to prevent concurrent executions. If the execution did not finish correctly, the lock is kept in the database. This procedure release this lock.
