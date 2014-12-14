@@ -135,14 +135,14 @@ These are the stored procedure that you call to interact with the framework
 Signature | Type | Description
 ----------|------|------------
 `CLEAN()` | Proc | Cleans the environment. This procedure sets to null of sessions variables used by the framework.
-`CLEAN_LAST_EXEC` | Proc | Cleans the values of the last execution. This is mainly used to test the framework itself (self-testing).
+`CLEAN_LAST_EXEC()` | Proc | Cleans the values of the last execution. This is mainly used to test the framework itself (self-testing).
 `CLEAN_TEST_RESULT()` | Proc | Clean some environment variables. This procedure is used for self-testing of db2unit.
-`CREATE_TAP_REPORT` | Proc | Creates a TAP report. The output is generated in TAP v13.
+`CREATE_TAP_REPORT()` | Proc | Creates a TAP report. The output is generated in TAP v13.
 `EXPORT_TESTS_LIST()` | Proc | For UNIX/Linux/Mac OS X: Generates a file that contains the commands to execute all test suites registered in the database. This is useful to integrate the framework with an external tool.
-`GET_CURRENT_EXEC_ID` | Func | Retrieves the ID of the current test suite execution. This is mainly used to test the framework itself (self-testing).
-`GET_CURRENT_TEST_SUITE_NAME` | Func | Retrieves the test suite name of the current execution. This is mainly used to test the framework itself (self-testing).
+`GET_CURRENT_EXEC_ID()` | Func | Retrieves the ID of the current test suite execution. This is mainly used to test the framework itself (self-testing).
+`GET_CURRENT_TEST_SUITE_NAME()` | Func | Retrieves the test suite name of the current execution. This is mainly used to test the framework itself (self-testing).
 `GET_LAST_EXEC_ID()` | Func | Retrieves the ID of the last test suite execution. If there has not been executed any test suite in the current session, this will return null. This is mainly used to test the framework itself (self-testing).
-`GET_LAST_TEST_SUITE_NAME` | Func | Retrieves the test suite name of the most recent execution. This is mainly used to test the framework itself (self-testing).
+`GET_LAST_TEST_SUITE_NAME()` | Func | Retrieves the test suite name of the most recent execution. This is mainly used to test the framework itself (self-testing).
 `GET_LAST_EXECUTION_ORDER()` | Proc | Returns a result set with the order of the tests of the most recent execution in the current session.
 `LICENSE()` | Proc | Returns a result set with the license of this framework.
 `RANDOM_SORT(RANDOM BOOLEAN)` | Proc |  Changes the configuration of the current session to execute the tests of the test suites in random order or not.
