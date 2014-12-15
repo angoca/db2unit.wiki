@@ -1,4 +1,6 @@
-Since version 2, this framework provides the funcionality to create a [TAP report](http://testanything.org/producers.html) (TAP Producer). The version of the generated output is TAP v13.
+Since version 2.
+
+This framework provides the funcionality to create a [TAP report](http://testanything.org/producers.html) (TAP Producer). The version of the generated output is TAP v13.
 
 The generated report could help to integrate the test units into a continuous integration system, like [Jenkins](https://wiki.jenkins-ci.org/display/JENKINS/TAP+Plugin).
 
