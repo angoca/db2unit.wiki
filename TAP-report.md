@@ -53,7 +53,6 @@ After calling the report generator, you will get an output like this:
     ok 7 TEST_1
     ok 8 TEST_6
     ok 9 TEST_7
-    Return Status = 0
 
 You can test the generated output in the following site: http://instanttap.appspot.com/ If the output is valid, you can integrate your tests with a TAP consumer.
 
