@@ -68,6 +68,10 @@ When a test suite is executing, each test case passes across different status th
 
 As you can see, the environment is set to `Unstarted` when the test has not been selected not started. When the execution starts, the status is changed to `Executing`. Depending on the execution result, it could have any of the final states: `Passed`, `Failed` or `Error`. If there is an internal error, the status passes to `Unknown` and this should be notified as an issue.
 
+## Test case return status
+
+After executing an assertion, it return an error code (error level Windows) that describe the type of error in the assertion. This is useful when executing the assertion outside a test suite. The list of [return codes in the source code](https://github.com/angoca/db2unit/blob/master/src/main/sql-pl/05-Asserts.sql#L26).
+
 ## ER diagram
 
 All objects are defined in the database. The following diagram explains how the objects are distributed:
