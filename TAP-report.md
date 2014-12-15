@@ -1,6 +1,7 @@
 Since version 2.
 
-This framework provides the funcionality to create a [TAP report](http://testanything.org/producers.html) (TAP Producer). The version of the generated output is TAP v13.
+[TAP](http://testanything.org/) is a protocol to integrate different kind of tests executed in different programming language, and then integrate the results in a single report. The frameworks that create reports are called [TAP Producers](http://testanything.org/producers.html), and these reports are used by [TAP Consumer](http://testanything.org/consumers.html) to aggregate the results and generate a general output.
+This framework provides the functionality to create a [TAP report](http://testanything.org/tap-version-13-specification.html). The version of the generated output is TAP v13.
 
 The generated report could help to integrate the test units into a continuous integration system, like [Jenkins](https://wiki.jenkins-ci.org/display/JENKINS/TAP+Plugin).
 
