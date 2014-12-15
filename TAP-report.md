@@ -22,8 +22,6 @@ Both methods
 
 After calling the report generator, you will get an output like this:
 
-  Result set 1
-  --------------
     TAP version 13
     1..9
     not ok 1 TEST_9
