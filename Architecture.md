@@ -37,7 +37,7 @@ For more information about the assertions, please check the [API section](https:
 
 Each time a execution is done, an unique ID is assigned to that execution. This helps to reproduce the execution, if there are errors in a particular tests order.
 
-## Internal status and lock
+## Internal suite status and lock
 
 In addition to the xUnit architecture, this framework has an internal status that allows to identify which component is executing. These status could appear in the reports.
 
