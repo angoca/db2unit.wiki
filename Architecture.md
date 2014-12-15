@@ -37,9 +37,9 @@ For more information about the assertions, please check the [API section](https:
 
 Each time a execution is done, an unique ID is assigned to that execution. This helps to reproduce the execution, if there are errors in a particular tests order.
 
-## Internal suite status and lock
+## Internal test suite status and lock
 
-In addition to the xUnit architecture, this framework has an internal status that allows to identify which component is executing. These status could appear in the reports.
+In addition to the xUnit architecture, this framework has an internal test suite status that allows to identify which component is executing. These status could appear in the reports.
 
 1. Initialization
 2. Prepare report
@@ -60,9 +60,9 @@ This diagram shows the interactions of this framework. You, as user of this fram
 
 Diagram developed at https://www.websequencediagrams.com/#
 
-## States of the tests (V. 2)
+## Test case states (V. 2)
 
-When a test suite is executing, each test passes across different status that describe what is happening. 
+When a test suite is executing, each test case passes across different status that describe what is happening. This is different to the test suite status. 
 
 ![db2unit-test-states](https://raw.githubusercontent.com/angoca/db2unit/master/doc/db2unit-Test-states.png)
 
