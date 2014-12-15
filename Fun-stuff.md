@@ -81,7 +81,3 @@ More useful information:
 * http://sqlmag.com/t-sql/unit-test-your-stored-procedures
 * http://blogs.msdn.com/b/ssdt/archive/2012/12/07/getting-started-with-sql-server-database-unit-testing-in-ssdt.aspx
 * https://maven.apache.org/surefire/maven-surefire-report-plugin/ - Maven tests report
-
-# Extra #
-
-The download buttons were created from http://dabuttonfactory.com/#t=Download%20db2unit.zip&f=Candela-Bold&ts=17&tc=ffffff&tshs=1&tshc=222222&it=png&c=8&bgt=gradient&bgc=46cc55&ebgc=2a8722&hp=10&vp=7
