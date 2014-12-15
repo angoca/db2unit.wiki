@@ -60,7 +60,7 @@ This diagram shows the interactions of this framework. You, as user of this fram
 
 Diagram developed at https://www.websequencediagrams.com/#
 
-## Test case states (V. 2)
+## v2. Test case states
 
 When a test suite is executing, each test case passes across different status that describe what is happening. This is different to the test suite status. 
 
