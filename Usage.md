@@ -264,7 +264,7 @@ This procedure was designed to be used with Travis CI. The _log4db2_ uses this i
  * [Code for TravisCI](https://github.com/angoca/log4db2/blob/master/.travis.yml)
  * [Execution](https://travis-ci.org/angoca/log4db2)
 
-# Test script
+# The `test` script
 
 There is a `test` script as part of the binaries that provides a simple way to install your test suite and execute them. There is a script like that for all platforms:
 
