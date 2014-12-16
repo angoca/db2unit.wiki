@@ -110,6 +110,31 @@ Once the execution of a suite is finished, it shows two result sets. Once is for
  * `mySchema.REPORT_TESTS`.
  * `DB2UNIT_x.EXECUTION_REPORTS` with a public name as `DB2UNIT_EXECUTION_REPORTS`.
 
+## v2. Execution of assertions
+
+The assertions are normally called in the context of a test suite. This means the `RUN_SUITE` procedure was called and environment is prepared to run the assertions; however, some users could tests the assertions when developing the test cases.
+
+Since version 2, it is possible to execute directly the assertions. They will not fill a report about the execution but they will retrieve an answer in a temporary table. This allows to have an immediate value for each assertion and better prepare the test cases.
+
+The values are inserted in a temporary table. The table is cleaned each time an assertion is called. For this reason, they will not contain a whole report, but just the analyzes of the most recent called assertion. The name of the temporal table is: `TEMP_REPORT_TESTS`. You can test this feature by calling
+
+    db2 "CALL DB2UNIT.ASSERT_STRING_EQUALS('Direct call', 'Andres', 'Gomez')"
+
+    Result set 1
+    --------------
+
+    MESSAGE
+    ------------------------------------------------------------------------------------------------------------------------
+    Direct call. Strings have different lengths
+    Expected      : "Andres"
+    Actual        : "Gomez"
+
+    3 record(s) selected.
+
+    Return Status = 3
+
+In addition, you will get a return code that identifies the type of return. For more information about these codes, please [check the code](https://github.com/angoca/db2unit/blob/master/src/main/sql-pl/05-Asserts.sql#L26).
+
 ## Autonomous execution
 
 You can control if the tests should be executed in the same transaction environment or in an independent transaction environment. This is important for test that do rollback.
