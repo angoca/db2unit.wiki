@@ -22,7 +22,7 @@ Both methods
     . ./tap_report
    tap_report.bat
 
-The scripts will call the following line
+The scripts will call the following line, that retrieves the values from a declared global temporary table.
 
     db2 "EXPORT TO tap.report OF DEL MODIFIED BY NOCHARDEL
       SELECT MESSAGE
