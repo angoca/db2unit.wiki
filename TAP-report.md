@@ -18,7 +18,16 @@ There are two ways to create the TAP report:
 Both methods
 
     db2 -x "CALL DB2UNIT.CREATE_TAP_REPORT()"
+
     . ./tap_report
+   tap_report.bat
+
+The scripts will call the following line
+
+    db2 "EXPORT TO tap.report OF DEL MODIFIED BY NOCHARDEL
+      SELECT MESSAGE
+      FROM DB2UNIT_2_BETA.TAP_REPORT
+      ORDER BY NUMBER"
 
 After calling the report generator, you will get an output like this:
 
