@@ -68,6 +68,8 @@ To ease this part, the _init_ script will set the value of this variable, and it
 
 **NOTE**: The installation process changes the DB2's internal `CURRENT PATH` special register (`SYSTEM PATH, CURRENT USER`).
 
+**NOTE**: v2. As part of the installation, in order to identify the environment, the SQL_CCFLAGS for conditional compilation are changed. If you have set them, they will have extra values after executing the installation.
+
 ### UNIX like
 
     tar -zxf db2unit.tar.gz
