@@ -103,14 +103,15 @@ All objects are defined in the database. The following diagram explains how the 
     | o Passed_Tests  |     +----------------+     | * Date         |
     | o Failed_Tests  |     | REPORT_TEST    |     | * Duration     |
     | o Error_Tests   |     | * Date         |     +----------------+
-    +-----------------+     | * Suite_Name   |
-          -V- ||            | * Execution_ID |
-          ''  ||            | o Test_Name    |
+    | o Unexec_Tests  |     | * Suite_Name   |
+    +-----------------+     | * Execution_ID |
+          -V- ||            | o Test_Name    |
           ''  ||            | o Final_State  |
-          ''  ++======- - -<| o Time         |
-          ||                | * Message      |
+          ''  ||            | o Time         |
+          ''  ++======- - -<| * Message      |
           ||                +----------------+
-          ||           
+          ||
+          ||
           ||                     +------------------+
     +----------------+           | EXECUTION_REPORT |
     | EXECUTION      |           | * Date           |
