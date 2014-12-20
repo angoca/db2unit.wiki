@@ -50,6 +50,8 @@ In addition to the xUnit architecture, this framework has an internal test suite
 7. Generating reports
 8. Clean environment
 
+![db2unit-sequence-diagram](https://raw.githubusercontent.com/angoca/db2unit/master/doc/db2unit-Test-Suite-states.png)
+
 Also, in order to prevent concurrent executions of the same suite and generate invalid errors, a lock for each suite is activate at the suite execution, and released once it has finished. 
 
 ## Sequence diagram
