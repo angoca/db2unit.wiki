@@ -6,6 +6,16 @@
 * XML assertions (Developed by Robert Mala [@dibdotdob]).
 * The framework is a [TAP Producer](TAP-report) by generating an TAP v13 output.
 
+## Documentation ##
+
+* The API includes the documentation for the new XML assertions. Also, the API includes the new administrative procedures including TAP report.
+* There is a new diagram that explain how a test suite change its state.
+* With the inclusion of test case states, there is a diagram that explain the transitions.
+* The ER diagrams were updated with the new table for test results and new fields.
+* The example reflects the new features.
+* There is a page just for the TAP report.
+* The project has a logo, or mascot, which is a Danta (Tapir). There is a section dedicated to explain the reason of this wonderful animal as logo.
+
 ##Version 1##
 
 These are the features that have been changed or added for the first stable release
