@@ -1,4 +1,4 @@
-# XML report
+# v2. XML report
 
 ## XML schema
 
