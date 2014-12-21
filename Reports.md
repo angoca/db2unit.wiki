@@ -42,7 +42,6 @@ This is based on the documentation at http://llg.cubic.org/docs/junit/.
 	        assertions="" <!-- TODO Number of assertions in the test case. -->
 	        classname=""  <!-- Full procedure name for the procedure the test method is in
                                    (Schema.Procedure). -->
-                status=""
                 time=""       <!-- Time taken (in seconds) to execute the test. Optional -->
 	        >
 
