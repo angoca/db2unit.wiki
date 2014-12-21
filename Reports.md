@@ -42,10 +42,10 @@ This is based on the documentation at http://llg.cubic.org/docs/junit/.
 	        assertions="" <!-- TODO Number of assertions in the test case. -->
 	        classname=""  <!-- Full procedure name for the procedure the test method is in
                                    (Schema.Procedure). -->
-                time=""       <!-- Time taken (in seconds) to execute the test. Optional -->
+                time=""       <!-- Time taken (in fraction of seconds) to execute the test. -->
 	        >
 
-       <!-- skipped can appear 0 or once. Optional -->
+       <!-- skipped can appear 0 or once. -->
        <skipped/>
 
        <!-- Indicates that the test errored. An errored test is one that had an unanticipated
