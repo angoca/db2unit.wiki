@@ -85,9 +85,10 @@ All objects are defined in the database. The following diagram explains how the 
     * Mandatory field.
     o Optional field.
 
-    +--------------+            +--------------+
-    | SUITE        |=====- - -|<| SUITE_LOCK   |
-    | # Suite_Name |            | # Suite_Name |
+    +--------------+
+    | SUITE        |            +--------------+
+    | # Suite_Name |=====- - -|<| SUITE_LOCK   |
+    | o Properties |            | # Suite_Name |
     +--------------+            +--------------+
           ||
           ||                +----------------+
