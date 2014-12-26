@@ -101,10 +101,11 @@ All objects are defined in the database. The following diagram explains how the 
     | # Suite_Name    |                            | # Execution_ID |
     | # Execution_ID  |================= - - - - |<| # Test_Name    |
     | o Total_Tests   |                            | * Final_State  |
-    | o Passed_Tests  |     +----------------+     | * Date         |
-    | o Failed_Tests  |     | REPORT_TEST    |     | * Duration     |
-    | o Error_Tests   |     | * Date         |     +----------------+
-    | o Unexec_Tests  |     | * Suite_Name   |
+    | o Passed_Tests  |                            | * Date         |
+    | o Failed_Tests  |     +----------------+     | * Duration     |
+    | o Error_Tests   |     | REPORT_TEST    |     +----------------+
+    | o Unexec_Tests  |     | * Date         |
+    | o Duration      |     | * Suite_Name   |
     +-----------------+     | * Execution_ID |
           -V- ||            | o Test_Name    |
           ''  ||            | o Final_State  |
@@ -121,7 +122,7 @@ All objects are defined in the database. The following diagram explains how the 
     +----------------+           | * Message_Report |
                                  +------------------+
 
-The columns associated with tests in the Execution table are part of version 2.
+The columns associated with tests and duration in the Execution table are part of version 2.
 
 There are other tables that are just to anchor the limits of the variables (`Max_Values`, `Max_String` and `Max_Signal`) and for the license.
 
