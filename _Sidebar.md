@@ -10,6 +10,10 @@ Last built status (develop):
 
 [![Build Status](https://travis-ci.org/angoca/db2unit.svg?branch=develop)](https://travis-ci.org/angoca/db2unit)
 
+IBM developerWorks:
+
+[![Article](https://raw.githubusercontent.com/angoca/db2unit/develop/src/site/resources/images/dw.png](http://www.ibm.com/developerworks/data/library/techarticle/dm-1501unittest-sql-db2/index.html)
+
 Code analysis at Open HUB:
 
 [![db2unit info at Open Hub](https://angoca.github.io/db2unit/images/OH_logo.png)](https://www.ohloh.net/p/db2unit)
