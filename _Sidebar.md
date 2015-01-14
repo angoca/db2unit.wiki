@@ -6,10 +6,6 @@ Version 1:
 
 Download the **[Cheat-sheet](https://github.com/angoca/db2unit/raw/master/doc/db2unit-Cheat-Sheet.pdf)**
 
-Last release status (master):
-
-[![Build Status](https://travis-ci.org/angoca/db2unit.svg?branch=master)](https://travis-ci.org/angoca/db2unit)
-
 Last built status (develop):
 
 [![Build Status](https://travis-ci.org/angoca/db2unit.svg?branch=develop)](https://travis-ci.org/angoca/db2unit)
