@@ -9,6 +9,7 @@ Download the **[Cheat-sheet](https://github.com/angoca/db2unit/raw/master/doc/db
 Last built status (develop):
 
 [![Build Status](https://travis-ci.org/angoca/db2unit.svg?branch=develop)](https://travis-ci.org/angoca/db2unit)
+[![Codeship Status for angoca/log4db2](https://codeship.com/projects/21583fb0-2acd-0132-030a-1ed26b57d04c/status?branch=develop)](https://codeship.com/projects/38375)
 
 IBM developerWorks:
 
