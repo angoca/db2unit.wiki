@@ -13,7 +13,7 @@ Last built status (develop):
 
 IBM developerWorks:
 
-[![Article](https://raw.githubusercontent.com/angoca/db2unit/develop/src/site/resources/images/dw.png](http://www.ibm.com/developerworks/data/library/techarticle/dm-1501unittest-sql-db2/index.html)
+[![Article](https://raw.githubusercontent.com/angoca/db2unit/develop/src/site/resources/images/dw.png)](http://www.ibm.com/developerworks/data/library/techarticle/dm-1501unittest-sql-db2/index.html)
 
 Code analysis at Open HUB:
 
