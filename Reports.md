@@ -68,9 +68,9 @@ You can test the generated output in the following site: http://instanttap.appsp
 
 # v2. XML report
 
-## XML schema
+The XML report allows to integrate db2unit into the tests phase of a software lifecycle building. Maven is a software with this characteristics, and db2unit generate an XML report that is compatible with the tests phase. Each test suite generates a XML report, and this will be integrated into a global test report.
 
-This is based on the documentation at http://llg.cubic.org/docs/junit/.
+The structure of the XML schema is based on the documentation at http://llg.cubic.org/docs/junit/.
 
     <?xml version="1.0" encoding="UTF-8"?>
     <testsuites disabled="" <!-- The total number of unexecuted tests from all testsuites. -->
@@ -136,3 +136,51 @@ This is based on the documentation at http://llg.cubic.org/docs/junit/.
       <system-out></system-out>
      </testsuite>
     </testsuites>
+
+Let's suppose you have compile the DB2UNIT_EXAMPLE test suite (included in the sources) into the database. You can generate the corresponding XML report like the following:
+
+    db2 -tvf db2 -tvf src/examples/sql-pl/Tests_DB2UNIT_EXAMPLE.sql
+    db2 "call db2unit.run_suite('DB2UNIT_EXAMPLE')"
+    ... (execution report)
+    db2 "call db2unit.XML_REPORT_ONE('DB2UNIT_EXAMPLE')"
+    db2 -x "select varchar(document, 2000) from db2unit_2_beta.XML_REPORT"
+
+```
+<testsuite name="DB2UNIT_EXAMPLE" tests="9" disabled="1" errors="2" failures="2" hostname="localhost" id="0" time="17" timestamp="2015-01-21T21:28:43.018638">
+ <properties/>
+  <testcase name="TEST_1" assertions="0" classname="DB2UNIT_EXAMPLE.TEST_1" time="182">
+   <system-out/>
+  </testcase>
+  <testcase name="TEST_2" assertions="0" classname="DB2UNIT_EXAMPLE.TEST_2" time="779">
+  <error type="SQLError"/>
+  <system-out/>
+ </testcase>
+  <testcase name="TEST_3" assertions="0" classname="DB2UNIT_EXAMPLE.TEST_3" time="721">
+  <error type="SQLError"/>
+  <system-out/>
+ </testcase>
+  <testcase name="TEST_4" assertions="0" classname="DB2UNIT_EXAMPLE.TEST_4" time="305">
+  <system-out/>
+ </testcase>
+ <testcase name="TEST_5" assertions="0" classname="DB2UNIT_EXAMPLE.TEST_5" time="1729">
+  <failure type="AssertionError"/>
+  <system-out/>
+ </testcase>
+  <testcase name="TEST_6" assertions="0" classname="DB2UNIT_EXAMPLE.TEST_6" time="163">
+  <system-out/>
+ </testcase>
+ <testcase name="TEST_7" assertions="0" classname="DB2UNIT_EXAMPLE.TEST_7" time="171">
+  <system-out/>
+ </testcase>
+ <testcase name="TEST_8" assertions="0" classname="DB2UNIT_EXAMPLE.TEST_8" time="1828">
+  <failure type="AssertionError"/>
+  <system-out/>
+ </testcase>
+ <testcase name="TEST_9" assertions="0" classname="DB2UNIT_EXAMPLE.TEST_9" time="0">
+  <skipped/>
+  <system-out/>
+ </testcase>
+</testsuite>
+```
+
+**Note**: The XML document is not formated. It was modified to better expose how it works.
