@@ -13,8 +13,9 @@
 * With the inclusion of test case states, there is a diagram that explain the transitions.
 * The ER diagrams were updated with the new table for test results and new fields.
 * The example reflects the new features.
-* There is a page just for the TAP report.
+* There is a page for the different types of reports: TAP and XML.
 * The project has a logo, or mascot, which is a Danta (Tapir). There is a section dedicated to explain the reason of this wonderful animal as logo.
+* The project has a new home page with the same structure as jUnit: https://angoca.github.io/db2unit/
 
 ##Version 1##
 
