@@ -5,6 +5,7 @@
 * One of the main changes in this release is the test case status.  When a test case is executing, the test passes across different states. In previous version, there were only three final states, but it did not take into account when the `before` or `beforeAll` cases were not correctly executed. In those version, the test cases were executed anyways. In this release the tests are not executed if these procedure do not finish correctly. In the case a test case is not executed, the final state is `unexecuted`. There are another states for the test cases. For more information, visit the [architecture section](Architecture).
 * XML assertions (Developed by Robert Mala [@dibdotdob]).
 * The framework is a [TAP Producer](TAP-report) by generating an TAP v13 output.
+* The project has two public branches: master ans develop. In the master branch, the most recent release is available. In the new develop branch, the new developments are added here. This allows to have a stable branch ready to clone.
 
 ## Documentation ##
 
