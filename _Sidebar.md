@@ -17,3 +17,7 @@ IBM developerWorks:
 Code analysis at Open HUB:
 
 [![db2unit info at Open Hub](https://angoca.github.io/db2unit/images/OH_logo.png)](https://www.ohloh.net/p/db2unit)
+
+Support it:
+
+[![Flattr this](button.flattr.com/flattr-badge-large.png)](https://flattr.com/submit/auto?user_id=angoca&url=https%3A%2F%2Fgithub.com%2Fangoca%2Fdb2unit")
