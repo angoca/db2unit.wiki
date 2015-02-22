@@ -20,4 +20,4 @@ Code analysis at Open HUB:
 
 Support it:
 
-[![Flattr this](button.flattr.com/flattr-badge-large.png)](https://flattr.com/submit/auto?user_id=angoca&url=https%3A%2F%2Fgithub.com%2Fangoca%2Fdb2unit")
+[![Flattr this](https://button.flattr.com/flattr-badge-large.png)](https://flattr.com/submit/auto?user_id=angoca&url=https%3A%2F%2Fgithub.com%2Fangoca%2Fdb2unit")
