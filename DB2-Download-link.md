@@ -1,4 +1,4 @@
-This page contains a valid link (URL) to download DB2 Enterprise Server Trial (V10.5 FP 5) for Travis-CI. The .travis file retrieves this page, and reads the last line for a valid link. You should modify this page if the script is not working because of an invalid link.
+This page contains a valid link (URL) to download DB2 Enterprise Server Trial (V10.5 FP 7) for Travis-CI. The .travis file retrieves this page, and reads the last line for a valid link. You should modify this page if the script is not working because of an invalid link.
 
 The link can be obtained from the IBM site:
 
