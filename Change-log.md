@@ -25,10 +25,10 @@ These are the features that have been changed or added for the first stable rele
 ###Enhancements###
 
  * The project has a logo and it is a Colombian Coffee mug. For more information click on the logo.
- * The installation can be done by a normal user or a privileged user. The DDLs were separated into different files in order to separate the duties (DBA objects, user objects). The corresponding process was described in the wiki. Issue #61
+ * The installation can be done by a normal user or a privileged user. The DDLs were separated into different files in order to separate the duties (DBA objects, user objects). The corresponding process was described in the wiki (Issue [#61](https://github.com/angoca/db2unit/issues/61))
  * Now it is possible to register a suite in the framework. It allows you to executed all related suites once they have been registered. It is not necessary to execute them in order to register them.
-  * Register tests suite does not fail if it has previously registered. Issue GH-57
- * The configuration for Travis-CI was improved. Now, it configures the virtual machine in parallel, the DB2 installer is downloaded with multiple connections. It also uses DB2 v10.5 FP 4 Cancun Release with just the necessary libraries to install. Issue angoca/db2unit#62
+  * Register tests suite does not fail if it has previously registered (Issue [#57](https://github.com/angoca/db2unit/issues/57) )
+ * The configuration for Travis-CI was improved. Now, it configures the virtual machine in parallel, the DB2 installer is downloaded with multiple connections. It also uses DB2 v10.5 FP 4 Cancun Release with just the necessary libraries to install (Issue [#62](https://github.com/angoca/db2unit/issues/62))
  * The installer shows an error that directs to the Wiki when an error appears (Issue #46).
  * The DB2 environment is reestablished after installation - CURRENT SCHEMA, CURRENT PATH (Issue #63).
  * It is possible to export to a file the list of registered suites with tests sorted randomly (Issue #60).
