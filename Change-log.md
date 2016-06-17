@@ -4,7 +4,7 @@
 
 * One of the main changes in this release is the test case status.  When a test case is executing, the test passes across different states. In previous version, there were only three final states, but it did not take into account when the `before` or `beforeAll` cases were not correctly executed. In those version, the test cases were executed anyways. In this release the tests are not executed if these procedure do not finish correctly. In the case a test case is not executed, the final state is `unexecuted`. There are another states for the test cases. For more information, visit the [architecture section](Architecture).
 * XML assertions (Developed by Robert Mala [@dibdotdob]).
-* The framework is a [TAP Producer](TAP-report) by generating an TAP v13 output.
+* The framework is a [TAP Producer](Reports#v2-tap-report) by generating an TAP v13 output.
 * The project has two public branches: master ans develop. In the master branch, the most recent release is available. In the new develop branch, the new developments are added here. This allows to have a stable branch ready to clone.
 
 ## Documentation ##
@@ -28,7 +28,7 @@ These are the features that have been changed or added for the first stable rele
  * The installation can be done by a normal user or a privileged user. The DDLs were separated into different files in order to separate the duties (DBA objects, user objects). The corresponding process was described in the wiki (Issue #61).
  * Now it is possible to register a suite in the framework. It allows you to executed all related suites once they have been registered. It is not necessary to execute them in order to register them.
   * Register tests suite does not fail if it has previously registered (Issue #57).
- * The configuration for Travis-CI was improved. Now, it configures the virtual machine in parallel, the DB2 installer is downloaded with multiple connections. It also uses DB2 v10.5 FP 4 Cancun Release with just the necessary libraries to install. (Issue #62.)
+ * The configuration for Travis-CI was improved. Now, it configures the virtual machine in parallel, the DB2 installer is downloaded with multiple connections. It also uses DB2 v10.5 FP 4 Cancun Release with just the necessary libraries to install. Issue #62
  * The installer shows an error that directs to the Wiki when an error appears (Issue #46).
  * The DB2 environment is reestablished after installation - CURRENT SCHEMA, CURRENT PATH (Issue #63).
  * It is possible to export to a file the list of registered suites with tests sorted randomly (Issue #60).
