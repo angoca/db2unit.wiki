@@ -11,11 +11,11 @@ For more information visit this page"
 
 ## Continuous Integration
 
-This framework is part of the continuous integration with Travis-CI. Each time a block of code is published, it will be tested and the results can be seen in the right column of this text (failing or passing.)
+The continuous integration of this framework works with Travis-CI. Each time a block of code is published, it will be tested and the results can be seen in the right column of this text (failing or passing.)
 
 You can see the output by looking the jobs at https://travis-ci.org/angoca/db2unit
 
-This is a great feature to ensure that the _db2unit_ code is self tested and the tests work. This integration shows how this framework has been developed following the TDD (Test Driven Development) guidelines.
+This is a great feature to ensure that the _db2unit_ code is self-tested and the tests work. This integration shows how this framework has been developed following the TDD (Test Driven Development) guidelines.
 
 ## Projects using _db2unit_
 
