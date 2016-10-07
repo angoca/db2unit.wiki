@@ -23,3 +23,7 @@ Code analysis at Open HUB:
 Support it:
 
 [![Flattr this](https://button.flattr.com/flattr-badge-large.png)](https://flattr.com/submit/auto?user_id=angoca&url=https%3A%2F%2Fgithub.com%2Fangoca%2Fdb2unit")
+
+[![Average time to resolve an issue](http://isitmaintained.com/badge/resolution/angoca/db2unit.svg)](http://isitmaintained.com/project/angoca/db2unit "Average time to resolve an issue")
+
+[![Percentage of issues still open](http://isitmaintained.com/badge/open/angoca/db2unit.svg)](http://isitmaintained.com/project/angoca/db2unit "Percentage of issues still open")
