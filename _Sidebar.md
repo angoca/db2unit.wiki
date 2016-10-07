@@ -6,9 +6,11 @@ Version 1:
 
 Download the **[Cheat-sheet](https://github.com/angoca/db2unit/raw/master/doc/db2unit-Cheat-Sheet.pdf)**
 
-Last built status (develop):
+Last built status:
 
-[![Build Status](https://travis-ci.org/angoca/db2unit.svg?branch=develop)](https://travis-ci.org/angoca/db2unit)
+Develop branch [![Build Status](https://travis-ci.org/angoca/db2unit.svg?branch=develop)](https://travis-ci.org/angoca/db2unit)
+
+Master branch [![Build Status](https://travis-ci.org/angoca/db2unit.svg?branch=master)](https://travis-ci.org/angoca/db2unit)
 
 IBM developerWorks:
 
