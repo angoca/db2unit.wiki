@@ -44,6 +44,8 @@ In this section, all Internet resources different to this wiki are listed.
 
 ## Similar projects
 
+This is an article that describe xUnit projects for databases: https://www.simple-talk.com/sql/database-delivery/database-lifecycle-management-for-etl-systems/
+
 Multidatabase tests
 
 * http://www.dbunit.org/ - http://dbunit.sourceforge.net/ - Database generic tests
@@ -82,3 +84,4 @@ More useful information:
 * http://sqlmag.com/t-sql/unit-test-your-stored-procedures
 * http://blogs.msdn.com/b/ssdt/archive/2012/12/07/getting-started-with-sql-server-database-unit-testing-in-ssdt.aspx
 * https://maven.apache.org/surefire/maven-surefire-report-plugin/ - Maven tests report
+
