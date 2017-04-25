@@ -44,8 +44,6 @@ In this section, all Internet resources different to this wiki are listed.
 
 ## Similar projects
 
-This is an article that promotes the use of xUnit projects for databases when writing ETLs: https://www.simple-talk.com/sql/database-delivery/database-lifecycle-management-for-etl-systems/
-
 Multidatabase tests
 
 * http://www.dbunit.org/ - http://dbunit.sourceforge.net/ - Database generic tests
@@ -76,17 +74,18 @@ Test framework for Ms SQL Server
 * https://github.com/chrisoldwood/SS-Unit - SQL Server
 * https://tst.codeplex.com/ - SQL Server
 * https://msdn.microsoft.com/en-us/library/jj851200(VS.103).aspx - SQL Server
+  * http://blogs.msdn.com/b/ssdt/archive/2012/12/07/getting-started-with-sql-server-database-unit-testing-in-ssdt.aspx
 
 Test frameworks for others DBs:
 
 * http://sqlunit.sourceforge.net/ - via JDBC for different RDBMS
 * http://pgtap.org/ - Postgres
 * http://utmysql.sourceforge.net/ - MySQL / MariaDB
-* http://en.wikipedia.org/wiki/Test_Anything_Protocol
+* http://testanything.org/
+  * http://en.wikipedia.org/wiki/Test_Anything_Protocol
 
 More useful information:
 
+* https://www.simple-talk.com/sql/database-delivery/database-lifecycle-management-for-etl-systems/ - This is an article that promotes the use of xUnit projects for databases when writing ETLs.
 * http://sqlmag.com/t-sql/unit-test-your-stored-procedures
-* http://blogs.msdn.com/b/ssdt/archive/2012/12/07/getting-started-with-sql-server-database-unit-testing-in-ssdt.aspx
 * https://maven.apache.org/surefire/maven-surefire-report-plugin/ - Maven tests report
-
