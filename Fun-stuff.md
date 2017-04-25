@@ -44,7 +44,7 @@ In this section, all Internet resources different to this wiki are listed.
 
 ## Similar projects
 
-This is an article that describe xUnit projects for databases: https://www.simple-talk.com/sql/database-delivery/database-lifecycle-management-for-etl-systems/
+This is an article that promotes the use of xUnit projects for databases when writing ETLs: https://www.simple-talk.com/sql/database-delivery/database-lifecycle-management-for-etl-systems/
 
 Multidatabase tests
 
