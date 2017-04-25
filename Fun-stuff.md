@@ -61,6 +61,7 @@ PL/SQL frameworks:
 * https://github.com/rsim/ruby-plsql-spec
 * http://plunit.com/
 * https://docs.oracle.com/cd/E15846_01/doc.21/e15222/unit_testing.htm
+* https://support.quest.com/code-tester-for-oracle, https://www.toadworld.com/products/toad-for-oracle/w/codetester
 
 Maven plugins for PL/SQL:
 
@@ -71,10 +72,14 @@ Test framework for Ms SQL Server
 
 * http://tsqlt.org/ - SQL Server
 * http://sourceforge.net/projects/tsqlunit/ - SQL Server
+* http://www.red-gate.com/products/sql-development/sql-test/ - SQL Server
+* https://github.com/chrisoldwood/SS-Unit - SQL Server
+* https://tst.codeplex.com/ - SQL Server
+* https://msdn.microsoft.com/en-us/library/jj851200(VS.103).aspx - SQL Server
 
 Test frameworks for others DBs:
 
-* http://sqlunit.sourceforge.net/
+* http://sqlunit.sourceforge.net/ - via JDBC for different RDBMS
 * http://pgtap.org/ - Postgres
 * http://utmysql.sourceforge.net/ - MySQL / MariaDB
 * http://en.wikipedia.org/wiki/Test_Anything_Protocol
