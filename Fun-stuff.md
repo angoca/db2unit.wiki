@@ -51,7 +51,8 @@ Multidatabase tests
 * http://www.dbtestdriven.com/
 * http://jdbdt.org/
 * https://github.com/six42/jdbcslim
-* https://github.com/lordofthejars/nosql-unit (MongoDB, Cassandra, Neo4j, Redis, HBase, CouchDB, Infinispan, ElasticSearch, 
+* https://github.com/lordofthejars/nosql-unit (MongoDB, Cassandra, Neo4j, Redis, HBase, CouchDB, Infinispan, ElasticSearch
+* https://github.com/NDbUnit/NDbUnit
 
 PL/SQL frameworks:
 
