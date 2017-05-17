@@ -47,7 +47,11 @@ In this section, all Internet resources different to this wiki are listed.
 Multidatabase tests
 
 * http://www.dbunit.org/ - http://dbunit.sourceforge.net/ - Database generic tests
-* http://dbfit.github.io/dbfit/index.html - dbFit (FitNesse) for acceptance tests.
+* http://dbfit.github.io/dbfit/ - dbFit (FitNesse) for acceptance tests.
+* http://www.dbtestdriven.com/
+* http://jdbdt.org/
+* https://github.com/six42/jdbcslim
+* https://github.com/lordofthejars/nosql-unit (MongoDB, Cassandra, Neo4j, Redis, HBase, CouchDB, Infinispan, ElasticSearch, 
 
 PL/SQL frameworks:
 
