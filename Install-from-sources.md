@@ -7,6 +7,7 @@ The tools needed to develop db2unit are:
 * Maven - To test and deploy.
 * JDK - To execute Maven.
 * Db2 - To test.
+  * A database called db2unit.
 
 First you have to retrieve the code from [GitHub](https://github.com/angoca/db2unit):  https://github.com/angoca/db2unit/archive/master.zip
 
