@@ -34,10 +34,10 @@ Or manually delete the corresponding row in the `SUITE_LOCKS` table.
 ## Errors in `db2diag.log` while installing
 
 * Context:
- * You are installing the utility and you are monitoring the diagnostic file.
+  * You are installing the utility and you are monitoring the diagnostic file.
 
 * Question:
- * What is the meaning of the following messages?
+  * What is the meaning of the following messages?
 
 `db2diag.log`:
 
@@ -46,7 +46,7 @@ Or manually delete the corresponding row in the `SUITE_LOCKS` table.
     FUNCTION: DB2 UDB, relation data serv, sqlr_init_tstat, probe:14777
 
 * Answer:
- * They are normal, however the origin of these messages is unknown. They are produced when executing the file: `04-Body.sql`, specifically when creating the `RUN_SUITE` procedure.
+  * They are normal, however the origin of these messages is unknown. They are produced when executing the file: `04-Body.sql`, specifically when creating the `RUN_SUITE` procedure.
 
 ## Execution error
 
