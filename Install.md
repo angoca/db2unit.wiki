@@ -51,7 +51,7 @@ The package contains the following files and directories:
 * LICENSE.txt - Licenses.
 * _files_.bat - Set of files for the Windows OS family terminal (CMD.exe).
 * _files_.ps1 - Set of files for the PowerShell in Windows OS.
-* _files_ - Set of files for the UNIX-like OS family (AIX, HP-UX, Solaris, MAC OSX).
+* _files_ - Set of files for the UNIX-like OS family (AIX, HP-UX, Solaris, MAC OSX) (Bash required).
 * doc - A directory with documentation about the framework.
 * sql-pl - A directory with the DDL / DML to create the framework in the database (source code).
 
@@ -73,11 +73,15 @@ To ease this part, the _init_ script will set the value of this variable, and it
 
 ### UNIX like
 
+In the UNIX like systems, the scripts are written to use Bash.
+
     tar -zxf db2unit.tar.gz
     cd db2unit
     . ./install
 
 Make sure to put the **dot** before the command. This will 'source' the values and use the current connection.
+
+If Bash is not present, then each SQL file can be executed independently.
 
 ### Windows terminal (CMD.exe - db2clp)
 
