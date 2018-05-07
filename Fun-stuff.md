@@ -6,6 +6,12 @@ Once log4db2 was so big, I needed to tests the different components and that bec
 
 I decide to develop myself db2unit. The core was developed in three days, and I had something that could work and test my log4db2 project. I called the project db2unit because this is the right it should have, even if someone else have called a website with no project. At that moment, I had two Db2 project, and both of them became huge.
 
+During the initial development, I wanted a cool logo, something related with Colombia, my country of origin. I wanted an animal in danger, to make it visible to the world; after looking at very different animals I chose the danta or tapir.
+
+I wanted to make more visible this project, and I decided to write an article in DeveloperWorks. But for that, I needed a pair that check what I wrote, so I asked Helmut Tessarek (@tessus) to be my reviewer, and he gently was my pair in that article.
+
+Once the project was running, I was contacted by Robert Mala (@dibdotdob) , a Db2 specialist that wanted to include XML assertions in the code. He has helped me a lot in this, and he has provided many other features in the code.
+
 # Self testing
 
 _db2unit_ is a testing framework, and the framework itself is tested with this tool. If you want to run the test, install the framework from the sources, execute the files: `Tests_TEST_DB2UNIT_ASSERTIONS.sql` and `Tests_TEST_DB2UNIT_EXECUTION.sql` against the database, and then just run the test suites:
