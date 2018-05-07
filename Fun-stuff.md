@@ -1,4 +1,12 @@
-## Self testing
+# History
+
+The beginning of this project is associated with log4db2. I was developing that project that seems a simple one, just log an event; however, many conditions arose and the project became big. As a High School teacher just to say "God, save me from simple questions, that from difficult question I save myself". Well, in this case was almost a question: How can I log a message in Db2?
+
+Once log4db2 was so big, I needed to tests the different components and that became a very hard process. I did it manually, by executing individually many tests and that became impossible to deal with. However, as part of this process I have developed many techniques to automate things in Db2. Then I say, there should be something on the Internet that does that with Db2. The first thing to appear was a project from Philip Nelson in SourceForge called db2unit with some of the features I needed. But that project was just an intention, the project did not exist, just the main page of a site and that is it.
+
+I decide to develop myself db2unit. The core was developed in three days, and I had something that could work and test my log4db2 project. I called the project db2unit because this is the right it should have, even if someone else have called a website with no project. At that moment, I had two Db2 project, and both of them became huge.
+
+# Self testing
 
 _db2unit_ is a testing framework, and the framework itself is tested with this tool. If you want to run the test, install the framework from the sources, execute the files: `Tests_TEST_DB2UNIT_ASSERTIONS.sql` and `Tests_TEST_DB2UNIT_EXECUTION.sql` against the database, and then just run the test suites:
 
@@ -9,7 +17,7 @@ For more information visit this page"
 
  * https://github.com/angoca/db2unit/wiki/Install-from-sources#run-test
 
-## Continuous Integration
+# Continuous Integration
 
 The continuous integration of this framework works with Travis-CI. Each time a block of code is published, it will be tested and the results can be seen in the right column of this text (failing or passing.)
 
@@ -17,7 +25,7 @@ You can see the output by looking the jobs at https://travis-ci.org/angoca/db2un
 
 This is a great feature to ensure that the _db2unit_ code is self-tested and the tests work. This integration shows how this framework has been developed following the TDD (Test Driven Development) guidelines.
 
-## Projects using _db2unit_
+# Projects using _db2unit_
 
 There are not too many open source projects for DB2, and that is the reason this is a small list for the moment:
 
@@ -25,7 +33,7 @@ There are not too many open source projects for DB2, and that is the reason this
  * [_log4db2_](https://github.com/angoca/log4db2)
  * [_db2-hash-routines_](http://mod-auth-ibmdb2.sourceforge.net/) - Forge https://github.com/tessus/db2-hash-routines
 
-## DB2 versions
+# DB2 versions
 
 This is the list of DB2 versions where the framework has been used / tested:
 
@@ -36,13 +44,13 @@ This is the list of DB2 versions where the framework has been used / tested:
  * DB2 10.1 GA on Mac OS Mavericks
  * DB2 9.7 FP 5 on Ubuntu 12.04
 
-## Media
+# Media
 
 In this section, all Internet resources different to this wiki are listed.
 
  * Initial description of this framework - http://angocadb2.blogspot.fr/2014/02/unit-testing-framework-for-db2.html?q=db2unit
 
-## Similar projects
+# Similar projects
 
 Multidatabase tests
 
