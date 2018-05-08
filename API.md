@@ -113,7 +113,7 @@ Signature | Description
 
 Since version 2.
 
-Depending on the DB2 version, the XML documents could be referenced as CLOB (v10 and previous version) or like XML directly (most recent versions).
+Depending on the Db2 version, the XML documents could be referenced as CLOB (v10 and previous version) or like XML directly (most recent versions).
 
 Signature | Description
 ----------|------------
@@ -126,7 +126,7 @@ Signature | Description
 
 ----
 
-**NOTE**: If the provided message, of any of the values exceeds the precision defined here, DB2 will throw an exception that is not related to the assertion. Make sure your message is shorter than 256 chars, and the precision of the asserted data type is greater than the provided.
+**NOTE**: If the provided message, of any of the values exceeds the precision defined here, Db2 will throw an exception that is not related to the assertion. Make sure your message is shorter than 256 chars, and the precision of the asserted data type is greater than the provided.
 
 # Administration and usage
 
