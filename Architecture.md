@@ -17,7 +17,7 @@ The four stored procedures called `ONE_TIME_SETUP`, `SETUP`, `TEAR_DOWN` and `ON
 
 ## Tests suite
 
-A tests suite is a schema in DB2, and the test cases (stored procedures) are defined under it.
+A tests suite is a schema in Db2, and the test cases (stored procedures) are defined under it.
 
 ## Test execution
 
