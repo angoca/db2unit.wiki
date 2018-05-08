@@ -33,22 +33,22 @@ This is a great feature to ensure that the _db2unit_ code is self-tested and the
 
 # Projects using _db2unit_
 
-There are not too many open source projects for DB2, and that is the reason this is a small list for the moment:
+There are not too many open source projects for Db2, and that is the reason this is a small list for the moment:
 
  * The  project itself [_db2unit_](https://github.com/angoca/db2unit)
  * [_log4db2_](https://github.com/angoca/log4db2)
  * [_db2-hash-routines_](http://mod-auth-ibmdb2.sourceforge.net/) - Forge https://github.com/tessus/db2-hash-routines
 
-# DB2 versions
+# Db2 versions
 
-This is the list of DB2 versions where the framework has been used / tested:
+This is the list of Db2 versions where the framework has been used / tested:
 
- * DB2 10.5 FP 5 on Ubuntu 12.04
- * DB2 10.5 FP 4 Cancun on Ubuntu 14.04
- * DB2 10.5 FP 1 on Windows 7
- * DB2 10.1 FP 2 on Ubuntu 12.04
- * DB2 10.1 GA on Mac OS Mavericks
- * DB2 9.7 FP 5 on Ubuntu 12.04
+ * Db2 10.5 FP 5 on Ubuntu 12.04
+ * Db2 10.5 FP 4 Cancun on Ubuntu 14.04
+ * Db2 10.5 FP 1 on Windows 7
+ * Db2 10.1 FP 2 on Ubuntu 12.04
+ * Db2 10.1 GA on Mac OS Mavericks
+ * Db2 9.7 FP 5 on Ubuntu 12.04
 
 # Media
 
