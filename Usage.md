@@ -23,7 +23,7 @@ In contrast, if you want to execute just one test of a given suite, you need to 
 
     CALL DB2UNIT.RUN_SUITE('DB2INST1', TEST_NAME => 'TEST_MY_FIRST_TEST');
 
-**NOTE**: In _DB2_ the schemas are case sensitive. It means, if your tests suite is called 'MyTests', you should call your suite with the exact case. Instead, if your tests suite is called 'MY_TESTS', you can call it by 'My_Tests', 'MY_TESTS', or any other combination. The framework will change the case to capitals if it does not find a schema with the given case. The same happens for the name of the tests (procedures).
+**NOTE**: In _Db2_ the schemas are case sensitive. It means, if your tests suite is called 'MyTests', you should call your suite with the exact case. Instead, if your tests suite is called 'MY_TESTS', you can call it by 'My_Tests', 'MY_TESTS', or any other combination. The framework will change the case to capitals if it does not find a schema with the given case. The same happens for the name of the tests (procedures).
 
 The results will be generated in a table called REPORT_TESTS in the given schema (For the previous example, it will be generated under `DB2INST`.) It means you should have the privilege `CREATE_IN` on the given schema.
 
