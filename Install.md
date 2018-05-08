@@ -2,7 +2,7 @@ This page explains how to retrieve the necessary files to install the framework 
 
 ## Prerequisites
 
-The framework could be installed in recent versions of DB2 (starting from 9.7). For more information, check this [section](Fun-stuff#db2-versions).
+The framework could be installed in recent versions of Db2 (starting from 9.7). For more information, check this [section](Fun-stuff#db2-versions).
 
 _log4db2_ should be installed in your database before installing this framework. For more information about this project, please visit https://github.com/angoca/log4db2
 
@@ -67,7 +67,7 @@ In order to run the installation, it is necessary to indicate where the installa
 
 To ease this part, the _init_ script will set the value of this variable, and it will be set based on the `DB2UNIT_PATH` variable.
 
-**NOTE**: The installation process changes the DB2's internal `CURRENT PATH` special register (`SYSTEM PATH, CURRENT USER`).
+**NOTE**: The installation process changes the Db2's internal `CURRENT PATH` special register (`SYSTEM PATH, CURRENT USER`).
 
 **NOTE**: v2. As part of the installation, in order to identify the environment, the SQL_CCFLAGS for conditional compilation are changed. If you have set them, they will have extra values after executing the installation.
 
