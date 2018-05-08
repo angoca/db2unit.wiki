@@ -77,7 +77,7 @@ If the test is valid, but you are still receiving this message, it is because th
 ## Restrictions
 
 * The schema name for the test suite could have maximum 102 characters. Try to use a shorter schema if you have problems with very long names for the test suite names.
-* When comparing numbers, if a `SQL0413N` appears it is because the maximum BIG INT has been reached. You should test smaller numbers, because this number overpasses the _DB2_ capacity.
+* When comparing numbers, if a `SQL0413N` appears it is because the maximum BIG INT has been reached. You should test smaller numbers, because this number overpasses the _Db2_ capacity.
 
 ## Error `DUIN1` when installing (Step 1)
 
@@ -223,7 +223,7 @@ The PowerShell scripts are not allowed to be executed by default. You should cha
 
 # How to prevent the execution of a tests suite
 
-The tests suites are installed on DB2, and they depend on the security of the database. If you have a strong security schema, you can prevent the execution of your tests by allowing some users to execute the procedures that contain your tests. If the same way, if you cannot execute an existing tests suite, probably is because you do not have the necessary rights to run it.
+The tests suites are installed on Db2, and they depend on the security of the database. If you have a strong security schema, you can prevent the execution of your tests by allowing some users to execute the procedures that contain your tests. If the same way, if you cannot execute an existing tests suite, probably is because you do not have the necessary rights to run it.
 
 # What is the purpose of a dedicated user temporary table space
 
