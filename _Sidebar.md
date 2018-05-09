@@ -4,21 +4,21 @@
 [![Logo: Danta or Mountain Tapir (Tapirus pinchaque)](https://raw.githubusercontent.com/angoca/db2unit/develop/src/site/resources/images/danta.png)](logo)
 
 * How to use
-  * [Install](/Install)
-  * [Usage](/Usage)
-  * [Examples](/Examples)
+  * [Install](Install)
+  * [Usage](Usage)
+  * [Examples](Examples)
   * [API](/API)
-  * [Reports](/Reports)
-  * [FAQs](/FAQs)
-  * [Error codes](Error_codes)
-  * [Custom assert](Custom_assert)
+  * [Reports](Reports)
+  * [FAQs](FAQs)
+  * [Error codes](Error-codes)
+  * [Custom assert](Custom-assert)
 * Development
   * [Architecture](Architecture)
-  * [Change log](Change_log)
-  * [Install from sources](Install_from_sources)
-  * [DB2 Download link](DB2_Download_link)
+  * [Change log](Change-log)
+  * [Install from sources](Install-from-sources)
+  * [DB2 Download link](DB2-Download-link)
 * Miscellaneous
-  * [Fun stuff](Fun_stuff)
+  * [Fun stuff](Fun-stuff)
   * [Logo](Logo)
 
 Develop branch [![Build Status](https://travis-ci.org/angoca/db2unit.svg?branch=develop)](https://travis-ci.org/angoca/db2unit)
