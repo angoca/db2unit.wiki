@@ -8,7 +8,7 @@
   * [Usage](Usage)
   * [Examples](Examples)
   * [API](API)
-  * **[Cheat-sheet](https://github.com/angoca/db2unit/raw/master/doc/db2unit-Cheat-Sheet.pdf)**
+  * **[Cheat-sheet](https://github.com/angoca/db2unit/raw/develop/doc/db2unit-Cheat-Sheet.pdf)**
   * [Reports](Reports)
   * [FAQs](FAQs)
   * [Error codes](Error-codes)
