@@ -28,6 +28,11 @@ These are some useful links:
  * The issue tracker for comments and bugs is at:
     https://github.com/angoca/db2unit/issues
 
-Author:
+Developers:
 
-Andres Gomez Casanova ([@AngocA](https://twitter.com/angoca))
+* Andres Gomez Casanova ([@AngocA](https://twitter.com/angoca))
+
+Contributors:
+
+* Helmut Tessarek
+* Robert Mala
