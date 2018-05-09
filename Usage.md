@@ -1,6 +1,7 @@
-## Suite definition
+# Suite definition
 
-Each test is defined in a stored procedure without parameters and the name must start with `TEST_` (The four letters for the word "test" in capitals, followed by an underscore). For example:
+Each test is defined in a stored procedure without parameters and the name must start with the prefix `TEST_` (The four letters for the word "test" are in capitals, followed by an underscore).
+For example:
 
     TEST_CHECK_RATE()
 
@@ -8,40 +9,52 @@ And the framework will call it like:
 
     CALL TEST_CHECK_RATE();
 
-All procedures in a same given schema belong to the same test suite. You have two options to run your suite:
+All procedures in the same given schema belong to the same test suite.
+You have two options to run your tests:
 
  * Execute all tests that belong to a suite.
- * Execute just one given test of a suite.
+ * Execute just one test of a suite.
 
-As said before, a schema defines a test suite, and you can run all tests in the given suite by calling the procedure: `RUN_SUITE(SCHEMA VARCHAR(128))`. For example, for the test suite `DB2INST1`, you execute:
+As said before, a schema defines a test suite, and you can run all tests in the given suite by calling the procedure: `RUN_SUITE(SCHEMA)`.
+For example, for the test suite `DB2INST1`, you execute:
 
     CALL DB2UNIT.RUN_SUITE('DB2INST1');
 
 This will run all tests defined in the `DB2INST1` schema.
 
-In contrast, if you want to execute just one test of a given suite, you need to specify the name of your test. Let's suppose you have a test called `TEST_MY_FIRST_TEST` in the same schema as the previous example `DB2UNIT`:
+In contrast, if you want to execute just one test of a given suite, you need to specify the name of your test.
+Let's suppose you have a test called `TEST_MY_FIRST_TEST` in the same schema as the previous example `DB2UNIT`:
 
     CALL DB2UNIT.RUN_SUITE('DB2INST1', TEST_NAME => 'TEST_MY_FIRST_TEST');
 
-**NOTE**: In _Db2_ the schemas are case sensitive. It means, if your tests suite is called 'MyTests', you should call your suite with the exact case. Instead, if your tests suite is called 'MY_TESTS', you can call it by 'My_Tests', 'MY_TESTS', or any other combination. The framework will change the case to capitals if it does not find a schema with the given case. The same happens for the name of the tests (procedures).
+**NOTE**: In _Db2_ the schemas are case sensitive.
+It means, if your tests suite is called 'MyTests', you should call your suite with the exact case.
+Instead, if your tests suite is called 'MY_TESTS', you can call it by 'My_Tests', 'MY_TESTS', or any other combination.
+The framework will change the case to capitals if it does not find a schema with the given case.
+The same happens for the name of the tests (procedures).
 
-The results will be generated in a table called REPORT_TESTS in the given schema (For the previous example, it will be generated under `DB2INST`.) It means you should have the privilege `CREATE_IN` on the given schema.
+The results will be generated in a table called REPORT_TESTS in the given schema (For the previous example, it will be generated under `DB2INST`.)
+It means you should have the `CREATE_IN` privilege on the given schema.
 
-If you execute `RUN_SUITE` without any parameter or with null, you will execute the test suite of the current schema. The following three are equivalent:
+If you execute `RUN_SUITE` without any parameter or with null, you will execute the tests suite of the current schema.
+The following three are equivalent:
 
     CALL DB2UNIT.RUN_SUITE();
     CALL DB2UNIT.RUN_SUITE(NULL);
     CALL DB2UNIT.RUN_SUITE(CURRENT SCHEMA);
 
-### Execution ID
+## Execution ID
 
-Each call to `RUN_SUITE` is done, a unique ID is associated to that execution. This allows to identify every single execution. Eventually, you will face cases where a particular order of tests generate errors. For theses cases, you can execute the tests in the same order by providing the ID of the execution that generated the errors.
+Each time a call to `RUN_SUITE` is executed, a unique ID is associated with that execution.
+This allows to identify every single execution.
+Eventually, you will face cases where a particular order of tests generate errors when normally the tests suite is working.
+For theses cases, you can execute the tests in the same order by providing the ID of the execution that generated the errors.
 
     CALL DB2UNIT.RUN_SUITE('DB2INST1', 12345);
 
 If the execution ID does not exist, _db2unit_ will execute an empty set of tests.
 
-## Test fixtures
+# Test fixtures
 
 These four procedures could be defined in a suite of tests, to initialize, establish or clean the execution environment.
 
@@ -52,7 +65,7 @@ Name | Description
 `TEAR_DOWN()` | Executed after each test.
 `ONE_TIME_TEAR_DOWN()` | Executed at the end after all tests.
 
-## Test general structure
+# Test general structure
 
 When you want to create a test suite from a file, your file will have the following structure:
 
@@ -86,11 +99,14 @@ When you want to create a test suite from a file, your file will have the follow
 
      CALL DB2UNIT.REGISTER_MESSAGE(CURRENT SCHEMA) @
 
-In the tests section, you create a stored procedure for each test. Inside the tests, you call the assertions (for more information, visit the [API](https://github.com/angoca/db2unit/wiki/API)) in order to verify the expected result with an actual value.
+In the tests section, you create a stored procedure for each test.
+Inside the tests, you call the assertions (for more information, visit the [API](https://github.com/angoca/db2unit/wiki/API)) in order to verify the expected result with an actual value.
 
 In order to understand how _db2unit_ works, and the interactions with the suite and testedRoutine, please checkout this [sequence diagram](https://github.com/angoca/db2unit/wiki/Architecture#sequence-diagram).
 
-When using the assertion, try to call the assertion by passing the values and even the message without doing any operation on the call. This will reduce the risk of generating an invalid error in the call. For example
+When using the assertion, try to call the assertion by passing the values and even the message without doing any operation on the call.
+This will reduce the risk of generating an invalid error in the call.
+To better understand this, please take a look at the next example:
 
     -- Bad call
     CALL DB2UNIT.ASSERT_INT_EQUALS(EXPECTED, MOD(5, 2));
@@ -99,24 +115,34 @@ When using the assertion, try to call the assertion by passing the values and ev
     SET ACTUAL = MOD(5, 2)
     CALL DB2UNIT.ASSERT_INT_EQUALS(EXPECTED, ACTUAL);
 
-In some cases, tests do not call any assertion, because the test's objective is to check the normal execution. However, in those cases, uncontrolled exception could raise, and it is helpful to provide a message about the kind of execution (normal execution):
+In some cases, tests do not call any assertion, because the test's objective is to check the normal execution.
+However, in these cases, uncontrolled exception could raise, and it is helpful to provide a message about the kind of execution (The meaning of a normal execution):
 
     CALL DB2UNIT.REGISTER_MESSAGE('INSERTING A NEW PERSON');
 
-## Execution's output
+# Execution's output
 
-Once the execution of a suite is finished, it shows two result sets. Once is for the specific execution (table `mySchema.REPORT_TESTS`) and the other is general for all suites (table `DB2UNIT_x.EXECUTION_REPORTS`). This output is truncated in order to fit in the screen. If you want to see the complete output, you can query these tables directly
+Once the execution of a suite is finished, it shows two result sets.
+Once is for the specific execution (table `mySchema.REPORT_TESTS`) and the other is general for all suites (table `DB2UNIT_x.EXECUTION_REPORTS`).
+This output is truncated in order to fit in the screen.
+If you want to see the complete output, you can query these tables directly
 
  * `mySchema.REPORT_TESTS`.
  * `DB2UNIT_x.EXECUTION_REPORTS` with a public name as `DB2UNIT_EXECUTION_REPORTS`.
 
-## v2. Execution of assertions
+# (v2) Execution of assertions
 
-The assertions are normally called in the context of a test suite. This means the `RUN_SUITE` procedure was called and environment is prepared to run the assertions; however, some users could tests the assertions when developing the test cases.
+The assertions are normally called in the context of a test suite.
+This means the `RUN_SUITE` procedure was called and the environment is prepared to run the assertions; however, some users could tests the assertions when developing the test cases.
 
-Since version 2, it is possible to execute directly the assertions. They will not fill a report about the execution but they will retrieve an answer in a temporary table. This allows to have an immediate value for each assertion and better prepare the test cases.
+Since version 2, it is possible to execute directly the assertions.
+They will not fill a report about the execution but they will retrieve an answer in a temporary table.
+This allows to have an immediate value for each assertion and better prepare the test cases.
 
-The values are inserted in a temporary table. The table is cleaned each time an assertion is called. For this reason, they will not contain a whole report, but just the analyzes of the most recent called assertion. The name of the temporal table is: `TEMP_REPORT_TESTS`. You can test this feature by calling
+As said before, the values are inserted in a temporary table.
+The table is cleaned each time an assertion is called.
+For this reason, they will not contain a whole report, but just the analyzes of the most recent called assertion.
+The name of the temporal table is: `TEMP_REPORT_TESTS`. You can test this feature by calling
 
     db2 "CALL DB2UNIT.ASSERT_STRING_EQUALS('Direct call', 'Andres', 'Gomez')"
 
@@ -133,30 +159,37 @@ The values are inserted in a temporary table. The table is cleaned each time an 
 
     Return Status = 3
 
-In addition, you will get a return code that identifies the type of return. For more information about these codes, please [check the code](https://github.com/angoca/db2unit/blob/master/src/main/sql-pl/05-Asserts.sql#L26).
+In addition, you will get a return code that identifies the type of return.
+For more information about these codes, please [check the code](https://github.com/angoca/db2unit/blob/master/src/main/sql-pl/05-Asserts.sql#L26).
 
-## Autonomous execution
+# Autonomous execution
 
-You can control if the tests should be executed in the same transaction environment or in an independent transaction environment. This is important for test that do rollback.
+You can control if the tests should be executed in the same transaction environment (scope) or in an independent transaction environment.
+This is important for tests that do rollback.
 
-Let's suppose you execute the test with non-autonomous transactions. You did an assertion, and it was written in the report, then, the following test does a rollback. It will undo everything, and your previous tests results will be deleted.
+Let's suppose you execute the test with non-autonomous transactions.
+You did an assertion that wrote in the report, and then, the following part of the code does a rollback.
+It will undo everything, your previous tests results will be deleted and part of the report will be undo (rollback).
 
-When using autonomous transaction, each message written to the reports, it remains in the report, independently of the rollbacks.
+When using autonomous transaction, each message written to the reports, it remains in the report, independently of the rollbacks of the transactions.
+However, each time a test is executed and each time a message is written, an autonomous transaction is created which could be expensive.
 
-However, each time a test is executed and each time a message is written, an autonomous transaction is created, and it is very expensive.
-
-You can switch the behavior of this but calling the following procedure by passing true or false, depending if autonomous execution should be activate or not:
+You can switch this behavior by calling the following procedure with true or false, depending if autonomous execution should be activate or not:
 
     CALL DB2UNIT.SET_AUTONOMOUS(TRUE);
     CALL DB2UNIT.SET_AUTONOMOUS(FALSE);
 
-In conclusion, with autonomous transactions, you are sure the messages are written, however the tests take longer. In contrast, with non-autonomous transactions, the tests are faster but you risk to lost the results of your previous tests. By default, the tests are in autonomous mode.
+In conclusion, with autonomous transactions, you are sure the messages are written, however the tests could take longer.
+In contrast, with non-autonomous transactions, the tests are faster but you risk to lost some of the results of your previous tests.
+By default, the tests are in autonomous mode.
 
 When developing new tests, it could be better to not use autonomous transactions, in order to reduce the side effects. Once the tests are finished, they could be executed with autonomous transactions.
 
-## Random execution
+# Random execution
 
-By default, tests are executed randomly. However, in some cases the tests should be executed sequentially. This can be the case when there is a problem with the environment.
+By default, tests are executed randomly.
+However, in some cases tests should be executed sequentially.
+This can be the case when trying to identify a problem with the environment.
 
 You change the execution behavior by calling:
 
@@ -168,33 +201,40 @@ In order to change this behavior to random, you call this:
 
     CALL DB2UNIT.RANDOM_SORT(TRUE);
 
-Sometimes, when developing tests, the environment is not restored correctly, and previous tests could change the behavior of following tests. This is a frequent error, and difficult to detect. In order to ease the problem, it is better to design and develop new test with non-random execution.
+Sometimes, when developing tests, the environment is not restored correctly (the test fixtures have not been well defiend), and previous tests could change the behavior of following tests.
+This is a frequent error, and difficult to detect.
+In order to ease the problem, it is better to design and develop new test with non-random execution.
 
 **NOTE**: If you provide an execution ID to the `RUN_SUITE` procedure, the order will be the same of the previous execution with that ID.
 
-## Release lock
+# Release lock
 
-When a suite is executed, a lock on that suite is activated, and once the executing is finished that lock is released. However, there are cases when the execution is aborted, and the lock is never released. In order to clean the locks for a given suite, just call:
+When a suite is executed, a lock on that suite is activated, and once the executing is finished that lock is released.
+However, there are cases when the execution is aborted, and the lock is never released.
+In order to clean the locks for a given suite, just call:
 
     CALL DB2UNIT.RELEASE_LOCK('MY_SUITE');
 
-Eventually, you will al need to release all locks. You can do that by executing:
+Eventually, you will need to release all locks.
+You can do that by executing:
 
     CALL DB2UNIT.RELEASE_LOCKS();
 
-## Clean environment
+# Clean environment
 
-When a test suite execution is aborted, many global variables should still keep the old values, and that could restrict the normal execution of the following calls. In order to clean the environment, you can call the `CLEAN` procedure, and this will reset all global variables.
+When a test suite execution is aborted, many global variables should still keep the old values, and that could restrict the normal execution of the following tests suite calls.
+In order to clean the environment, you can call the `CLEAN` procedure, and this will reset all global variables.
 
     CALL DB2UNIT.CLEAN();
 
-## Reset framework tables
+# Reset framework tables
 
-You could eventually need to clean all the content of the framework tables (old tests, invalid schemas, etc.). In order to do that you can call the following procedure that delete all rows from the basis tables and drop all registered `REPORT_TABLES` at once:
+You could eventually need to clean all the content of the framework tables (old tests, invalid schemas, etc.).
+In order to do that you can call the following procedure that delete all rows from the basis tables and drop all registered `REPORT_TABLES` at once:
 
     CALL DB2UNIT.RESET_TABLES();
 
-## Drop all tests
+# Drop all tests
 
 If you need to drop all tests from a Suite, you can use the `ADMIN_DROP_SCHEMA` procedure:
 
@@ -208,7 +248,7 @@ If the procedure cannot drop your schema, you should see the content of the tabl
 
     SELECT * FROM ERRORSCHEMA.ERRORTABLE;
 
-## License
+# License
 
 You can see the license of this framework by executing:
 
@@ -218,18 +258,21 @@ If you just want to check which license is used, you execute:
 
     VALUES DB2UNIT.LICENSE;
 
-## String too long
+# String too long
 
-If you provide messages to the assertions, and you are not sure they are less than 256 characters, you can pass the message by doing a substring before the calling. However, 256 characters for the message is more than enough, because the message should describe in few words the assertion being performed.
+If you provide messages to the assertions, and you are not sure they are less than 256 characters, you can pass the message by doing a substring before the calling.
+However, 256 characters for the message is more than enough, because the message should describe in few words the assertion being performed.
 
     SET MSG = SUBSTR(MSG, 1, 256);
     CALL DB2UNIT.ASSERT_INT_EQUALS(MSG, EXPECTED, ACTUAL);
 
-# Insert sequence of tests
+# Insert sequence of tests (Advanced)
 
-Tests can be executed randomly, and sometimes this randomness should be repeated if an error was detected with a specific order. _db2unit_ saves the order of the tests for each execution, and this information could be replicated in another database.
+Tests can be executed randomly, and sometimes this randomness should be repeated if an error was detected with a specific order.
+_db2unit_ saves the order of the tests for each execution, and this information could be replicated in another database.
 
-Let's suppose you have a Continuous Integration server (like Travis-CI), and an unknown error was detected with a specific tests order. In that case, you need to replicate the same tests order in your development environment.
+Let's suppose you have a Continuous Integration server (like Travis-CI), and an unknown error was detected with a specific tests order.
+In that case, you need to replicate the same tests order in your development environment.
 
 First, you need to recover the tests execution order:
 
@@ -242,7 +285,8 @@ First, you need to recover the tests execution order:
 
 Where `XXXX` is the name of your Tests Suite and `####` is the execution ID to replicate.
 
-One way to replicate the execution order is with Export/Import. Let's suppose the Tests Suite is called `My_Tests` and the execution ID is `1234`:
+One way to replicate the execution order is with Export/Import.
+Let's suppose the Tests Suite is called `My_Tests` and the execution ID is `1234`:
 
     -- Set the current schema to the DB2UNIT version.
     SET CURRENT SCHEMA DB2UNIT_X;
@@ -266,51 +310,64 @@ Finally, you just need to call the suite again, by indicating the ID:
 
     CALL DB2UNIT.RUN_SUITE('MY_TESTS', 1234);
 
-When executing the Export/Import, you need to have the current schema as the _db2unit_ schema version (i.e. DB2UNIT_1). Also, you need to be sure that the Execution ID does not exist in the target environment; in that case, you need to modify the exported file.
+When executing the Export/Import, you need to have the current schema as the _db2unit_ schema version (i.e. DB2UNIT_1).
+Also, you need to be sure that the Execution ID does not exist in the target environment; in that case, you need to modify the exported file.
 
 If you do not want to use Export/Import, you can create the insert statements with the order that you want. The important is to insert a row for the execution ID in the `EXECUTIONS` table and in the `SUISTES_EXECUTIONS`.
 
 # Batch processing
 
-You can integrate your test suites into a Continuous Integration system by retrieving the set of registered suites, execute all of them and then analyzing the returned error code. Normally, if it is 0, it means all tests passed. To retrieve the set of suites you can use the following line:
+You can integrate your test suites into a Continuous Integration system by retrieving the set of registered suites, execute all of them and then analyzing the returned error code.
+Normally, if it is 0, it means all tests passed.
+To retrieve the set of suites you can use the following line:
 
     CALL DB2UNIT.EXPORT_TESTS_LIST();
 
 This procedure will generate two files:
 
  * Linux/Mac/UNIX
-   * `/tmp/listOfTestSuites` - Script that contains all suites in a random order, and with the necessary code to check the return code. This script uses a file called `/tmp/sum` that will keep the returned codes during the execution.
+   * `/tmp/listOfTestSuites` - Script that contains all suites in a random order, and with the necessary code to check the return code.
+This script uses a file called `/tmp/sum` that will keep the returned codes during the execution.
    * `/tmp/returnCode` - Simple script that return the code of the global execution of all suites.
  * Windows
-   * `%TMP%\listOfTestSuites` - Script that contains all suites in a random order. This script does not deal with the returned error code.
+   * `%TMP%\listOfTestSuites` - Script that contains all suites in a random order.
+This script does not deal with the returned error code.
 
-This procedure was designed to be used with Travis CI. The _log4db2_ uses this implementation:
+This procedure was designed to be used with Travis CI.
+The _log4db2_ uses this implementation:
 
  * [Code for TravisCI](https://github.com/angoca/log4db2/blob/master/.travis.yml)
  * [Execution](https://travis-ci.org/angoca/log4db2)
 
 # The `test` script
 
-There is a `test` script as part of the binaries that provides a simple way to install your test suite and execute them. There is a script like that for all platforms:
+There is a `test` script as part of the binaries that provides a simple way to install your test suite and execute them.
+There is a script like that for all platforms:
 
- * `test` for bash
- * `test.bat` for CMD
- * `test.ps1` for PowerShell
+ * `test` for bash.
+ * `test.ksh` for Korn.
+ * `test.bat` for CMD.
+ * `test.ps1` for PowerShell.
 
-In order to execute them you just need to define a environment variable that indicates the directory where the test is. The name of the variable is: `DB2UNIT_SRC_TEST_CODE_PATH`
+In order to execute them you just need to define a environment variable that indicates the directory where the test is.
+The name of the variable is: `DB2UNIT_SRC_TEST_CODE_PATH`
 
-The name of the test suite (the schema) is part of the name of the file: `Test_{SCHEMA_NAME}.sql` Just one test suite can be defined in a file.
+The name of the test suite (the schema) is part of the name of the file: `Test_{SCHEMA_NAME}.sql`
+Just one test suite can be defined in a file.
 
 The purpose of this script is to clean the environment, prepare the execute, execute and show the results.
 
 There are three parameters to call this script:
 
  * Name of the schema (Test suite name)
- * `i` to install the test suite. If just the schema is provided, this is the default behavior.
+ * `i` to install the test suite.
+If just the schema is provided, this is the default behavior.
  * `x` to execute the test suite.
 
 For example:
 
- * `test MY_TESTS` - This will install the test suite `MY_TESTS` that is defined in a file called `Tests_MY_TEST.sql`. This is equivalent to `test MY_TESTS i`. 
- * `test PERF_TESTS x` - This will execute the test suite called `PERF_TESTS` in a file called `Tests_PERF_TESTS.sql`. The suite should have been previously installed.
+ * `test MY_TESTS` - This will install the test suite `MY_TESTS` that is defined in a file called `Tests_MY_TEST.sql`.
+This is equivalent to `test MY_TESTS i`. 
+ * `test PERF_TESTS x` - This will execute the test suite called `PERF_TESTS` in a file called `Tests_PERF_TESTS.sql`.
+The suite should have been previously installed.
  * `test OTHER i x` - This will install and execute a test suite called `OTHER` defined in the file `Test_OTHER.sql`.
