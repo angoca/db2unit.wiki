@@ -1,10 +1,17 @@
 You can run the included example that has different types of tests with different generated messages.
 
-First, you need to install the example in the database (The file is included in the sources: https://github.com/angoca/db2unit/blob/master/src/examples/sql-pl/Tests_TEST_DB2UNIT_EXAMPLE.sql)
+First, you need to install the example in the database.
+The files that are part of the example are included in the sources in the next directory:
+https://github.com/angoca/db2unit/blob/master/src/examples/sql-pl. (v2) Three files are part of the example.
 
     cd examples
     cd sql-pl
     db2 -tf Tests_DB2UNIT_EXAMPLE.sql
+
+(v2)
+
+    db2 -tf Tests_DB2UNIT_EXAMPLE_FAIL.sql
+    db2 -tf Tests_DB2UNIT_EXAMPLE_FAIL_ALL.sql
 
 All sentences should have been run successfully.
 
@@ -67,17 +74,27 @@ Then, you will have the following output (The order of the tests could not be th
   
     Return Status = 1
 
-The upper part shows a report about the current test suite execution. The downer part is general information (common for all suite executions.)
+The upper part shows a report about the current test suite execution.
+The downer part is general information (common for all suite executions.)
 
-Each time a test suite is executed, it will have an execution ID. This allows to see the results of a specific execution. The execution ID is stored in the `EXECUTION_REPORTS` table and in the `REPORT_TESTS` table for the current suite.
+Each time a test suite is executed, it will have an execution ID.
+This allows to see the results of a specific execution.
+The execution ID is stored in the `EXECUTION_REPORTS` table and in the `REPORT_TESTS` table for the current suite.
 
 The suite report has the name of the test, the status, the elapsed time, and messages about the execution.
 
-The status means how the test was finished. The possible values are:
+The status means how the test was finished.
+The possible values are:
 
  * Passed
  * Failed (the assertion execution failed).
  * Error (the test failed before the assertion).
  * Unexecuted (the before or beforeAll fixtures failed).
 
-The messages always include the name of the test, but in the case of an error or a failure, it will include relative messages. In the case of a failed assertion, it will show the expected valued and the actual value.
+The messages always include the name of the test, but in the case of an error or a failure, it will include relative messages.
+In the case of a failed assertion, it will show the expected valued and the actual value.
+
+In version 2, the two extra files for the example shows when the setup fails and when the one_setup fails.
+
+    db2 "CALL DB2UNIT.RUN_SUITE('DB2UNIT_EXAMPLE_FAIL')"
+    db2 "CALL DB2UNIT.RUN_SUITE('DB2UNIT_EXAMPLE_FAIL_ALL')"
