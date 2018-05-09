@@ -48,6 +48,7 @@ This is the list of Db2 versions where the framework has been used / tested:
  * Db2 10.5 FP 1 on Windows 7
  * Db2 10.1 FP 2 on Ubuntu 12.04
  * Db2 10.1 GA on Mac OS Mavericks
+ * Db2 9.7 FP 8 on AIX 7.3
  * Db2 9.7 FP 5 on Ubuntu 12.04
 
 # Media
