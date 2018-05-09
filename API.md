@@ -1,13 +1,17 @@
-This set of procedures and functions is the API, and this is divided in two groups:
+This set of stored procedures and functions is the API, and it is divided in two groups:
 
  * Assertions for development
  * Administrations and usage
 
 # Assertions
 
-They allow to run assertions by checking values or tables. All assertions provide two type of calls: With and without message. When there is a message and the assertion fails, it will include the given message in the report. This could help to easily identify the reason of the fail.
+They allow to run assertions by checking values or tables. All assertions provide two type of calls: With and without message.
+When there is a message and the assertion fails, it will include the given message in the report.
+This could help to easily identify the reason of the fail.
 
-**Note**: Try to not use any kind of operation in the values passed to the assertions. Operations like concatenations, substrings, etc., could generate exception before calling the assertion, and this could lead to an invalid error. Please check the [Usage section](Usage#test-general-structure) to see an example of a bad/wrong call.
+**Note**: Try to not use any kind of operation in the values passed to the assertions.
+Operations like concatenations, substrings, etc., could generate an exception before calling the assertion, and this could lead to an invalid error.
+Please check the [Usage section](Usage#test-general-structure) to see an example of a bad/wrong call.
 
 ## General
 
@@ -23,12 +27,12 @@ These tests are for boolean data type.
 
 Signature | Description
 ----------|------------
-`ASSERT_BOOLEAN_EQUALS (`<br/>`EXPECTED VARCHAR(32672),`<br/>`ACTUAL VARCHAR(32672))` | Compares two booleans.
-`ASSERT_BOOLEAN_EQUALS (`<br/>`MESSAGE VARCHAR(256),`<br/>`EXPECTED VARCHAR(32672),`<br/>`ACTUAL VARCHAR(32672))` | Compares two booleans, providing a message for the test.
-`ASSERT_BOOLEAN_TRUE (`<br/>`CONDITION BOOLEAN)` | Checks if the given BOOLEAN has a value of TRUE.
-`ASSERT_BOOLEAN_TRUE (`<br/>`MESSAGE VARCHAR(256),`<br/>`CONDITION BOOLEAN)` | Checks if the given BOOLEAN has a value of TRUE, providing a message for the test.
-`ASSERT_BOOLEAN_FALSE (`<br/>`CONDITION BOOLEAN)` | Checks if the given BOOLEAN has a value of FALSE.
-`ASSERT_BOOLEAN_FALSE (`<br/>`MESSAGE VARCHAR(256),`<br/>`CONDITION BOOLEAN)` | Checks if the given BOOLEAN has a value of FALSE, providing a message for the test.
+`ASSERT_BOOLEAN_EQUALS (`<br/>`EXPECTED VARCHAR(32672),`<br/>`ACTUAL VARCHAR(32672))` | Compares two booleans values.
+`ASSERT_BOOLEAN_EQUALS (`<br/>`MESSAGE VARCHAR(256),`<br/>`EXPECTED VARCHAR(32672),`<br/>`ACTUAL VARCHAR(32672))` | Compares two booleans values, providing a message for the test.
+`ASSERT_BOOLEAN_TRUE (`<br/>`CONDITION BOOLEAN)` | Checks if the given boolean has a value of TRUE.
+`ASSERT_BOOLEAN_TRUE (`<br/>`MESSAGE VARCHAR(256),`<br/>`CONDITION BOOLEAN)` | Checks if the given boolean has a value of TRUE, providing a message for the test.
+`ASSERT_BOOLEAN_FALSE (`<br/>`CONDITION BOOLEAN)` | Checks if the given boolean has a value of FALSE.
+`ASSERT_BOOLEAN_FALSE (`<br/>`MESSAGE VARCHAR(256),`<br/>`CONDITION BOOLEAN)` | Checks if the given boolean has a value of FALSE, providing a message for the test.
 `ASSERT_BOOLEAN_NULL (`<br/>`CONDITION BOOLEAN)` | Checks if the given boolean is null.
 `ASSERT_BOOLEAN_NULL (`<br/>`MESSAGE VARCHAR(256),`<br/>`CONDITION BOOLEAN)` | Checks if the given boolean is null, providing a message for the test.
 `ASSERT_BOOLEAN_NOT_NULL (`<br/>`CONDITION BOOLEAN)` | Checks if the given boolean is not null.
@@ -117,12 +121,12 @@ Depending on the Db2 version, the XML documents could be referenced as CLOB (v10
 
 Signature | Description
 ----------|------------
-`ASSERT_XML_EQUALS (`<br/>`EXPECTED CLOB|XML,`<br/>`ACTUAL CLOB|XML)` | Compares two XML documents.
-`ASSERT_XML_EQUALS (`<br/>`MESSAGE VARCHAR(256),`<br/>`EXPECTED CLOB|XML,`<br/>`ACTUAL CLOB|XML)` | Compares two XML documents, providing a descriptive message.
-`ASSERT_XML_NULL (`<br/>`VALUE CLOB|XML)` | Check if the XML document is null.
-`ASSERT_XML_NULL (`<br/>`VALUE CLOB|XML)` | Check if the XML document is null, providing a descriptive message.
-`ASSERT_XML_NOT_NULL (`<br/>`VALUE CLOB|XML)` | Check if the XML document is not null.
-`ASSERT_XML_NOT_NULL (`<br/>`VALUE CLOB|XML)` | Check if the XML document is not null, providing a descriptive message.
+`ASSERT_XML_EQUALS (`<br/>`EXPECTED CLOB`&#124;`XML,`<br/>`ACTUAL CLOB`&#124;`XML)` | Compares two XML documents.
+`ASSERT_XML_EQUALS (`<br/>`MESSAGE VARCHAR(256),`<br/>`EXPECTED CLOB`&#124;`XML,`<br/>`ACTUAL CLOB`&#124;`XML)` | Compares two XML documents, providing a descriptive message.
+`ASSERT_XML_NULL (`<br/>`VALUE CLOB`&#124;`XML)` | Check if the XML document is null.
+`ASSERT_XML_NULL (`<br/>`MESSAGE VARCHAR(256),`<br/>`VALUE CLOB`&#124;`XML)` | Check if the XML document is null, providing a descriptive message.
+`ASSERT_XML_NOT_NULL (`<br/>`VALUE CLOB`&#124;`XML)` | Check if the XML document is not null.
+`ASSERT_XML_NOT_NULL (`<br/>`MESSAGE VARCHAR(256),`<br/>`VALUE CLOB`&#124;`XML)` | Check if the XML document is not null, providing a descriptive message.
 
 ----
 
@@ -130,37 +134,42 @@ Signature | Description
 
 # Administration and usage
 
-These are the stored procedure that you call to interact with the framework
+These are the stored procedures and functions that you call to interact with the framework.
+T means type of routine.
+P means stored procedure.
+F means function.
+V means _db2unit_ version.
 
 Signature | T | V | Description
 ----------|------|---|------------
-`CLEAN()` | P | 1 | Cleans the environment. This procedure sets to null of sessions variables used by the framework.
+`CLEAN()` | P | 1 | Cleans the environment. This procedure sets to null the sessions variables used by the framework.
 `CLEAN_LAST_EXEC()` | P | 2 | Cleans the values of the last execution. This is mainly used to test the framework itself (self-testing).
-`CLEAN_TEST_RESULT()` | P | 1 | Clean some environment variables. This procedure is used for self-testing of db2unit.
+`CLEAN_TEST_RESULT()` | P | 1 | Cleans some environment variables. This procedure is used for self-testing of _db2unit_.
 `CREATE_TAP_REPORT()` | P | 2 | Creates a TAP report. The output is generated in TAP v13.
 `EXPORT_TESTS_LIST()` | P | 1 | For UNIX/Linux/Mac OS X: Generates a file that contains the commands to execute all test suites registered in the database. This is useful to integrate the framework with an external tool.
-`GET_CURRENT_EXEC_ID()` | F | 2 | Retrieves the ID of the current test suite execution. This is mainly used to test the framework itself (self-testing).
-`GET_CURRENT_TEST_SUITE_NAME()` | F | 2 | Retrieves the test suite name of the current execution. This is mainly used to test the framework itself (self-testing).
-`GET_LAST_EXEC_ID()` | F | 1 | Retrieves the ID of the last test suite execution. If there has not been executed any test suite in the current session, this will return null. This is mainly used to test the framework itself (self-testing).
+`GET_CURRENT_EXEC_ID()` | F | 2 | Retrieves the ID of the current tests suite execution. This is mainly used to test the framework itself (self-testing).
+`GET_CURRENT_TEST_SUITE_NAME()` | F | 2 | Retrieves the tests suite name of the current execution. This is mainly used to test the framework itself (self-testing).
+`GET_LAST_EXEC_ID()` | F | 1 | Retrieves the ID of the last tests suite execution. If there has not been executed any tests suite in the current session, this will return null. This is mainly used to test the framework itself (self-testing).
 `GET_LAST_TEST_SUITE_NAME()` | F | 2 | Retrieves the test suite name of the most recent execution. This is mainly used to test the framework itself (self-testing).
 `GET_LAST_EXECUTION_ORDER()` | P | 2 | Returns a result set with the order of the tests of the most recent execution in the current session.
 `LICENSE()` | P | 1 | Returns a result set with the license of this framework.
-`RANDOM_SORT(RANDOM BOOLEAN)` | P | 1 | Changes the configuration of the current session to execute the tests of the test suites in random order or not.
-`REGISTER_SUITE(SCHEMA_NAME VARCHAR(128))` | P | 1 | Registers the name of a test suite in the table of test suites. This is useful when configuring an environment, and all test suites will be executed. This procedure does not execute the test suite.
-`RELEASE_LOCK(SCHEMA_NAME VARCHAR(128))` | P | 1 | Release the lock associated with the test suite name given if exist. When a test suite is executed, a lock is created during the execution to prevent concurrent executions. If the execution did not finish correctly, the lock is kept in the database. This procedure release this lock.
+`RANDOM_SORT(RANDOM BOOLEAN)` | P | 1 | Changes the configuration of the current session to execute the tests of the tests suites in random order or not.
+`REGISTER_SUITE(SCHEMA_NAME VARCHAR(128))` | P | 1 | Registers the name of a tests suite in the table of test suites. This is useful when configuring an environment, and all tests suites will be executed. This procedure does not execute the test suite.
+`RELEASE_LOCK(SCHEMA_NAME VARCHAR(128))` | P | 1 | Release the lock associated with the test suite name given if exist. When a tests suite is executed, a lock is created during the execution to prevent concurrent executions. If the execution did not finish correctly, the lock is kept in the database. This procedure release this lock.
 `RELEASE_LOCKS()` | P | 1 | Release all locks from the database. This is useful when the database was stopped, or several connections were forced.
-`REPORT_RECENT_EXECUTIONS()` | P | 2 | Returns a result set of the most recent execution for all test `RESET_TABLES()` | P | 1 | Delete the values from all tables of the framework. This brings the installation as when it was installed. All executions, all test suites are deleted.
-`RUN_SUITE(SCHEMA_NAME VARCHAR(128), PREV_EXEC_ID INT, TEST_NAME VARCHAR(128))` | P | 1 | Main procedure of this project. The schema_name is the test suite. The prev_exec_id is the ID of a previous execution that execute the suite in the same random order; if this is null, the order will be randomized again. Test_name is the name of the test that is going to be executed; if null, all tests of the given suite are executed. This procedure registers the test suites in the test suites table.
+`REPORT_RECENT_EXECUTIONS()` | P | 2 | Returns a result set of the most recent execution for all test `RESET_TABLES()` | P | 1 | Delete the values from all tables of the framework. This brings the installation as when it was installed. All executions, alls test suites are deleted.
+`RUN_SUITE(SCHEMA_NAME VARCHAR(128), PREV_EXEC_ID INT, TEST_NAME VARCHAR(128))` | P | 1 | Main procedure of this project. The schema_name is the tests suite. The `prev_exec_id` is the ID of a previous execution that execute the suite in the same random order; if this is null, the order will be randomized again. `Test_name` is the name of the test that is going to be executed; if null, all tests of the given suite are executed. This procedure registers the tests suites in the tests suites table.
 `RUN_SUITE(SCHEMA_NAME VARCHAR(128), PREV_EXEC_ID INT)` | P | 1 | A wrapper of the previous procedure.
-`SET_AUTONOMOUS(AUTONOMOUS BOOLEAN)` | P | 1 | Changes the configuration of the current session to execute the test suites in autonomous mode or not.
+`SET_AUTONOMOUS(AUTONOMOUS BOOLEAN)` | P | 1 | Changes the configuration of the current session to execute the tests suites in autonomous mode or not.
 
 ## RUN_SUITE description
 
-This is the main procedure of this framework. It can be called in four ways
+This is the main procedure of this framework.
+It can be called in four ways
 
 1. All tests in a suite
-2. A test in a suite
-3. Execution of test with a previous order.
+2. A test in a suite - `TEST_NAME` should be specified.
+3. Execution of test with a previous order. - `PREV_EXEC_ID` should be specified.
 4. Self-testing (not direct call)
 
 Also, it returns an error code about the execution:
