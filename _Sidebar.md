@@ -13,6 +13,7 @@
   * [FAQs](FAQs)
   * [Error codes](Error-codes)
   * [Custom assert](Custom-assert)
+  * [Special tricks to install](Special-tricks-to-install)
 * Development
   * [Architecture](Architecture)
   * [Change log](Change-log)
