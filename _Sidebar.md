@@ -7,7 +7,7 @@
   * [Install](Install)
   * [Usage](Usage)
   * [Examples](Examples)
-  * [API](/API)
+  * [API](API)
   * [Reports](Reports)
   * [FAQs](FAQs)
   * [Error codes](Error-codes)
