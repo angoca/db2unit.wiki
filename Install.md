@@ -63,7 +63,7 @@ To ease this part, the _init_ script will set the value of this variable, and th
 
 **NOTE**: The installation process changes the Db2's internal `CURRENT PATH` special register (`SYSTEM PATH, CURRENT USER`).
 
-**NOTE**: (v2) As part of the installation, in order to identify the environment, the SQL_CCFLAGS for conditional compilation are changed.
+**NOTE**: (v2) As part of the installation, in order to identify the environment, the `SQL_CCFLAGS` for conditional compilation are changed.
 If you have set them, they will have extra values after executing the installation.
 
 ### UNIX like systems
@@ -94,7 +94,7 @@ _Unzip the file db2unit.zip_ with an appropriate tool.
     cd db2unit
     .\install.ps1
 
-If an error about signing (PSSecurityException) appears, you need to deactivate the Execution strategy:
+If an error about signing (`PSSecurityException`) appears, you need to deactivate the Execution strategy:
 
     Set-ExecutionPolicy unrestricted
 
@@ -143,7 +143,7 @@ If you want to reinstall the framework, you use the `reinstall` command.
 
 ## Uninstalling
 
-If you want to uninstall the framework you just call the 'uninstall' command.
+If you want to uninstall the framework you just call the `uninstall` command.
 
 ---
 
