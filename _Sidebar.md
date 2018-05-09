@@ -8,6 +8,7 @@
   * [Usage](Usage)
   * [Examples](Examples)
   * [API](API)
+  * **[Cheat-sheet](https://github.com/angoca/db2unit/raw/master/doc/db2unit-Cheat-Sheet.pdf)**
   * [Reports](Reports)
   * [FAQs](FAQs)
   * [Error codes](Error-codes)
@@ -29,7 +30,6 @@ Master branch [![Build Status](https://travis-ci.org/angoca/db2unit.svg?branch=m
 
 [![Percentage of issues still open](http://isitmaintained.com/badge/open/angoca/db2unit.svg)](http://isitmaintained.com/project/angoca/db2unit "Percentage of issues still open")
 
-Download the **[Cheat-sheet](https://github.com/angoca/db2unit/raw/master/doc/db2unit-Cheat-Sheet.pdf)**
 
 IBM developerWorks:
 
