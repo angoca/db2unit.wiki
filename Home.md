@@ -16,8 +16,8 @@ _db2unit_ could be considered as a jUnit porting to Db2 SQL PL.
 
 The licenses of this project are:
 
- * Source code: GNU General Public License v3.0
- * Documentation: GNU Free Documentation License.
+ * Source code: [GNU General Public License v3.0](https://www.gnu.org/licenses/gpl-3.0.en.html).
+ * Documentation: [GNU Free Documentation License v1.3](https://www.gnu.org/licenses/fdl-1.3.en.html).
 
 These are some useful links:
 
