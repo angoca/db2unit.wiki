@@ -1,4 +1,5 @@
-_db2unit_ provides a set of assert methods that allow to compare a value against another, and to perform other tests to validate your code. However, the provided assert methods could not be enough for all cases, and you could require other methods in order to facilitate the tests.
+_db2unit_ provides a set of assert methods that allow to compare a value against another, and to perform other tests to validate your code.
+However, the provided assert methods could not be enough for all cases, and you could require other methods in order to facilitate the tests.
 
 You could need to create your own assertions when using other objects, or testing other elements like:
 
