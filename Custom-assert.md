@@ -70,7 +70,7 @@ These two calls allow to test the assertion independently.
  * Return a `Return Status` after the execution.
 This is useful to provide a mechanism external to Db2 that check that all assertion were successful or not.
 0 indicates that everything is OK, otherwise is an error.
-There is a set of predefined numbers in the (`05-asserts.sql`)[https://github.com/angoca/db2unit/tree/master/src/main/sql-pl/05-Asserts.sql] file.
+There is a set of predefined numbers in the [`05-asserts.sql`](https://github.com/angoca/db2unit/tree/master/src/main/sql-pl/05-Asserts.sql) file.
 You can define any number greater to 12 in order to not have collisions with the existing numbers; however, it does not have an impact as long as you make the difference between 0 as OK, and any other number as error.
 
 The previous assert method is a basic one, with the minimal functionality. It can be improved in different ways:
