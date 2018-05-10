@@ -1,11 +1,12 @@
 # v2. TAP report
 
-[TAP](http://testanything.org/) is a protocol to integrate different kind of tests executed in different programming language, and then integrate the results in a single report. The frameworks that create reports are called [TAP Producers](http://testanything.org/producers.html), and these reports are used by [TAP Consumer](http://testanything.org/consumers.html) to aggregate the results and generate a general output.
-This framework provides the functionality to create a [TAP report](http://testanything.org/tap-version-13-specification.html). The version of the generated output is TAP v13.
+[TAP](http://testanything.org/) is a protocol to integrate tests executed in different programming language, and then generate the results in a single report.
+The frameworks that create reports are called [TAP Producers](http://testanything.org/producers.html), and these reports are used by [TAP Consumers](http://testanything.org/consumers.html) to aggregate the results and generate a general output.
+This framework provides the functionality to create a [TAP report](http://testanything.org/tap-version-13-specification.html) and its generated output is in TAP v13.
 
 The generated report could help to integrate the test units into a continuous integration system, like [Jenkins](https://wiki.jenkins-ci.org/display/JENKINS/TAP+Plugin).
 
-You can see the a report by executing the test suite Example, and then generate the report.
+You can use the tests suite Example to generate a report like this:
 
     db2 -tf Tests_DB2UNIT_EXAMPLE.sql
     db2 "CALL DB2UNIT.RUN_SUITE('DB2UNIT_EXAMPLE')"
@@ -15,7 +16,7 @@ There are two ways to create the TAP report:
  * By calling the stored procedure that generates the report and returns an opened cursor, with a user temporary table with the data (`DB2UNIT_x.TAP_REPORT` table).
  * By calling the shell script that calls the stored procedure and then creates a file with the content.
 
-Both methods
+Both methods are shown here:
 
     db2 -x "CALL DB2UNIT.CREATE_TAP_REPORT()"
 
@@ -64,11 +65,14 @@ After calling the report generator, you will get an output like this:
     ok 8 TEST_6
     ok 9 TEST_7
 
-You can test the generated output in the following site: http://instanttap.appspot.com/ If the output is valid, you can integrate your tests with a TAP consumer.
+You can test the generated output in the following site: http://instanttap.appspot.com/
+If the output is valid, you can integrate your tests with a TAP consumer.
 
 # v2. XML report
 
-The XML report allows to integrate db2unit into the tests phase of a software lifecycle building. Maven is a software with this characteristics, and db2unit generate an XML report that is compatible with the tests phase. Each test suite generates a XML report, and this will be integrated into a global test report.
+The XML report allows to integrate _db2unit_ into the tests phase of a software lifecycle building.
+Maven is a software with this characteristics, and _db2unit_ generate an XML report that is compatible with the tests phase.
+Each tests suite generates a XML report, and this will be integrated into a global test report.
 
 The structure of the XML schema is based on the documentation at http://llg.cubic.org/docs/junit/.
 
@@ -137,7 +141,8 @@ The structure of the XML schema is based on the documentation at http://llg.cubi
      </testsuite>
     </testsuites>
 
-Let's suppose you have compile the DB2UNIT_EXAMPLE test suite (included in the sources) into the database. You can generate the corresponding XML report like the following:
+Let's suppose you have compiled the DB2UNIT_EXAMPLE tests suite (included in the sources) into the database.
+You can generate the corresponding XML report like the following:
 
     db2 -tvf db2 -tvf src/examples/sql-pl/Tests_DB2UNIT_EXAMPLE.sql
     db2 "call db2unit.run_suite('DB2UNIT_EXAMPLE')"
@@ -183,4 +188,5 @@ Let's suppose you have compile the DB2UNIT_EXAMPLE test suite (included in the s
 </testsuite>
 ```
 
-**Note**: The XML document is not formated. It was modified to better expose how it works.
+**Note**: The produced XML document is not formatted.
+The previously shown was modified to better explain how it works.
