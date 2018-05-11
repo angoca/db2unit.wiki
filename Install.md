@@ -1,6 +1,6 @@
 These are the steps to retrieve the necessary files to install the framework in a database.
 
-## Prerequisites
+# Prerequisites
 
 These are the prerequisites to install db2unit in an existing Db2 database:
 
@@ -12,7 +12,7 @@ For more information, check this [section](Fun-stuff#db2-versions).
 * In addition, the user used to execute the installation has to have elevated privileges.
 If the user has not `DBADM` authority, you should review the section [Installation with restrictive rights](Install#installation-with-restrictive-rights).
 
-### log4db2 prerequisite
+## log4db2 prerequisite
 
 As said before, _log4db2_ is a prerequisite to install this framework.
 You can download the sources it from https://github.com/angoca/log4db2/releases/latest and then install them.
@@ -24,8 +24,9 @@ db2unit | Min log4db2 version | log4db2 version tested
 Version 1 (2014-10-13) | Version 1B (>= 2014-04-21) | 1RC
 Version 1B (2014-07-26) | Version 1B (>= 2014-04-21) | 1B, 1RC
 Version 1A (2014-05-11) | Version 1B (>= 2014-04-21) | 1B, 1RC
+Version 2 - v2 | ToDo | ToDo
 
-## Retrieve installation files (release)
+# Retrieve installation files (release)
 
 First, you need to retrieve a release that contains the files for the installation.
 These files are part of the sources, but they do not contain the tests, nor the examples.
@@ -49,7 +50,7 @@ The installer package contains the following files and directories:
 For ease in the documentation, we will use the installer without extension.
 However, depending on the platform you use, you will use the files with the appropriate extension.
 
-## Installing from release
+# Installing from release
 
 Before beginning with the installation, you need to establish a connection to the database where the framework is going to be installed.
 If you do not do that, an error will be raised indicating that there is not an established connection.
@@ -66,7 +67,7 @@ To ease this part, the _init_ script will set the value of this variable, and th
 **NOTE**: (v2) As part of the installation, in order to identify the environment, the `SQL_CCFLAGS` for conditional compilation are changed.
 If you have set them, they will have extra values after executing the installation.
 
-### UNIX like systems
+## UNIX like systems
 
 In the UNIX like systems, the scripts are written to use Bash.
 
@@ -80,14 +81,14 @@ This will 'source' the values and use the current connection.
 If Bash is not present, then each SQL file can be executed independently.
 (v2) Also, if you have AIX with only Korn shell, you can use the scripts with .ksh extension.
 
-### Windows terminal (CMD.exe - db2clp)
+## Windows terminal (CMD.exe - db2clp)
 
 _Unzip the file db2unit.zip_ with an appropriate tool.
 
     cd db2unit
     install.bat
 
-### Windows PowerShell
+## Windows PowerShell
 
 _Unzip the file db2unit.zip_ with an appropriate tool.
 
@@ -98,7 +99,7 @@ If an error about signing (`PSSecurityException`) appears, you need to deactivat
 
     Set-ExecutionPolicy unrestricted
 
-### CLPPlus
+## CLPPlus
 
 You do not need to use scripts, you just need to execute the SQL files directly.
 
@@ -113,7 +114,7 @@ You do not need to use scripts, you just need to execute the SQL files directly.
     @06-AssertNoMessage.sql
     @07-Version.sql
 
-Since version 2, the 07-Version.sql is replaced by the following two ones:
+(v2) Since version 2, the 07-Version.sql is replaced by the following two ones:
 
     @07-XMLReport.sql
     @08-Version.sql
@@ -127,7 +128,7 @@ If you have any problem, please visit the [FAQs](FAQs) section or put an [issue]
 You can also [install the framework from the sources](Install from sources), not from a published release.
 This method will allow to execute the tests, the examples, and to try the framework with older or more recent Db2 versions.
 
-### Error codes
+## Error codes
 
 Once the installation script has finished its execution, it returns an error code.
 This could be helpful if you need to integrate _db2unit_ with an installation chain.
@@ -137,11 +138,11 @@ The error codes are:
  * 1: There were errors during the installation.
  * 2: There is not an established connection to any database.
 
-## Reinstalling
+# Reinstalling
 
 If you want to reinstall the framework, you use the `reinstall` command.
 
-## Uninstalling
+# Uninstalling
 
 If you want to uninstall the framework you just call the `uninstall` command.
 
