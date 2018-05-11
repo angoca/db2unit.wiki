@@ -1,20 +1,36 @@
 # History
 
-The beginning of this project is associated with log4db2. I was developing that project that seems a simple one, just log an event; however, many conditions arose and the project became big. As a High School teacher just to say "God, save me from simple questions, that from difficult question I save myself". Well, in this case was almost a question: How can I log a message in Db2?
+The beginning of this project is associated with _log4db2_.
+I was developing that project that seems a simple one: just log an event in Db2; however, many conditions arose and the project became very big and complex.
+As a High School teacher just to say "God, save me from simple questions: from difficult question I save myself".
+Well, in this case, it was almost a simple question: How can I log a message in Db2?
 
-Once log4db2 was so big, I needed to tests the different components and that became a very hard process. I did it manually, by executing individually many tests and that became impossible to deal with. However, as part of this process I have developed many techniques to automate things in Db2. Then I say, there should be something on the Internet that does that with Db2. The first thing to appear was a project from Philip Nelson in SourceForge called db2unit with some of the features I needed. But that project was just an intention, the project did not exist, just the main page of a site and that is it. Also, during that research, I found many projects for other RDBMS, and nothing for Db2.
+Once _log4db2_ was big, I needed to test the different components and that became a very hard process.
+I used to to it manually, by executing individually many tests and that became impossible to deal with.
+However, as part of this process I have developed many techniques to automate things in Db2.
+Then I said, there should be something on the Internet that does that with Db2.
+The first thing to appear in the search results was a project from Philip Nelson in SourceForge called db2unit with some of the features I needed.
+But that project was just an intention, the project itself did not exist, just the main page of a website and that is it.
+Also, during that research, I found many projects for other RDBMS, but nothing for Db2.
 
-I decide to develop myself db2unit with the same structure of jUnit (I am a Java fan). The core was developed in three days, and I had something that could work and test my log4db2 project. I called the project db2unit because this is the right it should have, even if someone else have called a website with no project. At that moment, I had two Db2 project, and both of them became huge.
+I decided to develop _db2unit_ by myself with the same structure of jUnit (I am a Java fan).
+The core of the project was developed in three days, and I had something that could work and test my _log4db2_ project.
+I called the project _db2unit_ because this is the right name it should have, even if someone else had called a website with no project with the same name.
+At that moment, I had two Db2 project, and both of them became very complex.
 
-During the initial development, I wanted a cool logo, something related with Colombia, my country of origin. I wanted an animal in danger, to make it visible to the world; after looking at very different animals I chose the danta or tapir.
+During the initial development, I wanted a cool logo, something related with Colombia, my country of origin.
+I wanted an animal in extinsion danger, to make it visible to the world; after looking at very different animals I chose the danta or tapir.
 
-I wanted to make more visible this project, and I decided to write an article in DeveloperWorks. But for that, I needed a pair that check what I wrote, so I asked Helmut Tessarek (@tessus) to be my reviewer, and he gently was my pair in that article.
+Days later, I wanted to make more visible this project, and I decided to write an article in DeveloperWorks.
+But for that, I needed a pair that check what I wrote, so I asked Helmut Tessarek (@tessus) to be my reviewer, and he gently was my pair in that article.
 
-Once the project was running, I was contacted by Robert Mala (@dibdotdob) , a Db2 specialist that wanted to include XML assertions in the code. He has helped me a lot in this, and he has provided many other features in the code.
+Once the project was running, I was contacted by Robert Mala (@dibdotdob), a Db2 specialist that wanted to include XML assertions in the code.
+He has helped me a lot in this, and he has provided many other features in the code.
 
 # Self testing
 
-_db2unit_ is a testing framework, and the framework itself is tested with this tool. If you want to run the test, install the framework from the sources, execute the files: `Tests_TEST_DB2UNIT_ASSERTIONS.sql` and `Tests_TEST_DB2UNIT_EXECUTION.sql` against the database, and then just run the test suites:
+_db2unit_ is a testing framework, and the framework itself is tested with this tool.
+If you want to run the test, install the framework from the sources, execute the files: `Tests_TEST_DB2UNIT_ASSERTIONS.sql` and `Tests_TEST_DB2UNIT_EXECUTION.sql` against the database, and then just run the test suites:
 
     CALL DB2UNIT.RUN_SUITE('TEST_DB2UNIT_EXECUTION')
     CALL DB2UNIT.RUN_SUITE('TEST_DB2UNIT_ASSERTIONS')
@@ -25,11 +41,13 @@ For more information visit this page"
 
 # Continuous Integration
 
-The continuous integration of this framework works with Travis-CI. Each time a block of code is published, it will be tested and the results can be seen in the right column of this text (failing or passing.)
+The continuous integration of this framework works with Travis-CI.
+Each time a block of code is published, the whole project will be tested and the results can be seen in the right column of this text (if it is failing or passing.)
 
-You can see the output by looking the jobs at https://travis-ci.org/angoca/db2unit
+Also, you can see the output by looking the jobs at https://travis-ci.org/angoca/db2unit
 
-This is a great feature to ensure that the _db2unit_ code is self-tested and the tests work. This integration shows how this framework has been developed following the TDD (Test Driven Development) guidelines.
+This is a great feature to ensure that the _db2unit_ code is self-tested and its results are ok.
+This integration with Travis-CI shows how this framework has been developed following the TDD (Test Driven Development) guidelines.
 
 # Projects using _db2unit_
 
