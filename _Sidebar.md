@@ -16,8 +16,8 @@
   * [Custom assert](Custom-assert)
   * [Special tricks to install](Special-tricks-to-install)
 * Development
-  * [Change log](Change-log)
   * [Install from sources](Install-from-sources)
+  * [Change log](Change-log)
   * [DB2 Download link](DB2-Download-link)
 * Miscellaneous
   * [Fun stuff](Fun-stuff)
