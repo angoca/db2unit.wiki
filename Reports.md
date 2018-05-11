@@ -1,4 +1,4 @@
-# v2. TAP report
+# (v2) TAP report
 
 [TAP](http://testanything.org/) is a protocol to integrate tests executed in different programming language, and then generate the results in a single report.
 The frameworks that create reports are called [TAP Producers](http://testanything.org/producers.html), and these reports are used by [TAP Consumers](http://testanything.org/consumers.html) to aggregate the results and generate a general output.
@@ -68,7 +68,7 @@ After calling the report generator, you will get an output like this:
 You can test the generated output in the following site: http://instanttap.appspot.com/
 If the output is valid, you can integrate your tests with a TAP consumer.
 
-# v2. XML report
+# (v2) XML report
 
 The XML report allows to integrate _db2unit_ into the tests phase of a software lifecycle building.
 Maven is a software with this characteristics, and _db2unit_ generate an XML report that is compatible with the tests phase.
