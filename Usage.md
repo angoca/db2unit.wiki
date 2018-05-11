@@ -232,7 +232,7 @@ The suite should have been previously installed.
 The assertions are normally called in the context of a test suite.
 This means the `RUN_SUITE` procedure was called and the environment is prepared to run the assertions; however, some users could tests the assertions when developing the test cases.
 
-Since version 2, it is possible to execute directly the assertions outside the scope of a test suite.
+(v2) Since version 2, it is possible to execute directly the assertions outside the scope of a test suite.
 They will not fill a report about the execution but they will retrieve an answer in a temporary table.
 This allows to have an immediate value for each assertion and better prepare the test cases.
 
