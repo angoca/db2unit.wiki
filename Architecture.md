@@ -133,7 +133,7 @@ All objects are defined in the database. The following diagram explains how the 
     +----------------+           | * Message_Report |
                                  +------------------+
 
-The columns associated with tests and duration in the Execution table are part of version 2.
+(v2) The columns associated with tests and duration in the Execution table are part of version 2.
 
 There are other tables that are just to anchor the limits of the variables (`Max_Values`, `Max_String` and `Max_Signal`) and for the license.
 
