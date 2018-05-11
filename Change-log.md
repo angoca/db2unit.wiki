@@ -1,28 +1,39 @@
-## Version 2 ##
+# (v2) Version 2 #
 
-### Enhancements ###
+## Enhancements ##
 
-* One of the main changes in this release is the test case status.  When a test case is executing, the test passes across different states. In previous version, there were only three final states, but it did not take into account when the `before` or `beforeAll` cases were not correctly executed. In those version, the test cases were executed anyways. In this release the tests are not executed if these procedure do not finish correctly. In the case a test case is not executed, the final state is `unexecuted`. There are another states for the test cases. For more information, visit the [architecture section](Architecture).
+* One of the main changes in this release is the test case status.
+When a test case is executing, the test passes across different states.
+In previous version, there were only three final states, but it did not take into account when the `before` or `beforeAll` cases were not correctly executed.
+In previous versions, the test cases were executed anyways.
+In this release the tests are not executed if these procedure do not finish correctly.
+In the case a test case is not executed, the final state is `unexecuted`.
+There are another states for the test cases.
+For more information, visit the [architecture section](Architecture).
 * XML assertions (Developed by Robert Mala [@dibdotdob]).
 * The framework is a [TAP Producer](Reports#v2-tap-report) by generating an TAP v13 output.
-* The project has two public branches: master ans develop. In the master branch, the most recent release is available. In the new develop branch, the new developments are added here. This allows to have a stable branch ready to clone.
+* The project has two public branches: master ans develop. In the master branch, the most recent stable release is available.
+In the new develop branch, the new developments are added here.
+This allows to have a stable branch ready to clone.
 
 ## Documentation ##
 
-* The API includes the documentation for the new XML assertions. Also, the API includes the new administrative procedures including TAP report.
-* There is a new diagram that explain how a test suite change its state.
+* The API includes the documentation for the new XML assertions.
+Also, the API includes the new administrative procedures including TAP report.
+* There is a new diagram that explain how a tests suite change its state.
 * With the inclusion of test case states, there is a diagram that explain the transitions.
 * The ER diagrams were updated with the new table for test results and new fields.
-* The example reflects the new features.
+* The example provided reflects the new features.
 * There is a page for the different types of reports: TAP and XML.
-* The project has a logo, or mascot, which is a Danta (Tapir). There is a section dedicated to explain the reason of this wonderful animal as logo.
+* The project has a logo, a mascot, which is a Danta (Tapir).
+There is a section dedicated to explain the reason of this wonderful animal as logo.
 * The project has a new home page with the same structure as jUnit: https://angoca.github.io/db2unit/
 
-## Version 1 ##
+# (v1) Version 1 #
 
 These are the features that have been changed or added for the first stable release
 
-### Enhancements ###
+## Enhancements ##
 
  * The project has a logo and it is a Colombian Coffee mug. For more information click on the logo.
  * The installation can be done by a normal user or a privileged user. The DDLs were separated into different files in order to separate the duties (DBA objects, user objects). The corresponding process was described in the wiki (Issue [#61](https://github.com/angoca/db2unit/issues/61))
@@ -46,19 +57,19 @@ These are the features that have been changed or added for the first stable rele
  * Uninstall script now uses a dynamic schema which is not related to the current version.
  * Tests suite names were changed in order to use the shell scripts in the same way as log4db2 does.
 
-### Bugs ###
+## Bugs ##
 
  * The assertion to check the content of two tables was finally corrected, it uses the MINUS operator to determine the differences (Issue #55).
  * The seed to generate the random execution Id is independent in each connection. This assure a different ExecId when there are parallel executions (Issue #46).
  * There was a bug when executing a single test after a complete tests suite (Issue #64).
  * Autonomous execution generate errors in some cases. Those errors are captured and logged as part of the execution report.
 
-### Documentation ###
+## Documentation ##
 
  * The wiki was completely reviewed, including the "Install from sources" section (Issue #67).
  * There is a new section that describe how to insert a given order of tests in the database, in order to be reused (Issue #39).
 
-## Version 1 - Beta ##
+# Version 1 - Beta #
 
 These are the features added in this release.
 
@@ -91,6 +102,6 @@ These are the features added in this release.
    * Problem solved with schemas with less than 8 chars.
    * Message of locks were improved.
 
-## Version 1 - Alpha ##
+# Version 1 - Alpha #
 
 This version contains the first set of features. For this reason this section is empty.
