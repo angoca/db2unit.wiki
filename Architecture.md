@@ -1,43 +1,47 @@
-This architecture is based on the Wikipedia article about [xUnit](https://en.wikipedia.org/wiki/XUnit)
+The _db2unit_ architecture is based on the Wikipedia article about [xUnit](https://en.wikipedia.org/wiki/XUnit)
 
-## Test runner
+# Test runner
 
 In order to run the tests, it is necessary to call the `RUN_SUITE` procedure with the name of the test suite, and eventually with the name of the test you want to execute.
 
-    call db2unit.run_suite('MY_SUITE')
-    call db2unit.run_suite('MY_SUITE', 'TEST_MY_TEST')
+    call db2unit.run_suite('MY_SUITE');
+    call db2unit.run_suite('MY_SUITE', 'TEST_MY_TEST');
 
-## Test case
+# Test case
 
 The test cases are each of the stored procedure whose name starts by `TEST_` and does not have any IN/OUT arguments.
 
-## Test fixtures
+# Test fixtures
 
-The four stored procedures called `ONE_TIME_SETUP`, `SETUP`, `TEAR_DOWN` and `ONE_TIME_TEAR_DOWN`
+The four stored procedures called `ONE_TIME_SETUP`, `SETUP`, `TEAR_DOWN` and `ONE_TIME_TEAR_DOWN` that prepares the environment.
 
-## Tests suite
+# Tests suite
 
 A tests suite is a schema in Db2, and the test cases (stored procedures) are defined under it.
 
-## Test execution
+# Test execution
 
 The execution has the structure setup > test > tearDown. For more information, check the [source code](https://github.com/angoca/db2unit/blob/master/src/main/sql-pl/04-Body.sql#L684)
 
-## Test result formatter
+# Test result formatter
 
-The results are stored in a table called `REPORT_TESTS` under the schema of the Test Suite name. At the end of the execution, the report is presented to the user, however the report can be accessed later by querying the table. All executions are appended to this table, and the `ExecutionID` groups them by execution.
+The results are stored in a table called `REPORT_TESTS` under the schema of the Tests Suite name.
+At the end of the execution, the report is presented to the user; however, the report can be accessed later by querying the table.
+All executions are appended to this table, and the `ExecutionID` groups them by execution.
 
-## Assertions
+# Assertions
 
-The framework has a set of assertion for all data types that check if the predicates are true or false.
+The framework has a set of assertion for (almost) all data types.
+These assertions check if the predicates are true or false.
 
 For more information about the assertions, please check the [API section](https://github.com/angoca/db2unit/wiki/API).
 
-## Execution ID
+# Execution ID
 
-Each time a execution is done, an unique ID is assigned to that execution. This helps to reproduce the execution, if there are errors in a particular tests order.
+Each time an execution is done, an unique ID is assigned to that execution.
+This helps to reproduce the execution, if there are errors in a particular tests order.
 
-## Internal test suite status and lock
+# Internal test suite status and lock
 
 In addition to the xUnit architecture, this framework has an internal test suite status that allows to identify which component is executing. These status could appear in the reports.
 
@@ -54,27 +58,34 @@ In addition to the xUnit architecture, this framework has an internal test suite
 
 Also, in order to prevent concurrent executions of the same suite and generate invalid errors, a lock for each suite is activate at the suite execution, and released once it has finished. 
 
-## Sequence diagram
+# Sequence diagram
 
-This diagram shows the interactions of this framework. You, as user of this framework, should develop the _suite_ in order to test your _testedRoutine_:
+This diagram shows the interactions of this framework.
+You, as user of this framework, should develop the _suite_ in order to test your _testedRoutine_:
 
 ![db2unit-sequence-diagram](https://raw.githubusercontent.com/angoca/db2unit/master/doc/db2unit-Sequence-diagram.png)
 
 Diagram developed at https://www.websequencediagrams.com/#
 
-## v2. Test case states
+# (v2). Test case states
 
-When a test suite is executing, each test case passes across different status that describe what is happening. This is different to the test suite status. 
+When a test suite is executing, each test case passes across different status that describe what is happening.
+This is different to the test suite status. 
 
 ![db2unit-test-states](https://raw.githubusercontent.com/angoca/db2unit/master/doc/db2unit-Test-states.png)
 
-As you can see, the environment is set to `Unstarted` when the test has not been selected not started. When the execution starts, the status is changed to `Executing`. Depending on the execution result, it could have any of the final states: `Passed`, `Failed` or `Error`. If there is an internal error, the status passes to `Unknown` and this should be notified as an issue.
+As you can see, the environment is set to `Unstarted` when the test has not been selected not started.
+When the execution starts, the status is changed to `Executing`.
+Depending on the execution result, it could have any of the final states: `Passed`, `Failed` or `Error`.
+If there is an internal error, the status passes to `Unknown` and this should be notified as an issue.
 
-## Test case return status
+# Test case return status
 
-After executing an assertion, it return an error code (error level Windows) that describe the type of error in the assertion. This is useful when executing the assertion outside a test suite. The list of [return codes in the source code](https://github.com/angoca/db2unit/blob/master/src/main/sql-pl/05-Asserts.sql#L26).
+After executing an assertion, it return an error code (error level Windows) that describes the type of error in the assertion.
+This is useful when executing the assertion outside a test suite.
+The list of [return codes in the source code](https://github.com/angoca/db2unit/blob/master/src/main/sql-pl/05-Asserts.sql#L26).
 
-## ER diagram
+# ER diagram
 
 All objects are defined in the database. The following diagram explains how the objects are distributed:
 
@@ -126,25 +137,37 @@ The columns associated with tests and duration in the Execution table are part o
 
 There are other tables that are just to anchor the limits of the variables (`Max_Values`, `Max_String` and `Max_Signal`) and for the license.
 
-The `Report_Test` table exists in the schema of each suite. It means that there are as much as `Report_Test` tables as executed suites. There is also one in the installation schema, but it is just the skeleton for the others.
+The `Report_Test` table exists in the schema of each suite.
+It means that there are as much as `Report_Test` tables as executed suites.
+There is also one of these in the installation schema, but it is just the skeleton for the others.
 
-###  Description
+##  Description
 
 This is the description for each table:
 
  * EXECUTION
-   * This table contains the generated IDs for each execution. Each time `RUN_SUITE` is called, a new GENERATED_ID will be written in this table. If the execution fails, the GENERATED_ID will be saved in the table
+   * This table contains the generated IDs for each execution.
+Each time `RUN_SUITE` is called, a new GENERATED_ID will be written in this table.
+If the execution fails, the GENERATED_ID will be saved in the table
  * EXECUTION_REPORT
-   * This table contains the messages generated during an execution. This table is not in 3rd normal form, there is data redundancy. This table has this structure because it is considered as a log, and provide an easy way to see the reports.
+   * This table contains the messages generated during an execution.
+This table is not in 3rd normal form, there is data redundancy.
+This table has this structure because it is considered as a log, and provide an easy way to see the reports.
  * SUITE
-   * Contains the names of the registered suites. This does not ensures the associated schema exist in the database, just that a test suite was registered or it has been already executed.
+   * Contains the names of the registered suites.
+This does not ensure the associated schema exist in the database, just that a test suite was registered or it has been already executed.
  * SUITE_LOCK
-   * This table contains the locks of the test suites currently being executed. During the execution of a test suite, a lock is put in this table. When the execution finishes, the lock is release (the row is deleted). If the execution is aborted (Ctrl+c) the lock should be removed manually.
+   * This table contains the locks of the test suites currently being executed.
+During the execution of a test suite, a lock is put in this table.
+When the execution finishes, the lock is release (the row is deleted).
+If the execution is aborted (Ctrl+c) the lock should be removed manually.
  * SUITE_EXECUTION
-   * This table contains the execution of test suites. (In version 2) This table contains the results of the execution, with the quantity of tests executed and the quantity in each state.
+   * This table contains the execution of test suites.
+(v2) This table contains the results of the execution, with the quantity of tests executed and the quantity in each state.
  * SORT
-   * Order of the test for each execution. This is generated at then beginning of each execution, and this help to reproduce a random execution.
+   * Order of the test for each execution.
+This is generated at then beginning of each execution, and this help to reproduce a random execution.
  * REPORT_TEST
    * Output of the executed tests. This table is not in 3rd normal form, and it has redundancy; however, its objective is to provide an easy way to see the messages from an execution.
- * RESULT_TEST (V. 2)
+ * (v2) RESULT_TEST
    * Contains the result of the execution of each test.
