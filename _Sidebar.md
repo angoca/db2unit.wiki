@@ -7,6 +7,7 @@
   * [Install](Install)
   * [Usage](Usage)
   * [Examples](Examples)
+  * [Architecture](Architecture)
   * [API](API)
   * **[Cheat-sheet](https://github.com/angoca/db2unit/raw/develop/doc/db2unit-Cheat-Sheet.pdf)**
   * [Reports](Reports)
@@ -15,7 +16,6 @@
   * [Custom assert](Custom-assert)
   * [Special tricks to install](Special-tricks-to-install)
 * Development
-  * [Architecture](Architecture)
   * [Change log](Change-log)
   * [Install from sources](Install-from-sources)
   * [DB2 Download link](DB2-Download-link)
