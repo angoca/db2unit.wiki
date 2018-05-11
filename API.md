@@ -113,9 +113,9 @@ Signature | Description
 `ASSERT_TABLE_NON_EMPTY (`<br/>`SCHEMA VARCHAR(128),`<br/>`TABLE_NAME VARCHAR(128))` | Checks if the given table is not empty.
 `ASSERT_TABLE_NON_EMPTY (`<br/>`MESSAGE VARCHAR(256),`<br/>`SCHEMA VARCHAR(128),`<br/>`TABLE_NAME VARCHAR(128))` | Checks if the given table is not empty, providing a message to the test.
 
-## XML
+## (v2) XML
 
-Since version 2.
+These assertions were introduced since version 2.
 
 Depending on the Db2 version, the XML documents could be referenced as CLOB (v10 and previous version) or like XML directly (most recent versions).
 
@@ -142,27 +142,28 @@ V means _db2unit_ version.
 
 Signature | T | V | Description
 ----------|------|---|------------
-`CLEAN()` | P | 1 | Cleans the environment. This procedure sets to null the sessions variables used by the framework.
-`CLEAN_LAST_EXEC()` | P | 2 | Cleans the values of the last execution. This is mainly used to test the framework itself (self-testing).
-`CLEAN_TEST_RESULT()` | P | 1 | Cleans some environment variables. This procedure is used for self-testing of _db2unit_.
-`CREATE_TAP_REPORT()` | P | 2 | Creates a TAP report. The output is generated in TAP v13.
-`EXPORT_TESTS_LIST()` | P | 1 | For UNIX/Linux/Mac OS X: Generates a file that contains the commands to execute all test suites registered in the database. This is useful to integrate the framework with an external tool.
-`GET_CURRENT_EXEC_ID()` | F | 2 | Retrieves the ID of the current tests suite execution. This is mainly used to test the framework itself (self-testing).
-`GET_CURRENT_TEST_SUITE_NAME()` | F | 2 | Retrieves the tests suite name of the current execution. This is mainly used to test the framework itself (self-testing).
-`GET_LAST_EXEC_ID()` | F | 1 | Retrieves the ID of the last tests suite execution. If there has not been executed any tests suite in the current session, this will return null. This is mainly used to test the framework itself (self-testing).
-`GET_LAST_TEST_SUITE_NAME()` | F | 2 | Retrieves the test suite name of the most recent execution. This is mainly used to test the framework itself (self-testing).
-`GET_LAST_EXECUTION_ORDER()` | P | 2 | Returns a result set with the order of the tests of the most recent execution in the current session.
-`LICENSE()` | P | 1 | Returns a result set with the license of this framework.
-`RANDOM_SORT(RANDOM BOOLEAN)` | P | 1 | Changes the configuration of the current session to execute the tests of the tests suites in random order or not.
-`REGISTER_SUITE(SCHEMA_NAME VARCHAR(128))` | P | 1 | Registers the name of a tests suite in the table of test suites. This is useful when configuring an environment, and all tests suites will be executed. This procedure does not execute the test suite.
-`RELEASE_LOCK(SCHEMA_NAME VARCHAR(128))` | P | 1 | Release the lock associated with the test suite name given if exist. When a tests suite is executed, a lock is created during the execution to prevent concurrent executions. If the execution did not finish correctly, the lock is kept in the database. This procedure release this lock.
-`RELEASE_LOCKS()` | P | 1 | Release all locks from the database. This is useful when the database was stopped, or several connections were forced.
-`REPORT_RECENT_EXECUTIONS()` | P | 2 | Returns a result set of the most recent execution for all test `RESET_TABLES()` | P | 1 | Delete the values from all tables of the framework. This brings the installation as when it was installed. All executions, alls test suites are deleted.
-`RUN_SUITE(SCHEMA_NAME VARCHAR(128), PREV_EXEC_ID INT, TEST_NAME VARCHAR(128))` | P | 1 | Main procedure of this project. The schema_name is the tests suite. The `prev_exec_id` is the ID of a previous execution that execute the suite in the same random order; if this is null, the order will be randomized again. `Test_name` is the name of the test that is going to be executed; if null, all tests of the given suite are executed. This procedure registers the tests suites in the tests suites table.
-`RUN_SUITE(SCHEMA_NAME VARCHAR(128), PREV_EXEC_ID INT)` | P | 1 | A wrapper of the previous procedure.
-`SET_AUTONOMOUS(AUTONOMOUS BOOLEAN)` | P | 1 | Changes the configuration of the current session to execute the tests suites in autonomous mode or not.
+`CLEAN()` | P | v1 | Cleans the environment. This procedure sets to null the sessions variables used by the framework.
+`CLEAN_LAST_EXEC()` | P | v2 | Cleans the values of the last execution. This is mainly used to test the framework itself (self-testing).
+`CLEAN_TEST_RESULT()` | P | v1 | Cleans some environment variables. This procedure is used for self-testing of _db2unit_.
+`CREATE_TAP_REPORT()` | P | v2 | Creates a TAP report. The output is generated in TAP v13.
+`EXPORT_TESTS_LIST()` | P | v1 | For UNIX/Linux/Mac OS X: Generates a file that contains the commands to execute all test suites registered in the database. This is useful to integrate the framework with an external tool.
+`GET_CURRENT_EXEC_ID()` | F | v2 | Retrieves the ID of the current tests suite execution. This is mainly used to test the framework itself (self-testing).
+`GET_CURRENT_TEST_SUITE_NAME()` | F | v2 | Retrieves the tests suite name of the current execution. This is mainly used to test the framework itself (self-testing).
+`GET_LAST_EXEC_ID()` | F | v1 | Retrieves the ID of the last tests suite execution. If there has not been executed any tests suite in the current session, this will return null. This is mainly used to test the framework itself (self-testing).
+`GET_LAST_TEST_SUITE_NAME()` | F | v2 | Retrieves the test suite name of the most recent execution. This is mainly used to test the framework itself (self-testing).
+`GET_LAST_EXECUTION_ORDER()` | P | v2 | Returns a result set with the order of the tests of the most recent execution in the current session.
+`LICENSE()` | P | v1 | Returns a result set with the license of this framework.
+`RANDOM_SORT(RANDOM BOOLEAN)` | P | v1 | Changes the configuration of the current session to execute the tests of the tests suites in random order or not.
+`REGISTER_SUITE(SCHEMA_NAME VARCHAR(128))` | P | v1 | Registers the name of a tests suite in the table of test suites. This is useful when configuring an environment, and all tests suites will be executed. This procedure does not execute the test suite.
+`RELEASE_LOCK(SCHEMA_NAME VARCHAR(128))` | P | v1 | Release the lock associated with the test suite name given if exist. When a tests suite is executed, a lock is created during the execution to prevent concurrent executions. If the execution did not finish correctly, the lock is kept in the database. This procedure release this lock.
+`RELEASE_LOCKS()` | P | v1 | Release all locks from the database. This is useful when the database was stopped, or several connections were forced.
+`REPORT_RECENT_EXECUTIONS()` | P | v2 | Returns a result set of the most recent execution for all test
+`RESET_TABLES()` | P | v1 | Delete the values from all tables of the framework. This brings the installation as when it was installed. All executions, alls test suites are deleted.
+`RUN_SUITE(SCHEMA_NAME VARCHAR(128), PREV_EXEC_ID INT, TEST_NAME VARCHAR(128))` | P | v1 | Main procedure of this project. The schema_name is the tests suite. The `prev_exec_id` is the ID of a previous execution that execute the suite in the same random order; if this is null, the order will be randomized again. `Test_name` is the name of the test that is going to be executed; if null, all tests of the given suite are executed. This procedure registers the tests suites in the tests suites table.
+`RUN_SUITE(SCHEMA_NAME VARCHAR(128), PREV_EXEC_ID INT)` | P | v1 | A wrapper of the previous procedure.
+`SET_AUTONOMOUS(AUTONOMOUS BOOLEAN)` | P | v1 | Changes the configuration of the current session to execute the tests suites in autonomous mode or not.
 
-## RUN_SUITE description
+# RUN_SUITE description
 
 This is the main procedure of this framework.
 It can be called in four ways
