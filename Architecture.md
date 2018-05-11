@@ -67,7 +67,7 @@ You, as user of this framework, should develop the _suite_ in order to test your
 
 Diagram developed at https://www.websequencediagrams.com/#
 
-# (v2). Test case states
+# (v2) Test case states
 
 When a test suite is executing, each test case passes across different status that describe what is happening.
 This is different to the test suite status. 
