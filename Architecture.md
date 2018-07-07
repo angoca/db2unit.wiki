@@ -9,11 +9,11 @@ In order to run the tests, it is necessary to call the `RUN_SUITE` procedure wit
 
 # Test case
 
-The test cases are each of the stored procedure whose name starts by `TEST_` and does not have any IN/OUT arguments.
+The test cases are each of the stored procedure whose name starts by `TEST_` and does not have any IN/OUT/INOUT arguments.
 
 # Test fixtures
 
-The four stored procedures called `ONE_TIME_SETUP`, `SETUP`, `TEAR_DOWN` and `ONE_TIME_TEAR_DOWN` that prepares the environment.
+The four stored procedures called `ONE_TIME_SETUP`, `SETUP`, `TEAR_DOWN` and `ONE_TIME_TEAR_DOWN` that prepares or cleans the environment.
 
 # Tests suite
 
