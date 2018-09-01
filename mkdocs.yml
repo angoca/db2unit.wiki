@@ -1,4 +1,8 @@
 site_name: db2unit documentation
+repo_url: https://github.com/angoca/db2unit.wiki.git
+repo_name: GitHub
+site_author: Andres Gomez Casanova
+copyright: This documentation is licensed under the terms of the GNU Free Documentation License v1.3.
 docs_dir: docs/
 pages:
 - Home: Home.md
@@ -8,6 +12,7 @@ pages:
   - Examples: Examples.md
   - Architecture: Architecture.md
   - API: API.md
+  - Cheat-sheet: https://github.com/angoca/db2unit/raw/develop/doc/db2unit-Cheat-Sheet.pdf
   - Reports: Reports.md
   - FAQs: FAQs.md
   - Error codes: Error-codes.md
@@ -20,4 +25,3 @@ pages:
 - Miscellaneous:
   - Fun stuff: Fun-stuff.md
   - Logo: Logo.md
-google_analytics: 
