@@ -1,4 +1,5 @@
 site_name: db2unit documentation
+docs_dir: docs/
 pages:
 - Home: Home.md
 - How to use:
@@ -19,3 +20,4 @@ pages:
 - Miscellaneous:
   - Fun stuff: Fun-stuff.md
   - Logo: Logo.md
+google_analytics: 
