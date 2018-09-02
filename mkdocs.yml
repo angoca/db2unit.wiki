@@ -1,0 +1,22 @@
+site_name: db2unit
+theme_dir: /home/docs/checkouts/readthedocs.org/readthedocs/templates/mkdocs/readthedocs
+nav:
+- Home: Home.md
+- How to use:
+  - Install: Install.md 
+  - Usage: Usage.md
+  - Examples: Examples.md
+  - Architecture: Architecture.md
+  - API: API.md
+  - Reports: Reports.md
+  - FAQs: FAQs.md
+  - Error codes: Error-codes.md
+  - Custom assert: Custom-assert.md
+  - Special tricks to install: Special-tricks-to-install.md
+- Development:
+  - Install from sources: Install-from-sources.md
+  - Change log: Change-log.md
+  - DB2 Download link: DB2-Download-link.md
+- Miscellaneous:
+  - Fun stuff: Fun-stuff.md
+  - Logo: Logo.md
