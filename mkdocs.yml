@@ -1,5 +1,6 @@
 site_name: db2unit
 theme_dir: /home/docs/checkouts/readthedocs.org/readthedocs/templates/mkdocs/readthedocs
+
 nav:
 - How to use:
     - Install: Install.md 
@@ -20,4 +21,3 @@ nav:
     - Fun stuff: Fun-stuff.md
     - Logo: Logo.md
 
-#theme: readthedocs
