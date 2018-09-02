@@ -1,8 +1,3 @@
-site_name: db2unit documentation
-repo_url: https://github.com/angoca/db2unit.wiki.git
-repo_name: GitHub
-site_author: Andres Gomez Casanova
-copyright: This documentation is licensed under the terms of the GNU Free Documentation License v1.3.
 docs_dir: docs/
 pages:
 - Home: Home.md
