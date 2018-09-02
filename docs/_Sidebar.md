@@ -27,7 +27,7 @@ Develop branch [![Build Status](https://travis-ci.org/angoca/db2unit.svg?branch=
 
 Master branch [![Build Status](https://travis-ci.org/angoca/db2unit.svg?branch=master)](https://travis-ci.org/angoca/db2unit)
 
-Documentation readTheDocs [![Documentation Status](https://readthedocs.org/projects/db2unit/badge/?version=latest)](https://db2unit.readthedocs.io/en/latest/?badge=latest)
+[![Documentation Status](https://readthedocs.org/projects/db2unit/badge/?version=latest)](https://db2unit.readthedocs.io/en/latest/?badge=latest)
 
 [![Average time to resolve an issue](http://isitmaintained.com/badge/resolution/angoca/db2unit.svg)](http://isitmaintained.com/project/angoca/db2unit "Average time to resolve an issue")
 
