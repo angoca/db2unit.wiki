@@ -126,6 +126,7 @@ Test frameworks for others DBs:
 List of unit test frameworks:
 
 * http://everything.explained.today/List_of_unit_testing_frameworks/
+* http://wiki.c2.com/?TestingFramework
 
 More useful information:
 
