@@ -123,6 +123,10 @@ Test frameworks for others DBs:
 * http://testanything.org/
   * http://en.wikipedia.org/wiki/Test_Anything_Protocol
 
+List of unit test frameworks:
+
+* http://everything.explained.today/List_of_unit_testing_frameworks/
+
 More useful information:
 
 * https://www.simple-talk.com/sql/database-delivery/database-lifecycle-management-for-etl-systems/ - This is an article that promotes the use of xUnit projects for databases when writing ETLs.
