@@ -103,7 +103,13 @@ When you want to create a tests suite defined in a script, your file will have a
     -- Tests <<<
     CREATE OR REPLACE PROCEDURE TEST_my_first_test()
      BEGIN
-      ...
+      DECLARE EXPECTED VARCHAR(32);
+      DECLARE ACTUAL VARCHAR(32);
+
+      SET EXPECTED = 'MyValue';
+      -- Your code that fills the actual value.
+      SET ACTUAL = 'My' || 'Value';
+
       -- Your code using the test functions.
       CALL DB2UNIT.ASSERT_STRING_EQUALS('Message for the assertion', EXPECTED, ACTUAL);
      END @
