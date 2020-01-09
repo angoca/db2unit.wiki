@@ -33,7 +33,7 @@ For example, for the test suite `DB2INST1`, you execute:
 This will run all tests defined in the `DB2INST1` schema.
 
 In contrast, if you want to execute just one test of a given suite, you need to specify the name of your test.
-Let's suppose you have a test called `TEST_MY_FIRST_TEST` in the same schema as the previous example `DB2UNIT`:
+Let's suppose you have a test called `TEST_MY_FIRST_TEST` in the same schema of the previous example, `DB2INST1`:
 
     CALL DB2UNIT.RUN_SUITE('DB2INST1', TEST_NAME => 'TEST_MY_FIRST_TEST');
 
@@ -43,7 +43,7 @@ Instead, if your tests suite is called 'MY_TESTS', you can call it by 'My_Tests'
 _db2unit_ will change the case to capitals if it does not find a schema with the given case.
 The same happens for the name of the tests (procedures).
 
-The results will be generated in a table called REPORT_TESTS in the given schema (For the previous example, it will be generated under `DB2INST`.)
+The results will be generated in a table called REPORT_TESTS in the given schema (For the previous example, it will be generated under `DB2INST1`.)
 It means you should have the `CREATE_IN` privilege on the given schema.
 
 If you execute `RUN_SUITE` without any parameter or with null, you will execute the tests suite of the current schema.
