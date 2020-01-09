@@ -61,6 +61,7 @@ There are not too many open source projects for Db2, and that is the reason this
 
 This is the list of Db2 versions where the framework has been used / tested:
 
+ * Db2 10.5 FP 5 on RedHat 7.5
  * Db2 10.5 FP 5 on Ubuntu 12.04
  * Db2 10.5 FP 4 Cancun on Ubuntu 14.04
  * Db2 10.5 FP 1 on Windows 7
