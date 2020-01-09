@@ -47,8 +47,9 @@ The results will be generated in a table called REPORT_TESTS in the given schema
 It means you should have the `CREATE_IN` privilege on the given schema.
 
 If you execute `RUN_SUITE` without any parameter or with null, you will execute the tests suite of the current schema.
-The following three are equivalent:
+The following calls are equivalent:
 
+    CALL DB2UNIT.RUN_SUITE
     CALL DB2UNIT.RUN_SUITE();
     CALL DB2UNIT.RUN_SUITE(NULL);
     CALL DB2UNIT.RUN_SUITE(CURRENT SCHEMA);
@@ -135,7 +136,7 @@ To better understand this, please take a look at the next example:
     SET ACTUAL = MOD(5, 2)
     CALL DB2UNIT.ASSERT_INT_EQUALS(EXPECTED, ACTUAL);
 
-In the bad call, an operation is part of the stored procedure call. But if the operation raise an error or invalid value, it will be more difficult to catch the issue. For this reason, it is recommeded to pass just the value.
+In the bad call, an operation is part of the stored procedure call. But if the operation raise an error or invalid value, it will be more difficult to catch the issue. For this reason, it is recommended to pass just the value.
 
 In some cases, tests do not call any assertion, because the test's objective is to check the normal execution.
 However, in these cases, an uncontrolled exception could raise, and it is helpful to provide a message about the kind of execution (The meaning of a normal execution):
@@ -147,6 +148,39 @@ However, in these cases, an uncontrolled exception could raise, and it is helpfu
 Once the execution of a suite is finished, it shows two result sets.
 Once is for the specific execution (table `mySchema.REPORT_TESTS`) and the other is general for all suites (table `DB2UNIT_x.EXECUTION_REPORTS`).
 This output is truncated in order to fit in the screen.
+
+    Result set 1
+    --------------
+    
+    TEST             FINAL_STATE MICROSECONDS MESSAGE                                                         
+    ---------------- ----------- ------------ ----------------------------------------------------------------
+    Before Suite     -                      - Starting execution                                              
+    TEST_MY_SECOND_T Passed             38445 Executing TEST_MY_SECOND_TEST                                   
+    TEST_MY_TEST     Passed            123608 Executing TEST_MY_TEST                                          
+    TEST_MY_FIRST_TE Passed            150845 Executing TEST_MY_FIRST_TEST                                    
+    After Suite      -                      - Finishing execution                                             
+                     -                      - 3 tests were executed                                           
+                     -                      - 3 tests passed                                                  
+                     -                      - 0 tests failed                                                  
+                     -                      - 0 tests with errors                                             
+
+    9 record(s) selected.
+
+    
+    Result set 2
+    --------------
+
+    TIME     EXECUTION_ID STATUS                MESSAGE                                                       
+    -------- ------------ --------------------- --------------------------------------------------------------
+    23:45:54        47221 Initialization        db2unit is licensed under the terms of the GPL v3             
+    23:45:54        47221 Initialization        Execution of DB2INST1 with ID 47221                             
+    23:45:54        47221 Prepare Report        The reports table already exist: DB2INST1.REPORT_TESTS          
+    23:45:56        47221 Calculating time      Total execution time is: 2 seconds                            
+
+    4 record(s) selected.
+
+    Return Status = 0
+
 If you want to see the complete output, you can query these tables directly
 
  * `mySchema.REPORT_TESTS`.
