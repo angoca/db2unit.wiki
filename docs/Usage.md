@@ -8,7 +8,7 @@ You need to know the following basic concepts to understand how _db2unit_ works.
 
 # Test definition
 
-Each test is defined in a stored procedure without parameters and the name must start with the prefix `TEST_` (The four letters for the word "test" are in capitals, followed by an underscore).
+Each test is defined in a stored procedure without parameters and the name of this stored procedure must start with the prefix `TEST_` (The four letters for the word "test" are in capitals, followed by an underscore).
 For example:
 
     TEST_CHECK_RATE()
