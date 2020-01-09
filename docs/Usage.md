@@ -153,16 +153,16 @@ This output is truncated in order to fit in the screen.
     --------------
     
     TEST             FINAL_STATE MICROSECONDS MESSAGE                                                         
-    ---------------- ----------- ------------ ----------------------------------------------------------------
-    Before Suite     -                      - Starting execution                                              
-    TEST_MY_SECOND_T Passed             38445 Executing TEST_MY_SECOND_TEST                                   
-    TEST_MY_TEST     Passed            123608 Executing TEST_MY_TEST                                          
-    TEST_MY_FIRST_TE Passed            150845 Executing TEST_MY_FIRST_TEST                                    
-    After Suite      -                      - Finishing execution                                             
-                     -                      - 3 tests were executed                                           
-                     -                      - 3 tests passed                                                  
-                     -                      - 0 tests failed                                                  
-                     -                      - 0 tests with errors                                             
+    ---------------- ----------- ------------ ------------------------------
+    Before Suite     -                      - Starting execution            
+    TEST_MY_SECOND_T Passed             38445 Executing TEST_MY_SECOND_TEST 
+    TEST_MY_TEST     Passed            123608 Executing TEST_MY_TEST        
+    TEST_MY_FIRST_TE Passed            150845 Executing TEST_MY_FIRST_TEST  
+    After Suite      -                      - Finishing execution           
+                     -                      - 3 tests were executed         
+                     -                      - 3 tests passed                
+                     -                      - 0 tests failed                
+                     -                      - 0 tests with errors           
 
     9 record(s) selected.
 
@@ -170,12 +170,12 @@ This output is truncated in order to fit in the screen.
     Result set 2
     --------------
 
-    TIME     EXECUTION_ID STATUS                MESSAGE                                                       
-    -------- ------------ --------------------- --------------------------------------------------------------
-    23:45:54        47221 Initialization        db2unit is licensed under the terms of the GPL v3             
-    23:45:54        47221 Initialization        Execution of DB2INST1 with ID 47221                             
-    23:45:54        47221 Prepare Report        The reports table already exist: DB2INST1.REPORT_TESTS          
-    23:45:56        47221 Calculating time      Total execution time is: 2 seconds                            
+    TIME     EXECUTION_ID STATUS                MESSAGE                                               
+    -------- ------------ --------------------- ------------------------------------------------------
+    23:45:54        47221 Initialization        db2unit is licensed under the terms of the GPL v3     
+    23:45:54        47221 Initialization        Execution of DB2INST1 with ID 47221                   
+    23:45:54        47221 Prepare Report        The reports table already exist: DB2INST1.REPORT_TESTS
+    23:45:56        47221 Calculating time      Total execution time is: 2 seconds                    
 
     4 record(s) selected.
 
