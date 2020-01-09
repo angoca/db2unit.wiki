@@ -1,4 +1,4 @@
-You can run the included example that has different types of tests with different generated messages.
+You can run the included examples that has different types of tests with different generated messages.
 
 First, you need to install the example in the database.
 The files that are part of the example are included in the sources in the next directory:
