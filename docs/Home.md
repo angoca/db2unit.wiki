@@ -14,6 +14,10 @@ _db2unit_ could be considered as a jUnit porting to Db2 SQL PL.
  * xUnit
     https://en.wikipedia.org/wiki/XUnit
 
+If you are looking for how to install this framework, please visit the [install](install) section.
+Or if you want to know how to getting started with this framework you can visit the [usage](usage) section plus the [API](api) section.
+Finally, if you want to see the functional code workin, please visit the [examples](examples) section.
+
 The licenses of this project are:
 
  * Source code: [GNU General Public License v3.0](https://www.gnu.org/licenses/gpl-3.0.en.html).
