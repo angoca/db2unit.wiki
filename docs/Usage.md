@@ -58,7 +58,7 @@ The following three are equivalent:
 Each time a call to `RUN_SUITE` is executed, a unique ID is associated with that execution.
 This allows to identify every single execution.
 Eventually, you will face cases where a particular order of tests generate errors when normally the tests suite is working.
-For theses cases, you can execute the tests in the same order that produce the error by providing the ID of the execution that generated the errors.
+For these cases, you can execute the tests in the same order that produce the error by providing the ID of the execution that generated the errors.
 
     CALL DB2UNIT.RUN_SUITE('DB2INST1', 12345);
 
