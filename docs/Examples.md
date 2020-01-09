@@ -1,8 +1,10 @@
 You can run the included examples that has different types of tests with different generated messages.
 
 First, you need to install the example in the database.
-The files that are part of the example are included in the sources in the next directory:
-https://github.com/angoca/db2unit/blob/master/src/examples/sql-pl. (v2) Three files are part of the example.
+The files that are part of the examples are included in the sources in the next directory:
+https://github.com/angoca/db2unit/blob/master/src/examples/sql-pl. (v2) Three files are part of the examples.
+
+(v1)
 
     cd examples
     cd sql-pl
@@ -10,6 +12,9 @@ https://github.com/angoca/db2unit/blob/master/src/examples/sql-pl. (v2) Three fi
 
 (v2)
 
+    cd examples
+    cd sql-pl
+    db2 -tf Tests_DB2UNIT_EXAMPLE.sql
     db2 -tf Tests_DB2UNIT_EXAMPLE_FAIL.sql
     db2 -tf Tests_DB2UNIT_EXAMPLE_FAIL_ALL.sql
 
