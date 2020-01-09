@@ -119,6 +119,20 @@ You do not need to use scripts, you just need to execute the SQL files directly.
     @07-XMLReport.sql
     @08-Version.sql
 
+Thus, the complete instruction is:
+
+    cd db2unit
+    cd sql-pl
+    clpplus -nw username@localhost/db2unit
+    @01-ObjectsAdmin.sql
+    @02-Objects.sql
+    @03-Headers.sql
+    @04-Body.sql
+    @05-Asserts.sql
+    @06-AssertNoMessage.sql
+    @07-XMLReport.sql
+    @08-Version.sql
+
 After the execution of the install scripts, all statements should have been successful.
 
 If you have any problem, please visit the [FAQs](FAQs) section or put an [issue](https://github.com/angoca/db2unit/issues).
