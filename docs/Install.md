@@ -139,7 +139,7 @@ If you have any problem, please visit the [FAQs](FAQs) section or put an [issue]
 
 ---
 
-You can also [install the framework from the sources](Install from sources), not from a published release.
+You can also [install the framework from the sources](Install-from-sources), not from a published release.
 This method will allow to execute the tests, the examples, and to try the framework with older or more recent Db2 versions.
 
 ## Error codes
