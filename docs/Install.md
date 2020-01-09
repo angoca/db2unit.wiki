@@ -48,7 +48,7 @@ The installer package contains the following files and directories:
 * sql-pl - A directory with the DDL / DML to create the framework in the database (source code).
 
 For ease in the documentation, we will use the installer without extension.
-However, depending on the platform you use, you will use the files with the appropriate extension.
+However, depending on the platform you use, you will need the files with the appropriate extension.
 
 # Installing from release
 
