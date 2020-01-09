@@ -33,14 +33,14 @@ These files are part of the sources, but they do not contain the tests, nor the 
 
 For the most recent release, it is published at: https://github.com/angoca/db2unit/releases/latest
 
-You could choose the latest release to download or a previous version.
+You could choose the latest release or a previous version to download.
 Once it is on your computer, remember where it was downloaded in order to extract it or to copy to a server.
 
 The installer package contains the following files and directories:
 
 * README.txt - Description of this framework.
 * LICENSE.txt - Licenses.
-* _files_ - Set of files for the UNIX-like OS family (Linux, AIX, HP-UX, Solaris, MAC OSX) (Bash required).
+* _files_ - Without extension - Set of files for the UNIX-like OS family (Linux, AIX) (Bash required).
 * _files_.bat - Set of files for the Windows OS family to be run in terminal (CMD.exe).
 * _files_.ksh - (v2) Set of files mainly for AIX with only Korn.
 * _files_.ps1 - Set of files for PowerShell in Windows OS.
