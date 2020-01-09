@@ -114,11 +114,7 @@ You do not need to use scripts, you just need to execute the SQL files directly.
     @06-AssertNoMessage.sql
     @07-Version.sql
 
-(v2) Since version 2, the 07-Version.sql is replaced by the following two ones:
-
-    @07-XMLReport.sql
-    @08-Version.sql
-
+(v2) Since version 2, the 07-Version.sql is replaced by the following two ones: 07-XMLReport.sql and 08-Version.sql.
 Thus, the complete instruction is:
 
     cd db2unit
