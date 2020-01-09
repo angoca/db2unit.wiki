@@ -1,8 +1,8 @@
-The _db2unit_ architecture is based on the Wikipedia article about [xUnit](https://en.wikipedia.org/wiki/XUnit)
+The _db2unit_ architecture is based on the [xUnit](https://en.wikipedia.org/wiki/XUnit) architecture which is described in the Wikipedia article about that topic.
 
 # Test runner
 
-In order to run the tests, it is necessary to call the `RUN_SUITE` procedure with the name of the test suite, and eventually with the name of the test you want to execute.
+In order to run the tests, it is necessary to call the `RUN_SUITE` procedure with the name of the tests suite, and eventually with the name of the test you want to execute.
 
     call db2unit.run_suite('MY_SUITE');
     call db2unit.run_suite('MY_SUITE', 'TEST_MY_TEST');
@@ -21,13 +21,13 @@ A tests suite is a schema in Db2, and the test cases (stored procedures) are def
 
 # Test execution
 
-The execution of each test has this structure: setup > test > tearDown. For more information, check the [source code](https://github.com/angoca/db2unit/blob/master/src/main/sql-pl/04-Body.sql#L684)
+The execution of each test has this structure: setup > test > tearDown. For more information, check the [source code](https://github.com/angoca/db2unit/blob/master/src/main/sql-pl/04-Body.sql#L684).
 
 # Test result formatter
 
 The results are stored in a table called `REPORT_TESTS` under the schema of the Tests Suite name.
 At the end of the execution, the report is presented to the user; however, the report can be accessed later by querying the table.
-All executions are appended to this table, and the `ExecutionID` groups them by execution.
+All executions are appended to this table, and the `ExecutionID` groups the results by execution.
 
 # Assertions
 
@@ -43,18 +43,20 @@ This helps to reproduce the execution, if there are errors in a particular tests
 
 # Internal test suite status and lock
 
-In addition to the xUnit architecture, this framework has an internal test suite status that allows to identify which component is executing. These status could appear in the reports.
+In addition to the xUnit architecture, this framework has an internal tests suite status that allows to identify which component is executing. These status could appear in the reports.
 
-1. Initialization
-2. Prepare report
-3. Generate list
-4. Sort list
-5. Executing (a. BeforeSuite. b. Before. c. Test. d. After. e. AfterSuite)
-6. Calculating time
-7. Generating reports
-8. Clean environment
+1. Initialization.
+2. Prepare report.
+3. Generate list.
+4. Sort list.
+5. Executing (a. BeforeSuite. b. Before. c. Test. d. After. e. AfterSuite).
+6. Calculating time.
+7. Generating reports.
+8. Clean environment.
 
-![db2unit-sequence-diagram](https://raw.githubusercontent.com/angoca/db2unit/master/doc/db2unit-Test-Suite-states.png)
+[comment]: TODO Change when v2
+
+![db2unit-sequence-diagram](https://raw.githubusercontent.com/angoca/db2unit/develop/docs/db2unit-Test-Suite-states.png)
 
 Also, in order to prevent concurrent executions of the same suite and generate invalid errors, a lock for each suite is activate at the suite execution, and released once it has finished. 
 
