@@ -8,7 +8,7 @@ The link can be obtained from the IBM site:
 
 In that page, you just right click on the file and you copy the link.
 
-![Linux 64 bits](https://raw.githubusercontent.com/angoca/db2-docker/master/images/Download3.PNG)
+![Linux 64 bits](https://raw.githubusercontent.com/angoca/db2unit/master/doc/DownloadLink.png)
 
 Finally, you should edit this Wiki and replace the following link with the one you obtained from IBM.
 Remember that the link should be the last line of this article (No blank lines after the link).
