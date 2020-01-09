@@ -154,11 +154,15 @@ The error codes are:
 
 # Reinstalling
 
-If you want to reinstall the framework, you use the `reinstall` command.
+If you want to reinstall the framework, you use the `reinstall` command in the same way you did the installation. For example for Linux / UNIX:
+
+    . ./reinstall
 
 # Uninstalling
 
-If you want to uninstall the framework you just call the `uninstall` command.
+If you want to uninstall the framework you just call the `uninstall` command in the same way you did the installation. For example for Linux / UNIX:
+
+    . ./uninstall
 
 ---
 
