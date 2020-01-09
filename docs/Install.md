@@ -60,7 +60,7 @@ For this, there is a variable that is necessary to set:
 
  * `DB2UNIT_SRC_MAIN_CODE_PATH`
 
-To ease this part, the _init_ script will set the value of this variable, and the value is based on the `DB2UNIT_PATH` variable.
+To ease this part, the _init_ script will set the value of this variable, and the value is based on the `DB2UNIT_PATH` variable. When executing from the scripts, this value will be set automatically.
 
 **NOTE**: The installation process changes the Db2's internal `CURRENT PATH` special register (`SYSTEM PATH, CURRENT USER`).
 
