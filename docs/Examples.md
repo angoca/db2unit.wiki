@@ -91,13 +91,13 @@ The suite report has the name of the test, the status, the elapsed time, and mes
 The status means how the test was finished.
 The possible values are:
 
- * Passed
+ * Passed.
  * Failed (the assertion execution failed).
  * Error (the test failed before the assertion).
  * Unexecuted (the before or beforeAll fixtures failed).
 
 The messages always include the name of the test, but in the case of an error or a failure, it will include relative messages.
-In the case of a failed assertion, it will show the expected valued and the actual value.
+In the case of a failed assertion, it will show the expected value and the actual value.
 
 (v2) In version 2, the two extra files for the example shows when the setup fails and when the one_setup fails.
 
