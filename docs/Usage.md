@@ -266,11 +266,11 @@ If just the schema is provided, this is the default behavior.
 
 For example:
 
- * `test MY_TESTS` - This will install the test suite `MY_TESTS` that is defined in a file called `Tests_MY_TEST.sql`.
+ * `test MY_TESTS` - This will install the tests suite called `MY_TESTS` that is defined in a file named `Tests_MY_TEST.sql`.
 This is equivalent to `test MY_TESTS i`. 
- * `test PERF_TESTS x` - This will execute the test suite called `PERF_TESTS` in a file called `Tests_PERF_TESTS.sql`.
-The suite should have been previously installed.
- * `test OTHER i x` - This will install and execute a test suite called `OTHER` defined in the file `Test_OTHER.sql`.
+ * `test PERF_TESTS x` - This will execute the tests suite called `PERF_TESTS` in a file called `Tests_PERF_TESTS.sql`.
+The `PERF_TESTS` suite should have been previously installed.
+ * `test OTHER i x` - This will install and execute a tests suite called `OTHER` defined in the file named `Test_OTHER.sql`.
 
 # (v2) Direct execution of assertions
 
