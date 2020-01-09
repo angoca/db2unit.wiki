@@ -82,7 +82,7 @@ Then, you will have the following output (The order of the tests could not be th
 The upper part shows a report about the current test suite execution.
 The downer part is general information (common for all suite executions.)
 
-Each time a test suite is executed, it will have an execution ID.
+Each time a tests suite is executed, it will have an execution ID.
 This allows to see the results of a specific execution.
 The execution ID is stored in the `EXECUTION_REPORTS` table and in the `REPORT_TESTS` table for the current suite.
 
