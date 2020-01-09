@@ -117,8 +117,10 @@ When you want to create a tests suite defined in a script, your file will have a
 
     CREATE OR REPLACE PROCEDURE TEST_my_second_test()
      BEGIN
-      CALL DB2UNIT.REGISTER_MESSAGE(CURRENT SCHEMA);
+      CALL DB2UNIT.REGISTER_MESSAGE('Message when exception');
      END @
+
+    CALL DB2UNIT.REGISTER_SUITE(CURRENT SCHEMA)
 
 In the tests section, you create a stored procedure for each test.
 Inside the tests, you call the assertions (for more information, visit the [API](https://github.com/angoca/db2unit/wiki/API)) in order to verify the expected result with an actual value.
