@@ -54,7 +54,7 @@ In addition to the xUnit architecture, this framework has an internal tests suit
 7. Generating reports.
 8. Clean environment.
 
-[comment]: TODO Change when v2
+<!-- TODO Change when v2 -->
 
 ![db2unit-sequence-diagram](https://raw.githubusercontent.com/angoca/db2unit/develop/docs/db2unit-Test-Suite-states.png)
 
