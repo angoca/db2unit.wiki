@@ -6,7 +6,7 @@ This framework provides the functionality to create a [TAP report](http://testan
 
 The generated report could help to integrate the test units into a continuous integration system, like [Jenkins](https://wiki.jenkins-ci.org/display/JENKINS/TAP+Plugin).
 
-You can use the tests suite Example to generate a report like this:
+You can use the tests suite Example to generate a report. First, install and run the tests suite:
 
     db2 -tf Tests_DB2UNIT_EXAMPLE.sql
     db2 "CALL DB2UNIT.RUN_SUITE('DB2UNIT_EXAMPLE')"
