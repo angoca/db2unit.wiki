@@ -3,7 +3,7 @@
 
 [![Logo: Danta or Mountain Tapir (Tapirus pinchaque)](https://raw.githubusercontent.com/angoca/db2unit/develop/src/site/resources/images/danta.png)](logo)
 
-[comment]: TODO Change CheatSheet link when v2
+<!-- TODO Change CheatSheet link when v2 -->
 
 * How to use
   * [Install](Install)
