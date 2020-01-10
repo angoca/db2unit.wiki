@@ -21,7 +21,7 @@ Both methods are shown here:
     db2 -x "CALL DB2UNIT.CREATE_TAP_REPORT()"
 
     . ./tap_report
-   tap_report.bat
+    tap_report.bat
 
 The scripts will call the following line, that retrieves the values from a declared global temporary table.
 
