@@ -1,3 +1,5 @@
+Once you have executed a tests suite, you could integrate the results into continuous integration tool. For this, you can generate a TAP report or an XML report.
+
 # (v2) TAP report
 
 [TAP](http://testanything.org/) is a protocol to integrate tests executed in different programming language, and then generate the results in a single report.
@@ -144,7 +146,7 @@ The structure of the XML schema is based on the documentation at http://llg.cubi
 Let's suppose you have compiled the DB2UNIT_EXAMPLE tests suite (included in the sources) into the database.
 You can generate the corresponding XML report like the following:
 
-    db2 -tvf db2 -tvf src/examples/sql-pl/Tests_DB2UNIT_EXAMPLE.sql
+    db2 -tvf src/examples/sql-pl/Tests_DB2UNIT_EXAMPLE.sql
     db2 "call db2unit.run_suite('DB2UNIT_EXAMPLE')"
     ... (execution report)
     db2 "call db2unit.XML_REPORT_ONE('DB2UNIT_EXAMPLE')"
