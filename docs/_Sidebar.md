@@ -9,7 +9,8 @@
   * [Examples](Examples)
   * [Architecture](Architecture)
   * [API](API)
-  * **[Cheat-sheet](https://github.com/angoca/db2unit/raw/develop/doc/db2unit-Cheat-Sheet.pdf)**
+[comment]: TODO Change when v2
+  * **[Cheat-sheet](https://github.com/angoca/db2unit/raw/develop/docs/db2unit-Cheat-Sheet.pdf)**
   * [Reports](Reports)
   * [FAQs](FAQs)
   * [Error codes](Error-codes)
