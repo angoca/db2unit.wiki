@@ -1,7 +1,7 @@
 This set of stored procedures and functions is the API, and it is divided in two groups:
 
- * Assertions for development
- * Administrations and usage
+ * Assertions for development.
+ * Administrations and usage.
 
 # Assertions
 
