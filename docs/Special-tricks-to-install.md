@@ -1,6 +1,6 @@
 # Multiple _db2unit_ versions in a database
 
-Each release of this framework will have its own schema, this allows to have multiple version of this framework in a single database.
+Each release of this framework will have its own schema, this allows to have multiple versions of this framework in a single database.
 This fact will ease the migration process of the other stored procedures or functions being tested, because they do not have to be modified in order to be adapted to the new version.
 
 Once you are sure a given version of this framework is not longer used in your database, you could uninstall it.
