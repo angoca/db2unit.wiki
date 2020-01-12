@@ -122,6 +122,8 @@ The list of [return codes in the source code](https://github.com/angoca/db2unit/
 
 All objects are defined in the database. The following diagram explains how the objects are distributed:
 
+<!-- TODO Change the diagram by replacing REPORT_TESTS with RESULT_TESTS -->
+
 ![db2unit-ER-diagram](https://raw.githubusercontent.com/angoca/db2unit/master/doc/db2unit-ER-diagram.png)
 
     First line: Table's name
