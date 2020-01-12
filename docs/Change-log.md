@@ -10,7 +10,7 @@ In this release the tests are not executed if the procedure do not finish correc
 In the case a test case is not executed, the final state is `unexecuted`.
 There are another states for the test cases.
 For more information, visit the [architecture section](Architecture#v2-test-case-states).
-* XML assertions (Developed by Robert Mala [@dibdotdob](https://github.com/dibdotdob)).
+* [XML assertions](API#v2-xml) (Developed by Robert Mala [@dibdotdob](https://github.com/dibdotdob)).
 * The framework is a [TAP Producer](Reports#v2-tap-report) by generating an TAP v13 output.
 * The project has two public branches: master and develop.
 In the master branch, the most recent stable release is available.
@@ -19,14 +19,14 @@ This allows to have a stable branch ready to clone.
 
 ## Documentation ##
 
-* The API includes the documentation for the new XML assertions.
-Also, the API includes the new administrative procedures including TAP report.
-* There is a new diagram that explain how a tests suite change its state.
-* With the inclusion of test case states, there is a diagram that explain the transitions.
-* The ER diagrams were updated with the new table for test results and new fields.
+* The API includes the documentation for the new [XML assertions](API#v2-xml).
+Also, the API includes the new [administrative procedures](API#administration-and-usage) including TAP report.
+* There is a new diagram that explain how a tests suite change its [state](Architecture#internal-test-suite-status-and-lock).
+* With the inclusion of [test case states](Architecture#v2-test-case-states), there is a diagram that explain the transitions.
+* The [ER diagrams](Architecture#er-diagram) were updated with the new table for test results and new fields.
 * The example provided reflects the new features.
-* There is a page for the different types of reports: TAP and XML.
-* The project has a logo, a mascot, which is a Danta (Tapir).
+* There is a page for the different types of [reports](Reports): TAP and XML.
+* The project has a [logo](Logo), a mascot, which is a Danta (Tapir).
 There is a section dedicated to explain the reason of this wonderful animal as logo.
 * The project has a new home page with the same structure as jUnit: https://angoca.github.io/db2unit/
 
