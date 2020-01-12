@@ -9,7 +9,7 @@ In previous versions, the test cases were executed anyways.
 In this release the tests are not executed if the procedure do not finish correctly.
 In the case a test case is not executed, the final state is `unexecuted`.
 There are another states for the test cases.
-For more information, visit the [architecture section](Architecture).
+For more information, visit the [architecture section](Architecture#v2-test-case-states).
 * XML assertions (Developed by Robert Mala [@dibdotdob]).
 * The framework is a [TAP Producer](Reports#v2-tap-report) by generating an TAP v13 output.
 * The project has two public branches: master ans develop. In the master branch, the most recent stable release is available.
