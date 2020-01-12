@@ -95,7 +95,7 @@ More information in the [API](API#general) section.
  * Way to execute just one test from a suite.
 More information in the [Usage](Usage#tests-execution) section.
  * Execution of `RUN_SUITE` returns a code that eases the integration with external scripts.
-More information in the [API](API#run_suite) section.
+More information in the [API](API#run_suite-description) section.
  * The results of the execution indicates the type of assertion performed.
 It could help to identify the origin of the error.
  * The name of the suite could be given not in the same case.
