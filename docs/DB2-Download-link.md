@@ -6,7 +6,7 @@ The link can be obtained from the IBM site:
 
  * http://www.ibm.com/support/fixcentral/swg/quickorder?parent=ibm%7EInformation%20Management&product=ibm/Information+Management/DB2&release=11.1.*&platform=Linux+64-bit,x86_64&function=fixId&fixids=DB2-linuxx64-server_t-11.1.4.5-FP005&includeRequisites=1&includeSupersedes=0&downloadMethod=http&source=fc
 
-In that page, you just right click on the file and you copy the link.
+In that page, you just right click on the file and copy the link.
 
 ![Linux 64 bits](https://raw.githubusercontent.com/angoca/db2unit/master/doc/DownloadLink.png)
 
