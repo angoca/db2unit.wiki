@@ -38,7 +38,9 @@ They should be defined only if the environment has to be modified in the followi
 
 # Tests suite
 
-A tests suite is a schema in Db2, and the test cases (stored procedures) are defined under it.
+A tests suite is defined in _db2unit_ as a schema in Db2.
+The test cases (stored procedures) are defined in it.
+A database can have many Tests Suite as schemas can have.
 
 # Test execution
 
