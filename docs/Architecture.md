@@ -109,7 +109,8 @@ This is different to the test suite status.
 As you can see, the environment is set to `Unstarted` when the test has not been selected not started.
 When the execution starts, the status is changed to `Executing`.
 Depending on the execution result, it could have any of the final states: `Passed`, `Failed` or `Error`.
-If there is an internal error, the status passes to `Unknown` and this should be notified as an issue.
+
+If there is an internal error, the status passes to `Unknown` and this should be notified here as an [issue](https://github.com/angoca/db2unit/issues/new).
 
 # Test case return status
 
