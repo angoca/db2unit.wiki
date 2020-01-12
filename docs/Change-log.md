@@ -100,10 +100,10 @@ More information in the [API](API#run_suite-description) section.
 It could help to identify the origin of the error.
  * The name of the suite could be given not in the same case.
 Normally suite names are in capital (schema), but to run them, they can be specified in any case (if there are not collision name: two suites with the same name and different case).
-More information in [Usage](Usage#suite-definition) section.
+More information in [Usage](Usage#tests-execution) section.
 The same happens for the test name, when executing a specific test.
  * When no suite name is provided to the `RUN_SUITE`, the current schema is used as name.
-More information at [Usage](Usage#suite-definition) section.
+More information at [Usage](Usage#tests-execution) section.
  * There is a new script that executes several suites and returns the error code from the global execution.
 The user could use this script to develop its own external script that catches the error code from the `RUN_SUITE` procedure.
  * Way to reset the configuration, and start with empty table like after the installation.
