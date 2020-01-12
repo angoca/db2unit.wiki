@@ -93,7 +93,7 @@ A typical case to test the correct execution.
 More information in the [API](API#general) section.
  * The procedure that are part of a suite were changed to follow the standard of a xUnit implementation.
  * Way to execute just one test from a suite.
-More information in the [Usage](Usage#suite-definition) section.
+More information in the [Usage](Usage#tests-execution) section.
  * Execution of `RUN_SUITE` returns a code that eases the integration with external scripts.
 More information in the [API](API#run_suite) section.
  * The results of the execution indicates the type of assertion performed.
