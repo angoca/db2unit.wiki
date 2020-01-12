@@ -58,7 +58,7 @@ With the given table and values, let's suppose you need to create an assert that
 There are some important elements to take into account when developing your own assert methods:
 
  * The `TEST_RESULT` variable should be set to `RESULT_FAILED` when the assertion is not satisfied.
-This global variable tells the framework when consider a test as 'failed', 'hit errors' or 'passed'.
+This global variable tells the framework when consider a test as `failed`, `hit errors` or `passed`.
 This variable is set to null when executing the test.
 If the execution of the test is finished, and this variable is still null, it is changed to `PASSED`.
 If a condition was caught by the framework during the test execution, the variable is changed to `ERROR`.
