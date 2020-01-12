@@ -114,7 +114,7 @@ If there is an internal error, the status passes to `Unknown` and this should be
 
 # Test case return status
 
-After executing an assertion, it returns an error code (error level Windows) that describes the type of error in the assertion.
+After executing an assertion, it returns an error code (error level in Windows) that describes the type of error in the assertion.
 This is useful when executing the assertion outside a test suite.
 The list of [return codes in the source code](https://github.com/angoca/db2unit/blob/master/src/main/sql-pl/05-Asserts.sql#L26).
 
