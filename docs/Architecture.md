@@ -4,8 +4,8 @@ The _db2unit_ architecture is based on the [xUnit](https://en.wikipedia.org/wiki
 
 In order to run the tests, it is necessary to call the `RUN_SUITE` procedure with the name of the tests suite, and eventually with the name of the test you want to execute.
 
-    call db2unit.run_suite('MY_SUITE');
-    call db2unit.run_suite('MY_SUITE', 'TEST_MY_TEST');
+    CALL DB2UNIT.RUN_SUITE('MY_SUITE');
+    CALL DB2UNIT.RUN_SUITE('MY_SUITE', 'TEST_MY_TEST');
 
 # Test case
 
