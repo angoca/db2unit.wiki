@@ -44,7 +44,9 @@ A database can have many Tests Suite as schemas can have.
 
 # Test execution
 
-The execution of each test has this structure: setup > test > tearDown. For more information, check the [source code](https://github.com/angoca/db2unit/blob/master/src/main/sql-pl/04-Body.sql#L684).
+The execution of each test has the following steps: setup > test > tearDown. For more information, check the [source code](https://github.com/angoca/db2unit/blob/master/src/main/sql-pl/04-Body.sql#L684).
+
+As part of the `setup` step, the test fixture `SETUP` is executed. And in a similar way, as part the `tearDown` step, the test fixture `TEAR_DOWN` is executed. 
 
 # Test result formatter
 
