@@ -11,7 +11,11 @@ More information about how to run this procedure: [Run_Suite description](API#ru
 
 # Test case
 
-The test cases are each of the stored procedure whose name starts by `TEST_` and does not have any IN/OUT/INOUT arguments.
+Each test case has the following characteristics:
+
+* It is a stored procedure.
+* The name of the stored procedure starts with `TEST_` followed by a descriptive name.
+* The stored procedure does not have any IN/OUT/INOUT arguments.
 
 # Test fixtures
 
