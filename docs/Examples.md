@@ -79,7 +79,7 @@ Then, you will have the following output (The order of the tests could not be th
   
     Return Status = 1
 
-The upper part shows a report about the current test suite execution.
+The upper part shows a report about the current tests suite execution.
 The downer part is general information (common for all suite executions.)
 
 Each time a tests suite is executed, it will have an execution ID.
