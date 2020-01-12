@@ -10,7 +10,7 @@ For more information, check this [section](Fun-stuff#db2-versions).
 * [_log4db2_](https://angoca.github.io/log4db2/) should be installed in your database before installing this framework.
 
 * In addition, the user used to execute the installation has to have elevated privileges.
-If the user has not `DBADM` authority, you should review the section [Installation with restrictive rights](Install#installation-with-restrictive-rights).
+If the user has not `DBADM` authority, you should review the section [Installation with restrictive rights](Special-tricks-to-install#installation-with-restrictive-rights).
 
 ## log4db2 prerequisite
 
