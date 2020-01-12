@@ -123,7 +123,7 @@ More information in [Install](Install#log4db2-prerequisite) section.
  * List of supported DB2 version where this framework has been tested.
 To see the list, check the [Fun stuff](Fun-stuff#db2-versions) section.
  * Graphical documentation was added in the [Architecture](Architecture#sequence-diagram) section: A sequence diagram and an ER diagram.
- * A new section in the Wiki, where all links that talk about this project will be listed: Blogs, Tweets, Articles, Videos. Check the [Media](Media) section.
+ * A new section in the Wiki, where all links that talk about this project will be listed: Blogs, Tweets, Articles, Videos. Check the [Media](Fun-stuff#media) section.
  * Different bugs were fixed:
    * String too long (The problem was with an error message).
    * Single quotes not escaped (When dynamic execution).
