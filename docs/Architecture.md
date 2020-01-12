@@ -61,6 +61,8 @@ These assertions check if the predicates are true or false.
 
 For more information about the assertions, please check the [API section](https://github.com/angoca/db2unit/wiki/API).
 
+Also, _db2unit_ can be extended by writing its own assertions. For more information, please visit: [Custom assert](Custom-assert).
+
 # Execution ID
 
 Each time an execution is done, an unique ID is assigned to that execution.
