@@ -11,6 +11,7 @@ More information about how to run this procedure: [Run_Suite description](API#ru
 
 # Test case
 
+A test case is a single test of the code, where the code is executed and then the assertions are called to check the results of the execution.
 Each test case has the following characteristics:
 
 * It is a stored procedure.
@@ -19,7 +20,21 @@ Each test case has the following characteristics:
 
 # Test fixtures
 
-The four stored procedures called `ONE_TIME_SETUP`, `SETUP`, `TEAR_DOWN` and `ONE_TIME_TEAR_DOWN` that prepares or cleans the environment.
+The test fixtures are routines that prepares or clean the environment.
+The four fixtures are stored procedures and are called:
+
+* `ONE_TIME_SETUP`.
+* `SETUP`.
+* `TEAR_DOWN`.
+* `ONE_TIME_TEAR_DOWN`.
+
+Not all tests suites need to define the four fixtures;
+They should be defined only if the environment has to be modified in the following conditions:
+
+* Modification of the environment before the execution of all tests.
+* Modification of the environment before the execution of each test.
+* Modification of the environment after the execution of each test.
+* Modification of the environment after the execution of all tests.
 
 # Tests suite
 
