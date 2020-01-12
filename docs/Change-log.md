@@ -50,7 +50,7 @@ It also uses DB2 v10.5 FP 4 Cancun Release with just the necessary libraries to 
  * The installer shows an error that directs to the Wiki when an error appears (Issue [#46](https://github.com/angoca/db2unit/issues/46)).
  * The DB2 environment is reestablished after installation - CURRENT SCHEMA, CURRENT PATH (Issue [#63](https://github.com/angoca/db2unit/issues/63)).
  * It is possible to export to a file the list of registered suites with tests sorted randomly (Issue [#60](https://github.com/angoca/db2unit/issues/60)).
- * The test fixture that is represented by a stored procedure was renamed from PROC_NAME to TEST_NAME (Issue #76).
+ * The test fixture that is represented by a stored procedure was renamed from PROC_NAME to TEST_NAME (Issue [#76](https://github.com/angoca/db2unit/issues/76)).
  * There is a new column that describes the tests (metadata).
 This is not currently used but it will be the base for many features in future versions (Issue [#59](https://github.com/angoca/db2unit/issues/59)).
  * Shell scripts for installation and tests were modified in order to support different scenarios.
