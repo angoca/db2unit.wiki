@@ -147,13 +147,13 @@ Signature | T | V | Description
 `EXPORT_TESTS_LIST()` | P | v1 | For UNIX/Linux/Mac OS X: Generates a file that contains the commands to execute all test suites registered in the database. This is useful to integrate the framework with an external tool.
 `GET_LAST_EXECUTION_ORDER()` | P | v2 | Returns a result set with the order of the tests of the most recent execution in the current session.
 `LICENSE()` | P | v1 | Returns a result set with the license of this framework.
-`RANDOM_SORT(RANDOM BOOLEAN)` | P | v1 | Changes the configuration of the current session to execute the tests of the tests suites in random order or not.
+`RANDOM_SORT(RANDOM BOOLEAN)` | P | v1 | Changes the configuration of the current session to execute the tests in random order or not.
 `REGISTER_SUITE(SCHEMA_NAME VARCHAR(128))` | P | v1 | Registers the name of a tests suite in the table of test suites. This is useful when configuring an environment, and all tests suites will be executed. This procedure does not execute the test suite.
-`RELEASE_LOCK(SCHEMA_NAME VARCHAR(128))` | P | v1 | Release the lock associated with the test suite name given if exist. When a tests suite is executed, a lock is created during the execution to prevent concurrent executions. If the execution did not finish correctly, the lock is kept in the database. This procedure release this lock.
-`RELEASE_LOCKS()` | P | v1 | Release all locks from the database. This is useful when the database was stopped, or several connections were forced and they were running tests.
+`RELEASE_LOCK(SCHEMA_NAME VARCHAR(128))` | P | v1 | Release the lock associated with the test suite name given if exist. When a tests suite is executed, a lock is created during the execution to prevent concurrent executions. If the execution did not finish correctly (connection forced), the lock is kept in the database. This procedure release this lock.
+`RELEASE_LOCKS()` | P | v1 | Release all locks from the database. This is useful when the database was stopped, or several connections were forced and they were running tests (the execution did not finish correctly.)
 `REPORT_RECENT_EXECUTIONS()` | P | v2 | Returns a result set of the most recent execution for all tests suites.
-`RESET_TABLES()` | P | v1 | Delete the values from all tables of the framework. This brings the installation as when it was installed. All executions, all test suites are deleted.
-`RUN_SUITE(SCHEMA_NAME VARCHAR(128), PREV_EXEC_ID INT, TEST_NAME VARCHAR(128))` | P | v1 | Main procedure of this framework. The schema_name is the tests suite. The `prev_exec_id` is the ID of a previous execution that execute the suite in the same random order; if this is null, the order will be randomized again. `Test_name` is the name of the test that is going to be executed; if null, all tests of the given suite are executed. This procedure registers the tests suites in the tests suites table.
+`RESET_TABLES()` | P | v1 | Delete the values from all tables of the framework. This brings the installation as when it was installed. All executions of all test suites are deleted.
+`RUN_SUITE(SCHEMA_NAME VARCHAR(128), PREV_EXEC_ID INT, TEST_NAME VARCHAR(128))` | P | v1 | Main procedure of this framework. The `schema_name` is the name of the tests suite. The `prev_exec_id` is the ID of a previous execution that execute the suite in the same random order; if this is null, the order will be randomized again. `Test_name` is the name of the test that is going to be executed; if null, all tests of the given suite are executed. This procedure registers the tests suites in the tests suites table.
 `RUN_SUITE(SCHEMA_NAME VARCHAR(128), PREV_EXEC_ID INT)` | P | v1 | A wrapper of the previous procedure.
 `SET_AUTONOMOUS(AUTONOMOUS BOOLEAN)` | P | v1 | Changes the configuration of the current session to execute the tests suites in autonomous mode or not.
 
@@ -174,8 +174,8 @@ This is the main procedure of this framework.
 It can be called in four ways
 
 1. All tests in a suite
-2. A test in a suite - `TEST_NAME` should be specified.
-3. Execution of tests with a previous order. - `PREV_EXEC_ID` should be specified.
+2. A given test in a tests suite - `TEST_NAME` should be specified.
+3. Execution of tests with the order of a previous execution. - `PREV_EXEC_ID` should be specified.
 4. Self-testing (not direct call)
 
 Also, it returns an error code about the execution:
