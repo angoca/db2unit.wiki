@@ -102,7 +102,9 @@ Diagram developed at https://www.websequencediagrams.com/#
 When a test suite is executing, each test case passes across different status that describe what is happening.
 This is different to the test suite status. 
 
-![db2unit-test-states](https://raw.githubusercontent.com/angoca/db2unit/master/doc/db2unit-Test-states.png)
+<!-- TODO Change when v2 -->
+
+![db2unit-test-states](https://raw.githubusercontent.com/angoca/db2unit/develop/docs/db2unit-Test-states.png)
 
 As you can see, the environment is set to `Unstarted` when the test has not been selected not started.
 When the execution starts, the status is changed to `Executing`.
