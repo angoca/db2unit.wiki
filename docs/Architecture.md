@@ -7,6 +7,8 @@ In order to run the tests, it is necessary to call the `RUN_SUITE` procedure wit
     CALL DB2UNIT.RUN_SUITE('MY_SUITE');
     CALL DB2UNIT.RUN_SUITE('MY_SUITE', 'TEST_MY_TEST');
 
+More information about how to run this procedure: [Run_Suite description](API#run_suite-description).
+
 # Test case
 
 The test cases are each of the stored procedure whose name starts by `TEST_` and does not have any IN/OUT/INOUT arguments.
