@@ -1,4 +1,4 @@
-This set of stored procedures and functions is the API, and it is divided in two groups:
+This set of stored procedures and functions is the _db2unit_ API, and it is divided in two groups:
 
  * Assertions for development.
  * Administrations and usage.
@@ -6,12 +6,12 @@ This set of stored procedures and functions is the API, and it is divided in two
 # Assertions
 
 They allow to run assertions by checking values or tables. All assertions provide two type of calls: With and without message.
-When there is a message and the assertion fails, it will include the given message in the report.
+When there is a message and the assertion fails, _db2unit_ will include the given message in the report.
 This could help to easily identify the reason of the fail.
 
 **Note**: Try to not use any kind of operation in the values passed to the assertions.
 Operations like concatenations, substrings, etc., could generate an exception before calling the assertion, and this could lead to an invalid error.
-Please check the [Usage section](Usage#test-general-structure) to see an example of a bad/wrong call.
+Please check the [Usage section](Usage#tests-suite-general-structure) to see an example of a bad/wrong call.
 
 ## General
 
@@ -143,8 +143,14 @@ V means _db2unit_ version.
 Signature | T | V | Description
 ----------|------|---|------------
 `CLEAN()` | P | v1 | Cleans the environment. This procedure sets to null the sessions variables used by the framework.
+`CLEAN_LAST_EXEC()` | P | v2 | Cleans the values of the last execution. This is mainly used to test the framework itself (self-testing).
+`CLEAN_TEST_RESULT()` | P | v1 | Cleans some environment variables. This procedure is used for self-testing of _db2unit_.
 `CREATE_TAP_REPORT()` | P | v2 | Creates a TAP report. The output is generated in TAP v13.
 `EXPORT_TESTS_LIST()` | P | v1 | For UNIX/Linux/Mac OS X: Generates a file that contains the commands to execute all test suites registered in the database. This is useful to integrate the framework with an external tool.
+`GET_CURRENT_EXEC_ID()` | F | v2 | Retrieves the ID of the current tests suite execution. This is mainly used to test the framework itself (self-testing).
+`GET_CURRENT_TEST_SUITE_NAME()` | F | v2 | Retrieves the tests suite name of the current execution. This is mainly used to test the framework itself (self-testing).
+`GET_LAST_EXEC_ID()` | F | v1 | Retrieves the ID of the last tests suite execution. If there has not been executed any tests suite in the current session, this will return null. This is mainly used to test the framework itself (self-testing).
+`GET_LAST_TEST_SUITE_NAME()` | F | v2 | Retrieves the test suite name of the most recent execution. This is mainly used to test the framework itself (self-testing).
 `GET_LAST_EXECUTION_ORDER()` | P | v2 | Returns a result set with the order of the tests of the most recent execution in the current session.
 `LICENSE()` | P | v1 | Returns a result set with the license of this framework.
 `RANDOM_SORT(RANDOM BOOLEAN)` | P | v1 | Changes the configuration of the current session to execute the tests of the tests suites in random order or not.
@@ -156,17 +162,6 @@ Signature | T | V | Description
 `RUN_SUITE(SCHEMA_NAME VARCHAR(128), PREV_EXEC_ID INT, TEST_NAME VARCHAR(128))` | P | v1 | Main procedure of this framework. The schema_name is the tests suite. The `prev_exec_id` is the ID of a previous execution that execute the suite in the same random order; if this is null, the order will be randomized again. `Test_name` is the name of the test that is going to be executed; if null, all tests of the given suite are executed. This procedure registers the tests suites in the tests suites table.
 `RUN_SUITE(SCHEMA_NAME VARCHAR(128), PREV_EXEC_ID INT)` | P | v1 | A wrapper of the previous procedure.
 `SET_AUTONOMOUS(AUTONOMOUS BOOLEAN)` | P | v1 | Changes the configuration of the current session to execute the tests suites in autonomous mode or not.
-
-The following stored procedures and functions are for self-testing.
-
-Signature | T | V | Description
-----------|------|---|------------
-`CLEAN_LAST_EXEC()` | P | v2 | Cleans the values of the last execution. This is mainly used to test the framework itself (self-testing).
-`CLEAN_TEST_RESULT()` | P | v1 | Cleans some environment variables. This procedure is used for self-testing of _db2unit_.
-`GET_CURRENT_EXEC_ID()` | F | v2 | Retrieves the ID of the current tests suite execution. This is mainly used to test the framework itself (self-testing).
-`GET_CURRENT_TEST_SUITE_NAME()` | F | v2 | Retrieves the tests suite name of the current execution. This is mainly used to test the framework itself (self-testing).
-`GET_LAST_EXEC_ID()` | F | v1 | Retrieves the ID of the last tests suite execution. If there has not been executed any tests suite in the current session, this will return null. This is mainly used to test the framework itself (self-testing).
-`GET_LAST_TEST_SUITE_NAME()` | F | v2 | Retrieves the test suite name of the most recent execution. This is mainly used to test the framework itself (self-testing).
 
 # RUN_SUITE description
 
