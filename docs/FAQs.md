@@ -128,7 +128,7 @@ At the same time, a private type is dropped, in order to create a public type. A
 ## What are the guidelines to develop tests?
 
 New tests could be difficult to isolate from previous executions, and it is even harder with random tests executions because the error is more difficult to detect.
-For this reason, it is better to execute tests sequentially (not random), to identify errors rapidly.
+For this reason, it is better to execute tests sequentially (not randomly), to identify errors rapidly.
 Also, in order to reduce the possible exceptions, it is better to start executing without autonomous transactions, because the exceptions take a long time to be rollbacked with that kind of transactions.
 
 Also, it is recommended to always provide a different message explaining what is the assertion.
