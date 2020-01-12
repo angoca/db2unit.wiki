@@ -66,7 +66,8 @@ Also, _db2unit_ can be extended by writing its own assertions. For more informat
 # Execution ID
 
 Each time an execution is done, an unique ID is assigned to that execution.
-This helps to reproduce the execution, if there are errors in a particular tests order.
+This execution ID will have the order in which the test cases were executed.
+This helps to reproduce the execution, if there are errors in a particular tests order when using random test.
 
 # Internal test suite status and lock
 
