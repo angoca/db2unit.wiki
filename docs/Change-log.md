@@ -6,7 +6,7 @@
 When a test case is executing, the test passes across different states.
 In previous version, there were only three final states, but it did not take into account when the `before` or `beforeAll` cases were not correctly executed.
 In previous versions, the test cases were executed anyways.
-In this release the tests are not executed if these procedure do not finish correctly.
+In this release the tests are not executed if the procedure do not finish correctly.
 In the case a test case is not executed, the final state is `unexecuted`.
 There are another states for the test cases.
 For more information, visit the [architecture section](Architecture).
