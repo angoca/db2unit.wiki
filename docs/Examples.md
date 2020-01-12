@@ -1,7 +1,7 @@
 You can run the included examples that has different types of tests with different generated messages.
 
 First, you need to install the example in the database.
-The files that are part of the examples are included in the sources in the next directory:
+The files that are part of the examples are included in the sources in the next directory (not included en the released version):
 https://github.com/angoca/db2unit/blob/master/src/examples/sql-pl. (v2) Three files are part of the examples.
 
 (v1)
