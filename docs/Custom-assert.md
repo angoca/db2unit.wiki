@@ -66,7 +66,7 @@ And if the test does not satisfy an assertion, it should be changed to `FAILED` 
  * The `WRITE_IN_REPORT` procedure allows you to write in the tests report.
 This report provides explicit message about why the assertion was not satisfied.
  * (v2) The assertion should start with a call to the `BEGIN_ASSERTION` procedure to set the environment (for calls outside a test suite), and finish with a call to the `END_ASSERTION` procedure to return a cursor with the output.
-These two calls allow to test the assertion independently.
+These two calls allow to test the assertion independently (not as part of a Tests Suite execution).
  * Return a `Return Status` after the execution.
 This is useful to provide a mechanism external to Db2 that check that all assertion were successful or not.
 0 indicates that everything is OK, otherwise is an error.
