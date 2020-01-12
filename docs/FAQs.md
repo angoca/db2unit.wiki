@@ -52,7 +52,7 @@ One reason you will get this message in the report is because you called an asse
 You can check the precision of the assertion procedures in the [API](API) section.
 The provided message to the assertion should be less than 256 characters.
 
-You need to modify the messages of your tests suite, reinstall it and execute it again.
+You need to modify the messages of your tests in the tests suite, reinstall them and execute the tests suite again.
 
 ## Restrictions
 
