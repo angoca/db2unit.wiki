@@ -161,7 +161,7 @@ There is a message at the end of the execution and in the `EXECUTION_REPORTS` ta
      If not, please execute CALL DB2UNIT.RELEASE_LOCK('MY_SCHEMA')                                                     
 
 _db2unit_ has a lock mechanism that prevents concurrent executions of the same tests suite.
-The lock is just a row with the tests suite name in the table `SUITE_LOCKS`.
+The lock is just a row with the tests suite name in the `SUITE_LOCKS` table.
 
 There are two reasons for this message:
 
