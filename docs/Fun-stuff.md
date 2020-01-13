@@ -2,7 +2,7 @@
 
 The beginning of this project is associated with _log4db2_.
 I was developing that project that seems a simple one: just log an event in Db2; however, many conditions arose and the project became very big and complex.
-As a High School teacher just to say "God, save me from simple questions: from difficult question I save myself".
+As one of my High School teacher used to say "God, save me from simple questions: from the difficult one I save myself".
 Well, in this case, it was almost a simple question: How can I log a message in Db2?
 
 Once _log4db2_ was big, I needed to test the different components and that became a very hard process.
