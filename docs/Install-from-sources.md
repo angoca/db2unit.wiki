@@ -101,7 +101,8 @@ On the other hand, when `-np` is passed, it will measure the time for the comple
 ## `test`
 
 For each suite, this script calls another one to install or, install and execute.
-The other script is `test` and can be adapted for any suite. These are some examples:
+The other script is `test` and can be adapted for any tests suite.
+These are some examples:
 
     . ./test ../sql-pl/TestLogs.sql x  -- Linux
     test ..\sql-pl\TestLogs.sql i x    -- Windows
