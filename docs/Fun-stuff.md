@@ -22,7 +22,7 @@ During the initial development, I wanted a cool logo, something related with Col
 I wanted an animal in extinsion danger, to make it visible to the world; after looking at very different animals I chose the danta or tapir.
 
 Days later, I wanted to make more visible this project, and I decided to write an article in DeveloperWorks.
-But for that, I needed a pair that check what I wrote, so I asked Helmut Tessarek (@tessus) to be my reviewer, and he gently was my pair in that article.
+But for that, I needed a pair that check what I wrote, so I asked Helmut Tessarek (@tessus) to be my reviewer, and he gently was my pair in that article. Currently, the article is published at: https://www.ibm.com/developerworks/data/library/techarticle/dm-1501unittest-sql-db2/index.html
 
 Once the project was running, I was contacted by Robert Mala (@dibdotdob), a Db2 specialist that wanted to include XML assertions in the code.
 He has helped me a lot in this, and he has provided many other features in the code.
