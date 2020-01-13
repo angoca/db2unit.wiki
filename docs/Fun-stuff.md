@@ -37,7 +37,7 @@ If you want to run the test, install the framework from the sources, execute the
 
 For more information visit this page"
 
- * https://github.com/angoca/db2unit/wiki/Install-from-sources#run-test
+ * https://github.com/angoca/db2unit/wiki/Install-from-sources#install--run-tests
 
 # Continuous Integration
 
