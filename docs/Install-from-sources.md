@@ -17,9 +17,9 @@ First you have to retrieve the code from [GitHub](https://github.com/angoca/db2u
 * Via a "Clone or Download + Download ZIP" button (zip file download).
 * Via a `git clone https://github.com/angoca/db2unit`.
 * If you are using an IDE like Eclipse, you can use the Git plugin (egit) and put the URL of the command in the previous item.
-* Or just  the sources, unconnected to git: https://github.com/angoca/db2unit/archive/master.zip
+* Or just the sources, unconnected to git: https://github.com/angoca/db2unit/archive/master.zip
 
-Once the sources in the computer, there are many different ways to work with and to build a release.
+Once the sources are in the computer, there are many different ways to work with and to build a release.
 
 If you have **Maven**, you can build the project and execute the scripts from there:
 
