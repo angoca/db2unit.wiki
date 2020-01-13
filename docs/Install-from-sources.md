@@ -54,7 +54,7 @@ If not, an error will be raised.
       MANAGED BY AUTOMATIC STORAGE USING STOGROUP IBMSTOGROUP
       EXTENTSIZE 4
 
-** Linux/UNIX/Mac OS: **
+## Linux/UNIX/Mac OS:
 
     cd src/test/scripts
     . ./init-dev
@@ -63,13 +63,13 @@ If not, an error will be raised.
 Make sure to put the dot before the command.
 This will 'source' the values and use the current connection.
 
-** Windows (CMD.exe - db2clp): **
+## Windows (CMD.exe - db2clp):
 
     cd src\test\scripts
     init-dev.bat
     ..\..\main\scripts\install.bat
 
-** Windows PowerShell **
+## Windows PowerShell
 
     cd src\test\scripts
     .\init-dev.ps1
