@@ -84,7 +84,7 @@ If Bash is not present, then each SQL file can be executed independently.
 
 ## Windows terminal (CMD.exe - db2clp)
 
-_Unzip the file db2unit.zip_ with an appropriate tool.
+Unzip the file _db2unit.zip_ with an appropriate tool.
 
     cd db2unit
     install.bat
