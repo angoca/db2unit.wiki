@@ -74,7 +74,8 @@ This is the list of Db2 versions where the framework has been used / tested:
 
 In this section, all Internet resources different to this wiki are listed.
 
- * Initial description of this framework - http://angocadb2.blogspot.fr/2014/02/unit-testing-framework-for-db2.html?q=db2unit
+ * Initial description of this framework - http://angocadb2.blogspot.fr/2014/02/unit-testing-framework-for-db2.html
+* Article in DeveloperWorks - https://www.ibm.com/developerworks/data/library/techarticle/dm-1501unittest-sql-db2/index.html
 
 # Similar projects
 
