@@ -18,3 +18,5 @@ Please be free to support any conservation society:
 The Nature will thank you.
 
 ![Danta montañera](https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Tapirus_pinchaque_portrait.jpg/320px-Tapirus_pinchaque_portrait.jpg)
+
+This image was taken from Wikipedia.
