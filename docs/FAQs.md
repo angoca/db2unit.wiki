@@ -172,7 +172,7 @@ In order to solve the problem, you have two options:
 
  * If there is really another execution, you just need to wait to finish.
 You can check what is happening by taking a look at the _logs_ table (log4db2) or analyzing the database with _db2top_ or similar tools.
- * if you are sure there is not another execution, you can release the lock manually by doing what the message says, by passing the suite name (schema).
+ * If you are sure there is not another execution, you can release the lock manually by doing what the message says, by passing the suite name (schema).
 
 Way to release the lock:
 
