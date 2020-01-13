@@ -91,7 +91,7 @@ _Unzip the file db2unit.zip_ with an appropriate tool.
 
 ## Windows PowerShell
 
-_Unzip the file db2unit.zip_ with an appropriate tool.
+Unzip the file _db2unit.zip_ with an appropriate tool.
 
     cd db2unit
     .\install.ps1
