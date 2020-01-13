@@ -216,7 +216,7 @@ You can change this behavior to use the same transaction scope for the whole pro
 
 ## Suite execution does not do nothing
 
-You could arrive to a situation when you call a test suite execution you get nothing.
+You could arrive to a situation when you call a tests suite execution you get nothing.
 It is probably due to previously cancelled execution, and the global variables still keep values that restrict the normal execution.
 You can reset the environment by calling this procedure:
 
