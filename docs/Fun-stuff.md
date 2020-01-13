@@ -16,7 +16,7 @@ Also, during that research, I found many projects for other RDBMS, but nothing f
 I decided to develop _db2unit_ by myself with the same structure of jUnit (I am a Java fan).
 The core of the project was developed in three days, and I had something that could work and test my _log4db2_ project.
 I called the project _db2unit_ because this is the right name it should have, even if someone else had called a website with no project with the same name.
-At that moment, I had two Db2 project, and both of them became very complex.
+At that moment, I had two Db2 projects, and both of them became very complex.
 
 During the initial development, I wanted a cool logo, something related with Colombia, my country of origin.
 I wanted an animal in extinsion danger, to make it visible to the world; after looking at very different animals I chose the danta or tapir.
