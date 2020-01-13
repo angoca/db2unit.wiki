@@ -14,8 +14,8 @@ The tools needed to develop db2unit are:
 
 First you have to retrieve the code from [GitHub](https://github.com/angoca/db2unit):  
 
-* Via a Clone in Desktop (zip file download)
-* Via a `git clone https://github.com/angoca/db2unit`
+* Via a "Clone or Download + Download" button (zip file download).
+* Via a `git clone https://github.com/angoca/db2unit`.
 * If you are using an IDE like Eclipse, you can use the Git plugin (egit) and put the URL of the command in the previous item.
 * Or just  the sources, unconnected to git: https://github.com/angoca/db2unit/archive/master.zip
 
