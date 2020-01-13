@@ -48,7 +48,7 @@ However, they are always set based on the `DB2UNIT_PATH` variable according to t
 Before installing the scripts in a database, a connection to it has to be established.
 If not, an error will be raised.
 
-**NOTE**: There should exist the `SYSTOOLSPACE` before executing the tests, because one of the scripts uses `ADMIN_DROP_SCHEMA`.
+**NOTE**: There should exist the `SYSTOOLSPACE` tablespace before executing the tests, because one of the scripts uses `ADMIN_DROP_SCHEMA`.
 
     CREATE TABLESPACE SYSTOOLSPACE IN IBMCATGROUP 
       MANAGED BY AUTOMATIC STORAGE USING STOGROUP IBMSTOGROUP
