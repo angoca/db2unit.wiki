@@ -42,9 +42,10 @@ Once you have decided a way to use the sources, 4 variables need to be defined i
 * `DB2UNIT_SRC_TEST_CODE_PATH`
 * `DB2UNIT_SRC_TEST_SCRIPT_PATH`
 
-These variables are initialized via the `init-dev` script. However, they are always set based on the `DB2UNIT_PATH` variable according to the current position, thus you have to change the current directory where the tests scripts are located.
+These variables are initialized via the `init-dev` script.
+However, they are always set based on the `DB2UNIT_PATH` variable according to the current position, thus you have to change the current directory where the tests scripts are located.
 
-Before installing the scripts in a database, a connection to it has to be established before.
+Before installing the scripts in a database, a connection to it has to be established.
 If not, an error will be raised.
 
 **NOTE**: There should exist the `SYSTOOLSPACE` before executing the tests, because one of the scripts uses `ADMIN_DROP_SCHEMA`.
