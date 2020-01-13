@@ -70,7 +70,7 @@ If you have set them, they will have extra values after executing the installati
 
 ## UNIX like systems
 
-In the UNIX like systems, the scripts are written to use Bash.
+In the UNIX like systems, the scripts are written to use Bourne Shell or Bash.
 
     tar -zxf db2unit.tar.gz
     cd db2unit
