@@ -2,7 +2,7 @@ Once you have executed a tests suite, you could integrate the results into conti
 
 # (v2) TAP report
 
-[TAP](http://testanything.org/) is a protocol to integrate tests executed in different programming language, and then generate the results in a single report.
+[TAP](http://testanything.org/) is a protocol to integrate tests executed in different programming languages, and then generate the results in a single report.
 The frameworks that create reports are called [TAP Producers](http://testanything.org/producers.html), and these reports are used by [TAP Consumers](http://testanything.org/consumers.html) to aggregate the results and generate a general output.
 This framework provides the functionality to create a [TAP report](http://testanything.org/tap-version-13-specification.html) and its generated output is in TAP v13.
 
