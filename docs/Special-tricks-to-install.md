@@ -9,7 +9,7 @@ Once you are sure a given version of this framework is not longer used in your d
 
 You can install this framework in a database where you do not have `DBADM` authority.
 However, the DBA should have created for you different objects and have granted you the necessary rights to use them.
-The DBA should execute the file `ObjectsAdmin.sql` and additionally give you the following rights:
+The DBA should execute the file `01-ObjectsAdmin.sql` and additionally give you the following rights:
 
     grant execute on module LOGGER_1RC.logadmin to user USERNAME;
     grant execute on module LOGGER_1RC.logger to user USERNAME;
