@@ -9,7 +9,7 @@ Once you are sure a given version of this framework is not longer used in your d
 
 You can install this framework in a database where you do not have `DBADM` authority.
 However, the DBA should have created for you different objects and have granted you the necessary rights to use them.
-The DBA should execute the file `01-ObjectsAdmin.sql` and additionally give you the following rights:
+The DBA should execute the file [`01-ObjectsAdmin.sql`](https://github.com/angoca/db2unit/tree/master/src/main/sql-pl/01-ObjectsAdmin.sql) and additionally give you the following rights:
 
     grant execute on module LOGGER_1RC.logadmin to user USERNAME;
     grant execute on module LOGGER_1RC.logger to user USERNAME;
@@ -58,6 +58,6 @@ There is an additional tablespace, for a big table, but this is only used for an
 You can put that table in another tablespace that fit that page size (32KB).
 Anyway, that table will never store data.
 
-All schemas, tablespaces and bufferpools are defined in the `01-ObjectsAdmin.sql`.
+All schemas, tablespaces and bufferpools are defined in the [`01-ObjectsAdmin.sql`](https://github.com/angoca/db2unit/tree/master/src/main/sql-pl/01-ObjectsAdmin.sql).
 If you do not have the necessary right to create these objects in the database, you can give this script to your DBA to create the necessary objects.
 
