@@ -58,6 +58,6 @@ There is an additional tablespace, for a big table, but this is only used for an
 You can put that table in another tablespace that fit that page size (32KB).
 Anyway, that table will never store data.
 
-All schemas, tablespaces and bufferpools are defined in the `ObjectsAdmin.sql`.
+All schemas, tablespaces and bufferpools are defined in the `01-ObjectsAdmin.sql`.
 If you do not have the necessary right to create these objects in the database, you can give this script to your DBA to create the necessary objects.
 
