@@ -40,19 +40,19 @@ The output is something like:
     DB20000I  The SQL command completed successfully.
 
     DB20000I  The SQL command completed successfully.
-
-...
-
-DB20000I  The SQL command completed successfully.
-
-DB20000I  The SQL command completed successfully.
-
-log4db2 was installed successfully`
+    
+    ...
+    
+    DB20000I  The SQL command completed successfully.
+    
+    DB20000I  The SQL command completed successfully.
+    
+    log4db2 was installed successfully`
 
 Then, you can install _db2unit_:
 
-`cd ../db2unit
-. ./install`
+    cd ../db2unit
+    . ./install
 
 And the output:
 
