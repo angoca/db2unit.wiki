@@ -14,6 +14,11 @@ Once it is in your computer, you will need to extract it:
 
     tar -xvf log4db2.tar.gz
 
+For more information about installing, you can visit:
+
+* [Install](Install) section.
+* [Install from sources](Install-from-sources) section.
+
 # Preparing
 
 First you need to connect to your database:
@@ -49,6 +54,14 @@ The output is something like:
     
     log4db2 was installed successfully`
 
+For more information about how to install _log4db2_ you can visit:
+
+* [Install log4db2](https://github.com/angoca/log4db2/wiki/Install) page.
+* [Install](Install) section.
+* [FAQs](FAQs) section.
+* [Error codes](Error-codes) section.
+* [Special tricks to install](Special-tricks-to-install) section.
+
 # Installing
 
 Then, you can install _db2unit_:
@@ -83,6 +96,13 @@ And the output:
     Database: DB2UNIT           
     Version: 2014-10-13 1                    
     Schema: DB2UNIT_1
+
+For more information how to install _db2unit_, you can visit:
+
+* [Install](Install) section.
+* [Install from sources](Install-from-sources) section.
+* [Special tricks to install](Special-tricks-to-install) section.
+* [FAQs](FAQs) section.
 
 # Tests suite creation
 
@@ -128,6 +148,15 @@ The output is:
     
       Return Status = 0
 
+For more information how to create test, please visit:
+
+* [API](API) section.
+* [Architecture](Architecture) section.
+* [Custom assert](Custom-assert) section.
+* [FAQs](FAQs) section.
+
+# Execution
+
 And now you can call the execution of the tests suite.
 
     db2 "CALL DB2UNIT.RUN_SUITE('MY_TESTS')"
@@ -164,3 +193,10 @@ And the output will be:
     4 record(s) selected.
     
     Return Status = 0
+
+For more information about how to run tests suites, you can visit:
+
+* [Usage](Usage) section.
+* [Examples](Examples) section.
+* [Error codes](Error-codes) section.
+* [FAQs](FAQs) section.
