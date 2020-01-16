@@ -36,6 +36,12 @@ For the most recent release, it is published at: https://github.com/angoca/db2un
 You could choose the latest release or a previous version to download.
 Once it is on your computer, remember where it was downloaded in order to extract it or to copy to a server.
 
+You can also get _db2unit_ in any of these ways:
+
+* [Main branch](https://github.com/angoca/db2unit) for the current stable development.
+* [Develop branch](https://github.com/angoca/db2unit/tree/develop) for the more recent integration of the development. It could be unstable.
+* Clone the repository with https://github.com/angoca/db2unit.git
+
 The installer package contains the following files and directories:
 
 * README.txt - Description of this framework.
