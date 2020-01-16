@@ -22,7 +22,7 @@ First you need to connect to your database:
 
 The output is:
 
-`   Database Connection Information
+`Database Connection Information
 
  Database server        = DB2/LINUXX8664 10.5.10
  SQL authorization ID   = ANGOCA
