@@ -20,6 +20,8 @@ First you need to connect to your database:
 
 `db2 connect to mydb`
 
+The output is:
+
 `   Database Connection Information
 
  Database server        = DB2/LINUXX8664 10.5.10
