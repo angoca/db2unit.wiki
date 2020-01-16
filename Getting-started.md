@@ -49,6 +49,8 @@ The output is something like:
     
     log4db2 was installed successfully`
 
+# Installing
+
 Then, you can install _db2unit_:
 
     cd ../db2unit
