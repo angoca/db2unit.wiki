@@ -5,6 +5,7 @@
 
 <!-- TODO Change CheatSheet link when v2 -->
 
+* 
 * How to use
   * [Install](Install)
   * [Usage](Usage)
