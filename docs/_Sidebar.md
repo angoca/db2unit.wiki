@@ -5,7 +5,7 @@
 
 <!-- TODO Change CheatSheet link when v2 -->
 
-* 
+* [_db2unit_ in 5 minutes](Getting-started)
 * How to use
   * [Install](Install)
   * [Usage](Usage)
