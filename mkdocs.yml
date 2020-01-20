@@ -4,7 +4,7 @@ repo_url: https://github.com/angoca/db2unit
 
 copyright: This documentation is licensed under the terms of the GNU Free Documentation License v1.3.
 
-nav:
+pages:
 - How to use:
    - Install: Install.md 
    - Usage: Usage.md
