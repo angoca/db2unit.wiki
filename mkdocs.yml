@@ -1,5 +1,4 @@
 site_name: db2unit
-theme_dir: /home/docs/checkouts/readthedocs.org/readthedocs/templates/mkdocs/readthedocs
 
 nav:
 - How to use:
