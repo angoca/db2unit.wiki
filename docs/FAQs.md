@@ -131,6 +131,9 @@ New tests could be difficult to isolate from previous executions, and it is even
 For this reason, it is better to execute tests sequentially (not randomly), to identify errors rapidly.
 Also, in order to reduce the possible exceptions, it is better to start executing without autonomous transactions, because the exceptions take a long time to be rollbacked with that kind of transactions.
 
+    CALL DB2UNIT.SET_AUTONOMOUS(FALSE);
+    CALL DB2UNIT.RANDOM_SORT(FALSE);
+
 Also, it is recommended to always provide a different message explaining what is the assertion.
 This is very useful when old tests start to fail due to a new change in the code tested.
 With descriptive messages in the assertions, it is easier to find the bugs.
