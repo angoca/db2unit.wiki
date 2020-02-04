@@ -200,3 +200,4 @@ For more information about how to run tests suites, you can visit:
 * [Examples](Examples) section.
 * [Error codes](Error-codes) section.
 * [FAQs](FAQs) section.
+  * [What are the guidelines to develop tests](FAQs#what-are-the-guidelines-to-develop-tests).
