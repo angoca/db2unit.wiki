@@ -40,5 +40,5 @@ Developers:
 
 Contributors:
 
-* Helmut Tessarek
-* Robert Mala
+* Helmut Tessarek ([@tessus](https://twitter.com/tessus))
+* Robert Mala (@dibdotdob)
