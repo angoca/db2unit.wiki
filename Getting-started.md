@@ -8,7 +8,7 @@ One you have download the file, you need to extract it. In Linux:
 
 `tar -xvf db2unit.tar.gz`
 
-You should also download _log4db2_ in order to install this framework. You can download them from [Releases](https://github.com/angoca/log4db2/releases).
+You should also download _log4db2_ in order to install this framework. You can download it from [Releases](https://github.com/angoca/log4db2/releases).
 
 Once it is in your computer, you will need to extract it:
 
