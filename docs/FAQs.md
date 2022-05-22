@@ -278,6 +278,6 @@ You can see the license by executing:
 
     CALL DB2UNIT.LICENSE;
 
-If you just want to check which license is used in this framework:
+If you just want to check which license is used in this utility:
 
     VALUES DB2UNIT.LICENSE;
