@@ -24,3 +24,5 @@ pages:
    - Fun stuff: Fun-stuff.md
    - Logo: Logo.md
 
+theme: 
+   name: readthedocs
